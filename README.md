@@ -1,7 +1,7 @@
 # Frames or Cameras? Dividing GPUs in Per-Frame Dynamic Gaussian Splatting Training
 
 Code and measurements for NTU-PP-MiniConf 2026, paper 31.
-Chung-Yu Hsu, Kai Hung Wang, Peng Tzu-Huan, Chia-Hsin Huang (National Taiwan University)
+Chung-Yu Hsu, Kai-Hung Wang, Tzu-Huan Peng, Chia-Hsin Huang (National Taiwan University)
 
 [Dynamic 3D Gaussians](https://github.com/JonathonLuiten/Dynamic3DGaussians) fits each video frame starting from the previous one.
 This repository trains one such sequence on several GPUs in three ways and compares them at fixed image quality.
