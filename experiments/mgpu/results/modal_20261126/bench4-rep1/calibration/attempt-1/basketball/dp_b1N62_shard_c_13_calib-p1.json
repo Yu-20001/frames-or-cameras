@@ -1,0 +1,148 @@
+{
+ "seq": "basketball",
+ "sched": "b1N62",
+ "frames_done": 13,
+ "complete": true,
+ "per_frame": [
+  {
+   "test_psnr": 28.053858757019043,
+   "test_ssim": 0.9183554500341415,
+   "test_psnr_cc": 29.12992525100708,
+   "train_psnr": 34.297066582573784,
+   "frame": 0
+  },
+  {
+   "test_psnr": 27.52621841430664,
+   "test_ssim": 0.9101174771785736,
+   "test_psnr_cc": 28.489736080169678,
+   "train_psnr": 32.44257354736328,
+   "frame": 1,
+   "seconds": 1.5887976669999944
+  },
+  {
+   "test_psnr": 27.62072992324829,
+   "test_ssim": 0.9116729646921158,
+   "test_psnr_cc": 28.573518753051758,
+   "train_psnr": 32.17059778284143,
+   "frame": 2,
+   "seconds": 1.4263760940000054
+  },
+  {
+   "test_psnr": 27.675628185272217,
+   "test_ssim": 0.9126760363578796,
+   "test_psnr_cc": 28.574756622314453,
+   "train_psnr": 32.34037137914587,
+   "frame": 3,
+   "seconds": 1.4434274789999932
+  },
+  {
+   "test_psnr": 27.67426347732544,
+   "test_ssim": 0.9135937094688416,
+   "test_psnr_cc": 28.5830135345459,
+   "train_psnr": 32.7813786400689,
+   "frame": 4,
+   "seconds": 1.5446981829999942
+  },
+  {
+   "test_psnr": 28.099615573883057,
+   "test_ssim": 0.9151179790496826,
+   "test_psnr_cc": 28.95695447921753,
+   "train_psnr": 33.14436177854185,
+   "frame": 5,
+   "seconds": 1.5905103139999994
+  },
+  {
+   "test_psnr": 27.812848567962646,
+   "test_ssim": 0.9152199774980545,
+   "test_psnr_cc": 28.754456996917725,
+   "train_psnr": 33.36444614551686,
+   "frame": 6,
+   "seconds": 1.5036208329999994
+  },
+  {
+   "test_psnr": 28.179643630981445,
+   "test_ssim": 0.9160009175539017,
+   "test_psnr_cc": 29.108274936676025,
+   "train_psnr": 33.43948752791793,
+   "frame": 7,
+   "seconds": 1.5654007510000127
+  },
+  {
+   "test_psnr": 28.028377532958984,
+   "test_ssim": 0.9157023280858994,
+   "test_psnr_cc": 28.919774532318115,
+   "train_psnr": 33.37792340031377,
+   "frame": 8,
+   "seconds": 1.5485667589999963
+  },
+  {
+   "test_psnr": 27.84903335571289,
+   "test_ssim": 0.9145689904689789,
+   "test_psnr_cc": 28.759095191955566,
+   "train_psnr": 33.15717464023166,
+   "frame": 9,
+   "seconds": 1.6141002770000057
+  },
+  {
+   "test_psnr": 27.925671100616455,
+   "test_ssim": 0.9152849465608597,
+   "test_psnr_cc": 28.855933666229248,
+   "train_psnr": 33.17276778044524,
+   "frame": 10,
+   "seconds": 1.546542389999999
+  },
+  {
+   "test_psnr": 27.966369152069092,
+   "test_ssim": 0.9152107089757919,
+   "test_psnr_cc": 28.874536991119385,
+   "train_psnr": 33.474750801369,
+   "frame": 11,
+   "seconds": 1.5892595180000058
+  },
+  {
+   "test_psnr": 27.884798526763916,
+   "test_ssim": 0.915157362818718,
+   "test_psnr_cc": 28.791162490844727,
+   "train_psnr": 33.48288529007523,
+   "frame": 12,
+   "seconds": 1.6423099840000077
+  }
+ ],
+ "config": {
+  "ranks": 1,
+  "devices": [
+   0
+  ],
+  "backend": "nccl",
+  "reg": "shard",
+  "compile": true,
+  "adam": "none",
+  "seed": 1,
+  "profile": false,
+  "views_per_rank": 1,
+  "prefetch": true,
+  "eval": "inline",
+  "gpu_names": [
+   "NVIDIA A100-SXM4-40GB"
+  ],
+  "torch": "2.7.1+cu128",
+  "gaussians": 377102,
+  "compile_eager_terms": [
+   "background_rotation_normalization"
+  ]
+ },
+ "timing": {
+  "ms_per_step": 24.948405545454577,
+  "load_s": 0.2811104995833323,
+  "load_wait_s": 0.2521108613333327,
+  "upload_s": 0.028999638249999588,
+  "decode_s": 1.9569817582500006,
+  "exchange_s": 0.0,
+  "interval_biased": true,
+  "frame_interval_s": 1.8745690688181844,
+  "frame_interval_median_s": 1.660986505000011,
+  "compile_s": 70.562333701,
+  "grad_buffer_bytes": 15084080,
+  "replica_max_diff": 0.0
+ }
+}

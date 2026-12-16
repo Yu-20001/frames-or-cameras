@@ -1,0 +1,34 @@
+\begin{tabular}{@{}llllrrrrrrrrr@{}}
+\toprule
+Scene & Campaign & Split & $P$ & Config. & Test & Train & A & B & $n$ & Int. & Cal. (s) & Raw (s) \\
+\midrule
+Basketball & target & Frame & 4 & 248/62 & 29.02 & 34.34 & no & no & 2 & 36 & 1.57{\scriptsize$\pm$0.08} & 1.62{\scriptsize$\pm$0.09} \\
+Basketball & target & Frame & 4 & 248/62 (GPU) & 29.02 & 34.34 & no & no & 2 & 36 & 1.40{\scriptsize$\pm{<}0.01$} & 1.41{\scriptsize$\pm{<}0.01$} \\
+Basketball & target & Frame & 4 & 372/93 & 29.08 & 34.63 & no & yes & 2 & 36 & 2.17{\scriptsize$\pm$0.01} & 2.22{\scriptsize$\pm$0.01} \\
+Basketball & repeated & Frame & 4 & 500/125 & 29.11 & 34.79 & no & yes & 3 & 30 & 2.62{\scriptsize$\pm$0.01} & 2.75{\scriptsize$\pm$0.01} \\
+Basketball & repeated & Mixed & 4 & 2$\times$2, 124/62 & 29.08 & 34.50 & no & yes & 3 & 42 & 1.30{\scriptsize$\pm$0.01} & 1.36{\scriptsize$\pm$0.01} \\
+Basketball & repeated & Camera & 4 & 4$\times$62 & 29.10 & 34.58 & no & yes & 2 & 36 & 1.18{\scriptsize$\pm{<}0.01$} & 1.24{\scriptsize$\pm{<}0.01$} \\
+Basketball & target & Camera & 4 & 4$\times$500 & 29.10 & 35.36 & yes & yes & 2 & 20 & 9.56{\scriptsize$\pm$0.04} & 9.39{\scriptsize$\pm$0.04} \\
+Basketball & repeated$^{*}$ & Frame & 8 & 500/62 & 29.07 & 34.60 & no & yes & 3 & 6 & 2.16{\scriptsize$\pm$0.03} & 2.19{\scriptsize$\pm$0.03} \\
+Basketball & target & Frame & 8 & 500/62 & 29.07 & 34.60 & no & yes & 3 & 90 & 2.28{\scriptsize$\pm$1.18} & 2.29{\scriptsize$\pm$1.15} \\
+Basketball & target & Frame & 8 & 500/62 (GPU) & 29.07 & 34.60 & no & yes & 1 & 30 & 1.40 & 1.40 \\
+Basketball & repeated & Mixed & 8 & 4$\times$2, 248/62 & 29.13 & 34.75 & no & yes & 3 & 30 & 1.42{\scriptsize$\pm{<}0.01$} & 1.44{\scriptsize$\pm{<}0.01$} \\
+Basketball & repeated & Mixed & 8 & 2$\times$4, 124/62 & 29.15 & 34.81 & no & yes & 3 & 42 & 1.37{\scriptsize$\pm$0.01} & 1.39{\scriptsize$\pm$0.01} \\
+Basketball & target & Camera & 8 & 8$\times$31$^{\ddagger}$ & 28.97 & 34.15 & no & no & 2 & 36 & 0.92{\scriptsize$\pm{<}0.01$} & 0.94{\scriptsize$\pm{<}0.01$} \\
+Basketball & target & Camera & 8 & 8$\times$45$^{\ddagger}$ & 29.10 & 34.55 & no & yes & 2 & 36 & 1.77{\scriptsize$\pm$0.85} & 1.80{\scriptsize$\pm$0.87} \\
+Basketball & repeated & Camera & 8 & 8$\times$62 & 29.15 & 34.80 & no & yes & 2 & 36 & 1.25{\scriptsize$\pm{<}0.01$} & 1.27{\scriptsize$\pm{<}0.01$} \\
+Basketball & target & Camera & 8 & 8$\times$250 & 29.13 & 35.33 & yes & yes & 3 & 42 & 4.96{\scriptsize$\pm{<}0.01$} & 4.88{\scriptsize$\pm{<}0.01$} \\
+Juggle & target & Frame & 4 & 248/62 & 30.86 & 35.62 & no & yes & 2 & 36 & 1.37{\scriptsize$\pm$0.13} & 1.37{\scriptsize$\pm$0.13} \\
+Juggle & target & Frame & 4 & 248/62 (GPU) & 30.86 & 35.62 & no & yes & 1 & 18 & 1.17 & 1.17 \\
+Juggle & repeated & Frame & 4 & 500/125 & 30.87 & 35.98 & no & yes & 3 & 30 & 2.72{\scriptsize$\pm$0.01} & 2.56{\scriptsize$\pm$0.01} \\
+Juggle & repeated & Mixed & 4 & 2$\times$2, 124/62 & 30.92 & 35.80 & no & yes & 3 & 42 & 1.51{\scriptsize$\pm$0.01} & 1.42{\scriptsize$\pm$0.01} \\
+Juggle & target & Camera & 4 & 4$\times$31 & 30.83 & 35.40 & no & no & 2 & 36 & 0.58{\scriptsize$\pm{<}0.01$} & 0.58{\scriptsize$\pm{<}0.01$} \\
+Juggle & repeated & Camera & 4 & 4$\times$62 & 30.92 & 35.82 & no & yes & 2 & 36 & 1.23{\scriptsize$\pm$0.01} & 1.16{\scriptsize$\pm$0.01} \\
+Juggle & target & Camera & 4 & 4$\times$500 & 30.91 & 36.53 & yes & yes & 2 & 20 & 8.92{\scriptsize$\pm$0.05} & 9.01{\scriptsize$\pm$0.05} \\
+Juggle & target & Frame & 8 & 500/62 & 30.89 & 35.71 & no & yes & 2 & 60 & 2.39{\scriptsize$\pm$1.49} & 2.39{\scriptsize$\pm$1.49} \\
+Juggle & target & Frame & 8 & 500/62 (GPU) & 30.89 & 35.71 & no & yes & 1 & 30 & 1.90 & 1.90 \\
+Juggle & target & Camera & 8 & 8$\times$16$^{\ddagger}$ & 30.72 & 34.84 & no & no & 2 & 36 & 0.37{\scriptsize$\pm{<}0.01$} & 0.36{\scriptsize$\pm{<}0.01$} \\
+Juggle & target & Camera & 8 & 8$\times$31 & 30.92 & 35.64 & no & yes & 2 & 36 & 0.82{\scriptsize$\pm$0.25} & 0.80{\scriptsize$\pm$0.24} \\
+Juggle & target & Camera & 8 & 8$\times$250 & 30.95 & 36.51 & yes & yes & 3 & 42 & 4.57{\scriptsize$\pm$0.05} & 4.57{\scriptsize$\pm$0.05} \\
+\bottomrule
+\end{tabular}

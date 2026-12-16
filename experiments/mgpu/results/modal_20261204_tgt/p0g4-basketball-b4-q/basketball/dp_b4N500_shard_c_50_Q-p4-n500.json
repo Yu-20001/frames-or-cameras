@@ -1,0 +1,250 @@
+{
+ "seq": "basketball",
+ "sched": "b4N500",
+ "frames_done": 50,
+ "complete": true,
+ "per_frame": [
+  {
+   "frame": 0
+  },
+  {
+   "frame": 1,
+   "seconds": 10.299752076000004
+  },
+  {
+   "frame": 2,
+   "seconds": 10.04839174700001
+  },
+  {
+   "frame": 3,
+   "seconds": 10.091371985000023
+  },
+  {
+   "frame": 4,
+   "seconds": 10.070193691999975
+  },
+  {
+   "frame": 5,
+   "seconds": 9.942036868000002
+  },
+  {
+   "frame": 6,
+   "seconds": 9.75571746999998
+  },
+  {
+   "frame": 7,
+   "seconds": 9.512470023999981
+  },
+  {
+   "frame": 8,
+   "seconds": 9.564584599
+  },
+  {
+   "frame": 9,
+   "seconds": 9.849679202000004
+  },
+  {
+   "frame": 10,
+   "seconds": 9.883780925999986
+  },
+  {
+   "frame": 11,
+   "seconds": 9.762297154999999
+  },
+  {
+   "frame": 12,
+   "seconds": 9.903527021999992
+  },
+  {
+   "frame": 13,
+   "seconds": 9.776334774999953
+  },
+  {
+   "frame": 14,
+   "seconds": 9.731040215000007
+  },
+  {
+   "frame": 15,
+   "seconds": 9.783827167000027
+  },
+  {
+   "frame": 16,
+   "seconds": 9.842951714000037
+  },
+  {
+   "frame": 17,
+   "seconds": 9.780257042000017
+  },
+  {
+   "frame": 18,
+   "seconds": 9.828684461000023
+  },
+  {
+   "frame": 19,
+   "seconds": 9.898084575999974
+  },
+  {
+   "frame": 20,
+   "seconds": 9.952910144999976
+  },
+  {
+   "frame": 21,
+   "seconds": 10.014714224999977
+  },
+  {
+   "frame": 22,
+   "seconds": 9.968657807999989
+  },
+  {
+   "frame": 23,
+   "seconds": 9.979676068999993
+  },
+  {
+   "frame": 24,
+   "seconds": 10.037098446000016
+  },
+  {
+   "frame": 25,
+   "seconds": 9.923086566999984
+  },
+  {
+   "frame": 26,
+   "seconds": 10.240023657999984
+  },
+  {
+   "frame": 27,
+   "seconds": 9.885194025999965
+  },
+  {
+   "frame": 28,
+   "seconds": 9.646751638000012
+  },
+  {
+   "frame": 29,
+   "seconds": 9.843290047999972
+  },
+  {
+   "frame": 30,
+   "seconds": 10.025202803999946
+  },
+  {
+   "frame": 31,
+   "seconds": 9.898049474000004
+  },
+  {
+   "frame": 32,
+   "seconds": 9.770088930000043
+  },
+  {
+   "frame": 33,
+   "seconds": 9.85922795800002
+  },
+  {
+   "frame": 34,
+   "seconds": 9.948140242000022
+  },
+  {
+   "frame": 35,
+   "seconds": 9.906352276000007
+  },
+  {
+   "frame": 36,
+   "seconds": 9.850417724999943
+  },
+  {
+   "frame": 37,
+   "seconds": 9.626563449999935
+  },
+  {
+   "frame": 38,
+   "seconds": 9.594429667999975
+  },
+  {
+   "frame": 39,
+   "seconds": 9.516896459000009
+  },
+  {
+   "frame": 40,
+   "seconds": 9.547975403999999
+  },
+  {
+   "frame": 41,
+   "seconds": 9.655030434999958
+  },
+  {
+   "frame": 42,
+   "seconds": 9.553605338000011
+  },
+  {
+   "frame": 43,
+   "seconds": 9.709147720000033
+  },
+  {
+   "frame": 44,
+   "seconds": 9.770168953999928
+  },
+  {
+   "frame": 45,
+   "seconds": 9.79767946200002
+  },
+  {
+   "frame": 46,
+   "seconds": 9.866858556000011
+  },
+  {
+   "frame": 47,
+   "seconds": 9.852180605000058
+  },
+  {
+   "frame": 48,
+   "seconds": 9.898760993999986
+  },
+  {
+   "frame": 49,
+   "seconds": 9.828083954000022
+  }
+ ],
+ "config": {
+  "ranks": 4,
+  "devices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "backend": "nccl",
+  "reg": "shard",
+  "compile": true,
+  "adam": "none",
+  "seed": 1,
+  "profile": false,
+  "views_per_rank": 1,
+  "prefetch": true,
+  "eval": "none",
+  "gpu_names": [
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB"
+  ],
+  "torch": "2.7.1+cu128",
+  "gaussians": 377102,
+  "compile_eager_terms": [
+   "background_rotation_normalization"
+  ]
+ },
+ "timing": {
+  "ms_per_step": 19.666312236583323,
+  "load_s": 0.09029839285714462,
+  "load_wait_s": 0.0677508466734712,
+  "upload_s": 0.022815018551026422,
+  "decode_s": 0.46129270602040673,
+  "exchange_s": 0.00208808338775572,
+  "interval_biased": false,
+  "frame_interval_s": 9.903714092041666,
+  "frame_interval_median_s": 9.917983015999994,
+  "compile_s": 5.585666231000005,
+  "grad_buffer_bytes": 15084080,
+  "replica_max_diff": 0.0
+ }
+}

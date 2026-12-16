@@ -1,0 +1,21 @@
+{"ev": "frame_start", "frame": 1, "worker": 0, "time": 1796475293.2508154, "load_ms": 68.15505100166774, "start_ms": 21.301626999047585}
+{"ev": "frame_end", "frame": 1, "worker": 0, "time": 1796475306.6554785, "train_ms": 13403.548360001878}
+{"ev": "eval_end", "frame": 1, "worker": 0, "time": 1796475306.6559808, "eval_ms": 0.46968600145191886}
+{"ev": "frame_start", "frame": 2, "worker": 0, "time": 1796475306.670406, "load_ms": 11.210955002752598, "start_ms": 2.3600220010848716}
+{"ev": "frame_end", "frame": 2, "worker": 0, "time": 1796475320.069273, "train_ms": 13397.788695001509}
+{"ev": "eval_end", "frame": 2, "worker": 0, "time": 1796475320.0693412, "eval_ms": 0.03423999805818312}
+{"ev": "frame_start", "frame": 3, "worker": 0, "time": 1796475320.0861232, "load_ms": 11.332378002407495, "start_ms": 4.497763002291322}
+{"ev": "frame_end", "frame": 3, "worker": 0, "time": 1796475333.5019536, "train_ms": 13414.780122999218}
+{"ev": "eval_end", "frame": 3, "worker": 0, "time": 1796475333.5020177, "eval_ms": 0.03324099816381931}
+{"ev": "frame_start", "frame": 4, "worker": 0, "time": 1796475333.518447, "load_ms": 11.294408999674488, "start_ms": 4.04179299948737}
+{"ev": "frame_end", "frame": 4, "worker": 0, "time": 1796475346.8754234, "train_ms": 13355.930166002508}
+{"ev": "eval_end", "frame": 4, "worker": 0, "time": 1796475346.875492, "eval_ms": 0.03625899989856407}
+{"ev": "frame_start", "frame": 5, "worker": 0, "time": 1796475346.8925743, "load_ms": 11.32419699933962, "start_ms": 4.447220999281853}
+{"ev": "frame_end", "frame": 5, "worker": 0, "time": 1796475360.2136354, "train_ms": 13320.006961999752}
+{"ev": "eval_end", "frame": 5, "worker": 0, "time": 1796475360.2137036, "eval_ms": 0.03773700154852122}
+{"ev": "frame_start", "frame": 6, "worker": 0, "time": 1796475360.2316067, "load_ms": 11.31202100077644, "start_ms": 5.101766997540835}
+{"ev": "frame_end", "frame": 6, "worker": 0, "time": 1796475373.6325452, "train_ms": 13399.870984001609}
+{"ev": "eval_end", "frame": 6, "worker": 0, "time": 1796475373.632611, "eval_ms": 0.03526799991959706}
+{"ev": "frame_start", "frame": 7, "worker": 0, "time": 1796475373.6494913, "load_ms": 11.376858998119133, "start_ms": 3.9651020015298855}
+{"ev": "frame_end", "frame": 7, "worker": 0, "time": 1796475387.0438151, "train_ms": 13394.29932100029}
+{"ev": "eval_end", "frame": 7, "worker": 0, "time": 1796475387.043883, "eval_ms": 0.038278998545138165}

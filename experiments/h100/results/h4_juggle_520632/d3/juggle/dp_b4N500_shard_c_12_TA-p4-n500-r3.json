@@ -1,0 +1,98 @@
+{
+ "seq": "juggle",
+ "sched": "b4N500",
+ "frames_done": 12,
+ "complete": true,
+ "per_frame": [
+  {
+   "frame": 0
+  },
+  {
+   "frame": 1,
+   "seconds": 6.395412781999767
+  },
+  {
+   "frame": 2,
+   "seconds": 6.276726639000117
+  },
+  {
+   "frame": 3,
+   "seconds": 6.320244883001578
+  },
+  {
+   "frame": 4,
+   "seconds": 6.287073766998219
+  },
+  {
+   "frame": 5,
+   "seconds": 6.223307010001008
+  },
+  {
+   "frame": 6,
+   "seconds": 6.230498488999729
+  },
+  {
+   "frame": 7,
+   "seconds": 6.249706566999521
+  },
+  {
+   "frame": 8,
+   "seconds": 6.252867246999813
+  },
+  {
+   "frame": 9,
+   "seconds": 6.287167891001445
+  },
+  {
+   "frame": 10,
+   "seconds": 6.295117626999854
+  },
+  {
+   "frame": 11,
+   "seconds": 6.292917534003209
+  }
+ ],
+ "config": {
+  "ranks": 4,
+  "devices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "backend": "nccl",
+  "reg": "shard",
+  "compile": true,
+  "adam": "none",
+  "seed": 1,
+  "profile": false,
+  "views_per_rank": 1,
+  "prefetch": true,
+  "eval": "skip",
+  "gpu_names": [
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3"
+  ],
+  "torch": "2.7.1+cu128",
+  "gaussians": 342287,
+  "compile_eager_terms": [
+   "background_rotation_normalization"
+  ]
+ },
+ "timing": {
+  "ms_per_step": 12.543125530800898,
+  "load_s": 0.2538534159096095,
+  "load_wait_s": 0.2103846190902087,
+  "upload_s": 0.04447115418158567,
+  "decode_s": 0.022594587999761148,
+  "exchange_s": 0.0015249099997163285,
+  "interval_biased": false,
+  "frame_interval_s": 6.287006991800081,
+  "frame_interval_median_s": 6.301908695997554,
+  "compile_s": 2.0766182730003493,
+  "grad_buffer_bytes": 13691480,
+  "replica_max_diff": 0.0
+ }
+}

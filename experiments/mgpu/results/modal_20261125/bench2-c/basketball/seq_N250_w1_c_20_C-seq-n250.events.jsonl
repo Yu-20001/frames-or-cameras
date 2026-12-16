@@ -1,0 +1,38 @@
+{"ev": "frame_start", "frame": 1, "worker": 0, "time": 1795582041.7394297, "load_ms": 101.78007899997965, "start_ms": 33.91580299995667}
+{"ev": "frame_end", "frame": 1, "worker": 0, "time": 1795582047.0042174, "train_ms": 5262.984114999995}
+{"ev": "frame_start", "frame": 2, "worker": 0, "time": 1795582047.0599887, "load_ms": 16.530638000006093, "start_ms": 8.50466399998595}
+{"ev": "frame_end", "frame": 2, "worker": 0, "time": 1795582052.286315, "train_ms": 5224.566164999998}
+{"ev": "frame_start", "frame": 3, "worker": 0, "time": 1795582052.3348095, "load_ms": 15.416189000006852, "start_ms": 7.101527999964219}
+{"ev": "frame_end", "frame": 3, "worker": 0, "time": 1795582057.5940804, "train_ms": 5257.618286000024}
+{"ev": "frame_start", "frame": 4, "worker": 0, "time": 1795582057.642302, "load_ms": 15.878206999957456, "start_ms": 6.419805999996697}
+{"ev": "frame_end", "frame": 4, "worker": 0, "time": 1795582062.92984, "train_ms": 5285.81617499998}
+{"ev": "frame_start", "frame": 5, "worker": 0, "time": 1795582062.980905, "load_ms": 15.172054999993634, "start_ms": 7.037487000047804}
+{"ev": "frame_end", "frame": 5, "worker": 0, "time": 1795582068.1738281, "train_ms": 5191.2635130000235}
+{"ev": "frame_start", "frame": 6, "worker": 0, "time": 1795582068.2227952, "load_ms": 15.267235999999684, "start_ms": 6.098950000023251}
+{"ev": "frame_end", "frame": 6, "worker": 0, "time": 1795582073.433861, "train_ms": 5209.408427000028}
+{"ev": "frame_start", "frame": 7, "worker": 0, "time": 1795582073.4854617, "load_ms": 14.973421000036069, "start_ms": 8.137116999989757}
+{"ev": "frame_end", "frame": 7, "worker": 0, "time": 1795582078.7199216, "train_ms": 5232.811223999988}
+{"ev": "frame_start", "frame": 8, "worker": 0, "time": 1795582078.7701309, "load_ms": 15.28068599998278, "start_ms": 7.636257999990903}
+{"ev": "frame_end", "frame": 8, "worker": 0, "time": 1795582084.0972793, "train_ms": 5325.442291000001}
+{"ev": "frame_start", "frame": 9, "worker": 0, "time": 1795582084.152329, "load_ms": 16.91076599996677, "start_ms": 7.925283000020045}
+{"ev": "frame_end", "frame": 9, "worker": 0, "time": 1795582089.540563, "train_ms": 5386.469029000011}
+{"ev": "frame_start", "frame": 10, "worker": 0, "time": 1795582089.5896664, "load_ms": 15.207794999980706, "start_ms": 6.537738000019999}
+{"ev": "frame_end", "frame": 10, "worker": 0, "time": 1795582095.0525773, "train_ms": 5460.654175999991}
+{"ev": "frame_start", "frame": 11, "worker": 0, "time": 1795582095.1193426, "load_ms": 16.891396000005443, "start_ms": 10.62927199996011}
+{"ev": "frame_end", "frame": 11, "worker": 0, "time": 1795582100.694482, "train_ms": 5573.443558000008}
+{"ev": "frame_start", "frame": 12, "worker": 0, "time": 1795582100.75174, "load_ms": 19.80538800000886, "start_ms": 7.316221999985828}
+{"ev": "frame_end", "frame": 12, "worker": 0, "time": 1795582106.2888033, "train_ms": 5535.360827000033}
+{"ev": "frame_start", "frame": 13, "worker": 0, "time": 1795582106.3404882, "load_ms": 16.393846000028134, "start_ms": 8.654847000002519}
+{"ev": "frame_end", "frame": 13, "worker": 0, "time": 1795582111.750009, "train_ms": 5407.869771000037}
+{"ev": "frame_start", "frame": 14, "worker": 0, "time": 1795582111.801232, "load_ms": 15.107803000034892, "start_ms": 9.982970999999452}
+{"ev": "frame_end", "frame": 14, "worker": 0, "time": 1795582117.2401376, "train_ms": 5437.153625000008}
+{"ev": "frame_start", "frame": 15, "worker": 0, "time": 1795582117.29153, "load_ms": 16.170361999968463, "start_ms": 6.62237000000232}
+{"ev": "frame_end", "frame": 15, "worker": 0, "time": 1795582122.7278383, "train_ms": 5434.652287999996}
+{"ev": "frame_start", "frame": 16, "worker": 0, "time": 1795582122.7754958, "load_ms": 14.968881000015699, "start_ms": 6.184381000025496}
+{"ev": "frame_end", "frame": 16, "worker": 0, "time": 1795582128.1610007, "train_ms": 5383.842036000033}
+{"ev": "frame_start", "frame": 17, "worker": 0, "time": 1795582128.2090123, "load_ms": 15.355576999979803, "start_ms": 6.462677000001804}
+{"ev": "frame_end", "frame": 17, "worker": 0, "time": 1795582133.5099447, "train_ms": 5299.255543000016}
+{"ev": "frame_start", "frame": 18, "worker": 0, "time": 1795582133.5598636, "load_ms": 15.585891999990054, "start_ms": 6.339094999987083}
+{"ev": "frame_end", "frame": 18, "worker": 0, "time": 1795582138.9096243, "train_ms": 5348.060706000013}
+{"ev": "frame_start", "frame": 19, "worker": 0, "time": 1795582138.9561768, "load_ms": 15.448509999998805, "start_ms": 3.4962529999802427}
+{"ev": "frame_end", "frame": 19, "worker": 0, "time": 1795582144.2531154, "train_ms": 5296.908143000053}

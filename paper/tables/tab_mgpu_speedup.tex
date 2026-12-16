@@ -1,0 +1,39 @@
+\begin{tabular}{@{}llllrrrrrrrr@{}}
+\toprule
+Scene & Setting & GPU model & Quality & \shortstack{Train\\(dB)} & \shortstack{Test CC\\(dB)} & \shortstack{Time\\(s)} & \shortstack{Equiv.\\steps} & (a), s & (b), s & \shortstack{Quality\\speedup} & \shortstack{Fixed\\speedup} \\
+\midrule
+Basketball & C-seq-n125 & A100-80GB & simulated & 34.24 & 28.99 & 2.71 & 125.00 & 2.71 & -- & 1.00 & -- \\
+Basketball & C-seq-n250 & A100-80GB & simulated & 34.70 & 29.08 & 5.42 & 250.00 & 5.42 & -- & 1.00 & -- \\
+Basketball & C-seq-n500 & A100-80GB & simulated & 35.00 & 29.08 & 10.61 & 500.00 & 10.61 & -- & 1.00 & -- \\
+Basketball & C-w2 & A100-40GB & measured & 34.58 & 29.06 & 8.44 & 203.64 & 4.41 & -- & 0.52 & 1.26 \\
+Basketball & C-w2-L250 & A100-80GB & simulated & 34.91 & 29.11 & 5.41 & 406.86 & 8.68 & -- & 1.61 & 1.96 \\
+Basketball & C-w4-L125 & A100-40GB & measured & 34.79 & 29.11 & 2.82 & 305.74 & 6.57 & -- & 2.33 & 3.76 \\
+Basketball & C-w4-L125-eager & A100-40GB & simulated & 34.79 & 29.09 & 4.36 & 303.58 & 6.53 & -- & 1.50 & 2.43 \\
+Basketball & C-w8-L62 & A100-40GB & measured & 34.60 & 29.07 & 1.65 & 208.80 & 4.52 & -- & 2.73 & 6.41 \\
+Basketball & D-p1-n500 & A100-40GB & measured & 35.09 & 29.17 & 10.78 & 781.29 & -- & -- & -- & -- \\
+Basketball & D-p1-n62 & A100-40GB & measured & 33.47 & 28.79 & 1.39 & 63.19 & 1.42 & -- & 1.02 & -- \\
+Basketball & E-p1-v2 & A100-40GB & measured & 34.03 & 28.99 & 2.28 & 103.89 & 2.27 & 2.28 & 0.99 & -- \\
+Basketball & E-p1-v4 & A100-40GB & measured & 34.53 & 29.17 & 4.05 & 188.61 & 4.09 & 4.05 & 1.00 & -- \\
+Basketball & E-p1-v8 & A100-40GB & measured & 34.76 & 29.22 & 7.69 & 286.08 & 6.17 & 7.69 & 0.80 & -- \\
+Basketball & T-p1 & A100-40GB & borrowed & 33.47 & 28.78 & 1.45 & 63.43 & 1.42 & -- & 0.98 & -- \\
+Basketball & T-p2 & A100-40GB & borrowed & 34.18 & 29.03 & 1.41 & 118.46 & 2.57 & 2.28 & 1.62 & -- \\
+Basketball & T-p4 & A100-40GB & borrowed & 34.58 & 29.10 & 1.35 & 201.44 & 4.36 & 4.05 & 3.01 & -- \\
+Basketball & T-p8 & A100-40GB & borrowed & 34.80 & 29.15 & 1.44 & 312.58 & 6.72 & 7.69 & 4.66 & -- \\
+Juggle & C-seq-n250 & A100-40GB & simulated & 36.10 & 30.88 & 4.60 & 250.00 & 4.60 & -- & 1.00 & -- \\
+Juggle & C-w2-L250 & A100-40GB & measured & 36.21 & 30.90 & 4.68 & 398.61 & -- & -- & -- & -- \\
+Juggle & C-w4-L125 & A100-40GB & measured & 35.98 & 30.87 & 2.45 & 200.93 & 3.70 & -- & 1.51 & -- \\
+Juggle & C-w8-L62 & A100-80GB & measured & 35.71 & 30.89 & 1.32 & 124.43 & 2.30 & -- & 1.74 & -- \\
+Juggle & D-p1-n62 & A100-40GB & measured & 35.14 & 30.76 & 1.18 & 65.57 & 1.22 & -- & 1.04 & -- \\
+Juggle & E-p1-v2 & A100-40GB & measured & 35.55 & 30.90 & 1.94 & 104.31 & 1.93 & 1.94 & 0.99 & -- \\
+Juggle & E-p1-v4 & A100-40GB & measured & 35.78 & 30.94 & 3.53 & 141.37 & 2.61 & 3.53 & 0.74 & -- \\
+Juggle & E-p1-v8 & A100-40GB & measured & 35.91 & 30.96 & 6.80 & 177.86 & 3.28 & 6.80 & 0.48 & -- \\
+Juggle & T-p1 & A100-40GB & borrowed & 35.12 & 30.77 & 1.21 & 63.69 & 1.18 & -- & 0.98 & -- \\
+Juggle & T-p2 & A100-40GB & borrowed & 35.62 & 30.89 & 1.13 & 112.73 & 2.08 & 1.94 & 1.72 & -- \\
+Juggle & T-p4 & A100-40GB & borrowed & 35.82 & 30.92 & 1.14 & 151.93 & 2.80 & 3.53 & 2.46 & -- \\
+Juggle & T-p8 & A100-80GB & borrowed & 35.93 & 30.96 & 1.35 & 186.16 & 3.43 & 6.80 & 2.54 & -- \\
+\multicolumn{12}{l}{\footnotesize Times use the scene calibration median. $^{*}$ Beyond the single-GPU quality curve for one or more runs.} \\
+\multicolumn{12}{l}{\footnotesize Baselines (a) fewer steps, (b) matched camera count. Fixed-step speedup uses C-seq-n500.} \\
+\multicolumn{12}{l}{\footnotesize T uses mean frame intervals including image loading and quality from B. C uses median intervals including image loading.} \\
+\multicolumn{12}{l}{\footnotesize D and E times exclude image loading. Baseline (a) interpolates measured single-GPU time vs steps.} \\
+\bottomrule
+\end{tabular}

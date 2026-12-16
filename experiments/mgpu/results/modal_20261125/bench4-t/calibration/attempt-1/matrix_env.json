@@ -1,0 +1,8 @@
+{
+  "nvidia_smi": "index, name, memory.total [MiB]\n0, NVIDIA A100-SXM4-40GB, 40960 MiB\n1, NVIDIA A100-SXM4-40GB, 40960 MiB\n2, NVIDIA A100-SXM4-40GB, 40960 MiB\n3, NVIDIA A100-SXM4-40GB, 40960 MiB",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "cpu_cores": 32,
+  "dev_shm": "Filesystem      Size  Used Avail Use% Mounted on\nnone            1.1T     0  1.1T   0% /dev/shm",
+  "git_commit": null
+}

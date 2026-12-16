@@ -1,0 +1,67 @@
+{
+ "name": "handoff_p4_f6",
+ "b": 1,
+ "scale": 1,
+ "handoff": 62,
+ "iterations_s1": 150,
+ "iterations_s2": 100,
+ "densify_from_iter": 130,
+ "densification_interval": 20,
+ "init_psnr_frame0": 34.49039840698242,
+ "mean_psnr_trained": 34.738643646240234,
+ "mean_psnr_with_frame0": 34.697269439697266,
+ "mean_psnr_s1": 34.73310241699219,
+ "mean_train_s": 9.377951403400221,
+ "mean_seconds": 10.991213769599744,
+ "images_per_frame": 250,
+ "gpu": "NVIDIA GeForce RTX 5070 Ti",
+ "other_gpu_procs": 4,
+ "gpu_mem_peak_mib": 992.2998046875,
+ "frames": [
+  {
+   "frame": 1,
+   "psnr_s1": 34.76395797729492,
+   "psnr": 34.764827728271484,
+   "train_s1_s": 7.203396034001344,
+   "train_s2_s": 3.6146918439999354,
+   "points_added": 683,
+   "seconds": 12.881643506999353
+  },
+  {
+   "frame": 2,
+   "psnr_s1": 34.80622863769531,
+   "psnr": 34.80986022949219,
+   "train_s1_s": 5.928765879000821,
+   "train_s2_s": 2.1744665079995684,
+   "points_added": 994,
+   "seconds": 9.616204545999608
+  },
+  {
+   "frame": 3,
+   "psnr_s1": 34.767311096191406,
+   "psnr": 34.77242660522461,
+   "train_s1_s": 5.61814543499986,
+   "train_s2_s": 3.434849557999769,
+   "points_added": 868,
+   "seconds": 10.522865735999403
+  },
+  {
+   "frame": 4,
+   "psnr_s1": 34.525848388671875,
+   "psnr": 34.53497314453125,
+   "train_s1_s": 5.996676856000704,
+   "train_s2_s": 3.4455350889993497,
+   "points_added": 1158,
+   "seconds": 10.955380583000078
+  },
+  {
+   "frame": 5,
+   "psnr_s1": 34.80216598510742,
+   "psnr": 34.81113052368164,
+   "train_s1_s": 6.009136822000073,
+   "train_s2_s": 3.464092991999678,
+   "points_added": 1162,
+   "seconds": 10.97997447600028
+  }
+ ]
+}

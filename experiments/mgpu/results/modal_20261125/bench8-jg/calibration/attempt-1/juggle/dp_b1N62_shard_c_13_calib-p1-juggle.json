@@ -1,0 +1,148 @@
+{
+ "seq": "juggle",
+ "sched": "b1N62",
+ "frames_done": 13,
+ "complete": true,
+ "per_frame": [
+  {
+   "test_psnr": 29.860610961914062,
+   "test_ssim": 0.9291749000549316,
+   "test_psnr_cc": 30.809471607208252,
+   "train_psnr": 35.30322915536386,
+   "frame": 0
+  },
+  {
+   "test_psnr": 29.9079532623291,
+   "test_ssim": 0.927487701177597,
+   "test_psnr_cc": 30.735900402069092,
+   "train_psnr": 34.99762415002893,
+   "frame": 1,
+   "seconds": 1.2441923049999986
+  },
+  {
+   "test_psnr": 29.890424251556396,
+   "test_ssim": 0.928375855088234,
+   "test_psnr_cc": 30.706671237945557,
+   "train_psnr": 35.01829274495443,
+   "frame": 2,
+   "seconds": 1.2836265720000029
+  },
+  {
+   "test_psnr": 29.95909881591797,
+   "test_ssim": 0.9281972944736481,
+   "test_psnr_cc": 30.726181507110596,
+   "train_psnr": 35.08691476892542,
+   "frame": 3,
+   "seconds": 1.2004264979999988
+  },
+  {
+   "test_psnr": 29.909733295440674,
+   "test_ssim": 0.9281012713909149,
+   "test_psnr_cc": 30.745534420013428,
+   "train_psnr": 35.2786935876917,
+   "frame": 4,
+   "seconds": 1.1819452400000046
+  },
+  {
+   "test_psnr": 29.99013328552246,
+   "test_ssim": 0.9286930114030838,
+   "test_psnr_cc": 30.852710247039795,
+   "train_psnr": 35.30672765661169,
+   "frame": 5,
+   "seconds": 1.1784577680000012
+  },
+  {
+   "test_psnr": 29.800763607025146,
+   "test_ssim": 0.9282272458076477,
+   "test_psnr_cc": 30.638753414154053,
+   "train_psnr": 35.16976081000434,
+   "frame": 6,
+   "seconds": 1.1817662210000037
+  },
+  {
+   "test_psnr": 29.86068296432495,
+   "test_ssim": 0.92815001308918,
+   "test_psnr_cc": 30.725196361541748,
+   "train_psnr": 35.251015698468244,
+   "frame": 7,
+   "seconds": 1.1891805019999993
+  },
+  {
+   "test_psnr": 29.838284969329834,
+   "test_ssim": 0.9284728467464447,
+   "test_psnr_cc": 30.691218376159668,
+   "train_psnr": 35.14745415581597,
+   "frame": 8,
+   "seconds": 1.1867692050000045
+  },
+  {
+   "test_psnr": 29.874630451202393,
+   "test_ssim": 0.9280681759119034,
+   "test_psnr_cc": 30.75977659225464,
+   "train_psnr": 35.014581750940394,
+   "frame": 9,
+   "seconds": 1.1979117719999977
+  },
+  {
+   "test_psnr": 29.844265937805176,
+   "test_ssim": 0.9281293749809265,
+   "test_psnr_cc": 30.7550630569458,
+   "train_psnr": 35.14498731825087,
+   "frame": 10,
+   "seconds": 1.1638873489999924
+  },
+  {
+   "test_psnr": 29.884039878845215,
+   "test_ssim": 0.9281199127435684,
+   "test_psnr_cc": 30.718921661376953,
+   "train_psnr": 35.13404210408529,
+   "frame": 11,
+   "seconds": 1.1931084109999972
+  },
+  {
+   "test_psnr": 29.836145401000977,
+   "test_ssim": 0.9274725914001465,
+   "test_psnr_cc": 30.736095905303955,
+   "train_psnr": 35.01787990993924,
+   "frame": 12,
+   "seconds": 1.1708217940000054
+  }
+ ],
+ "config": {
+  "ranks": 1,
+  "devices": [
+   0
+  ],
+  "backend": "nccl",
+  "reg": "shard",
+  "compile": true,
+  "adam": "none",
+  "seed": 1,
+  "profile": false,
+  "views_per_rank": 1,
+  "prefetch": true,
+  "eval": "inline",
+  "gpu_names": [
+   "NVIDIA A100-SXM4-80GB"
+  ],
+  "torch": "2.7.1+cu128",
+  "gaussians": 342287,
+  "compile_eager_terms": [
+   "background_rotation_normalization"
+  ]
+ },
+ "timing": {
+  "ms_per_step": 19.249122187683295,
+  "load_s": 2.966626262916668,
+  "load_wait_s": 2.9475332714166655,
+  "upload_s": 0.01909299150000236,
+  "decode_s": 5.553022189583334,
+  "exchange_s": 0.0,
+  "interval_biased": true,
+  "frame_interval_s": 4.436843561636365,
+  "frame_interval_median_s": 4.767517926000011,
+  "compile_s": 57.235532035000006,
+  "grad_buffer_bytes": 13691480,
+  "replica_max_diff": 0.0
+ }
+}

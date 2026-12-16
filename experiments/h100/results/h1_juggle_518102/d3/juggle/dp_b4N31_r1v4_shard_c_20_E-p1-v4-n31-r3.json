@@ -1,0 +1,124 @@
+{
+ "seq": "juggle",
+ "sched": "b4N31",
+ "frames_done": 20,
+ "complete": true,
+ "per_frame": [
+  {
+   "frame": 0
+  },
+  {
+   "frame": 1,
+   "seconds": 1.2957721259990649
+  },
+  {
+   "frame": 2,
+   "seconds": 1.2474422759987647
+  },
+  {
+   "frame": 3,
+   "seconds": 1.2365410860002157
+  },
+  {
+   "frame": 4,
+   "seconds": 1.226177746997564
+  },
+  {
+   "frame": 5,
+   "seconds": 1.2359296750000794
+  },
+  {
+   "frame": 6,
+   "seconds": 1.2382708430013736
+  },
+  {
+   "frame": 7,
+   "seconds": 1.2391475539989187
+  },
+  {
+   "frame": 8,
+   "seconds": 1.2134862870007055
+  },
+  {
+   "frame": 9,
+   "seconds": 1.2328855190025934
+  },
+  {
+   "frame": 10,
+   "seconds": 1.2339152679996914
+  },
+  {
+   "frame": 11,
+   "seconds": 1.2383446739986539
+  },
+  {
+   "frame": 12,
+   "seconds": 1.2385685740009649
+  },
+  {
+   "frame": 13,
+   "seconds": 1.2229501450019598
+  },
+  {
+   "frame": 14,
+   "seconds": 1.2259861730017292
+  },
+  {
+   "frame": 15,
+   "seconds": 1.2246688589984842
+  },
+  {
+   "frame": 16,
+   "seconds": 1.2336921019996225
+  },
+  {
+   "frame": 17,
+   "seconds": 1.2246052910013532
+  },
+  {
+   "frame": 18,
+   "seconds": 1.2272449440024502
+  },
+  {
+   "frame": 19,
+   "seconds": 1.2531781159996171
+  }
+ ],
+ "config": {
+  "ranks": 1,
+  "devices": [
+   0
+  ],
+  "backend": "nccl",
+  "reg": "shard",
+  "compile": true,
+  "adam": "none",
+  "seed": 1,
+  "profile": false,
+  "views_per_rank": 4,
+  "prefetch": true,
+  "eval": "skip",
+  "gpu_names": [
+   "NVIDIA H100 80GB HBM3"
+  ],
+  "torch": "2.7.1+cu128",
+  "gaussians": 342287,
+  "compile_eager_terms": [
+   "background_rotation_normalization"
+  ]
+ },
+ "timing": {
+  "ms_per_step": 39.77246439606584,
+  "load_s": 0.020358427052614342,
+  "load_wait_s": 0.0033627974737196623,
+  "upload_s": 0.016995629578894677,
+  "decode_s": 0.09703286742162738,
+  "exchange_s": 0.0,
+  "interval_biased": false,
+  "frame_interval_s": 1.2511597645554704,
+  "frame_interval_median_s": 1.251300068001001,
+  "compile_s": 1.9505875750000996,
+  "grad_buffer_bytes": 13691480,
+  "replica_max_diff": 0.0
+ }
+}

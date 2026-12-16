@@ -1,0 +1,229 @@
+{
+  "strong": {
+    "basketball": {
+      "Camera": {
+        "2": {
+          "0.03": 1.6208017119065576,
+          "0.10": 1.5605790026289839
+        },
+        "4": {
+          "0.03": 3.421245455695262,
+          "0.10": 2.636677813115117
+        },
+        "8": {
+          "0.03": 6.056468179048402,
+          "0.10": 2.7520588188275976
+        }
+      },
+      "Frame": {
+        "2": {
+          "0.03": 0.7501125924180208,
+          "0.10": 0.4219788463841756
+        },
+        "4": {
+          "0.03": 1.5435921753341624,
+          "0.10": 1.2447466911400875
+        },
+        "8": {
+          "0.03": 1.5884593454055185,
+          "0.10": 1.169068480400779
+        }
+      }
+    },
+    "juggle": {
+      "Camera": {
+        "2": {
+          "0.03": 1.724436222697594,
+          "0.10": 1.193710792292881
+        },
+        "4": {
+          "0.03": 2.950094040371903,
+          "0.10": 1.3929096378537085
+        },
+        "8": {
+          "0.03": 5.045660210082851,
+          "0.10": 1.4412839437508262
+        }
+      },
+      "Frame": {
+        "2": {
+          "0.03": 0.41424649193161905,
+          "0.10": 0.31065955923007577
+        },
+        "4": {
+          "0.03": 0.8029680635959876,
+          "0.10": 0.4342037932049466
+        },
+        "8": {
+          "0.03": 1.463370845496837,
+          "0.10": 1.0075972837726443
+        }
+      }
+    }
+  },
+  "weak": {
+    "basketball": {
+      "1": {
+        "interval_s_calibrated": 1.452523971240975,
+        "efficiency_calibrated": 1.0,
+        "interval_s_raw": 1.444966680111111,
+        "efficiency_raw": 1.0,
+        "paths": [
+          "experiments/mgpu/results/modal_20261125/bench2-t/basketball/dp_b1N62_shard_c_20_T-p1.json"
+        ]
+      },
+      "2": {
+        "interval_s_calibrated": 1.406717293176841,
+        "efficiency_calibrated": 1.0325628171959749,
+        "interval_s_raw": 1.399398328166667,
+        "efficiency_raw": 1.0325628171959746,
+        "same_batch_one_gpu_s": 2.280009796949583,
+        "same_batch_speedup": 1.6208017119065576,
+        "same_batch_efficiency": 0.8104008559532788,
+        "paths": [
+          "experiments/mgpu/results/modal_20261125/bench2-t/basketball/dp_b2N62_shard_c_20_T-p2.json"
+        ]
+      },
+      "4": {
+        "interval_s_calibrated": 1.3462658608236893,
+        "efficiency_calibrated": 1.078928028637875,
+        "interval_s_raw": 1.3490166728333324,
+        "efficiency_raw": 1.0711258868848932,
+        "same_batch_one_gpu_s": 4.052961597916896,
+        "same_batch_speedup": 3.010520964586566,
+        "same_batch_efficiency": 0.7526302411466415,
+        "paths": [
+          "experiments/mgpu/results/modal_20261125/bench4-t/basketball/dp_b4N62_shard_c_20_T-p4.json"
+        ]
+      },
+      "8": {
+        "interval_s_calibrated": 1.4409111379955304,
+        "efficiency_calibrated": 1.0080593680895544,
+        "interval_s_raw": 1.5452170073888882,
+        "efficiency_raw": 0.935122169379186,
+        "same_batch_one_gpu_s": 7.6934315830592235,
+        "same_batch_speedup": 5.339282472173581,
+        "same_batch_efficiency": 0.6674103090216976,
+        "paths": [
+          "experiments/mgpu/results/modal_20261125/bench8-t/basketball/dp_b8N62_shard_c_20_T-p8.json"
+        ]
+      }
+    },
+    "juggle": {
+      "1": {
+        "interval_s_calibrated": 1.2086443272222216,
+        "efficiency_calibrated": 1.0,
+        "interval_s_raw": 1.2086443272222216,
+        "efficiency_raw": 1.0,
+        "paths": [
+          "experiments/mgpu/results/modal_20261125/bench2-jg/juggle/dp_b1N62_shard_c_20_T-p1.json"
+        ]
+      },
+      "2": {
+        "interval_s_calibrated": 1.1261260397777733,
+        "efficiency_calibrated": 1.0732762448692974,
+        "interval_s_raw": 1.1261260397777733,
+        "efficiency_raw": 1.0732762448692974,
+        "same_batch_one_gpu_s": 1.9419325343157838,
+        "same_batch_speedup": 1.724436222697594,
+        "same_batch_efficiency": 0.862218111348797,
+        "paths": [
+          "experiments/mgpu/results/modal_20261125/bench2-jg/juggle/dp_b2N62_shard_c_20_T-p2.json"
+        ]
+      },
+      "4": {
+        "interval_s_calibrated": 1.1408810863609888,
+        "efficiency_calibrated": 1.0593955335672833,
+        "interval_s_raw": 1.1357262733888893,
+        "efficiency_raw": 1.064203898018272,
+        "same_batch_one_gpu_s": 3.5343983176842118,
+        "same_batch_speedup": 3.097955045391895,
+        "same_batch_efficiency": 0.7744887613479737,
+        "paths": [
+          "experiments/mgpu/results/modal_20261125/bench4-jg/juggle/dp_b4N62_shard_c_20_T-p4.json"
+        ]
+      },
+      "8": {
+        "interval_s_calibrated": 1.347362913973814,
+        "efficiency_calibrated": 0.8970443780863273,
+        "interval_s_raw": 1.3588920435000016,
+        "efficiency_raw": 0.8894336625220075,
+        "same_batch_one_gpu_s": 6.7983354435789565,
+        "same_batch_speedup": 5.045660210082851,
+        "same_batch_efficiency": 0.6307075262603564,
+        "paths": [
+          "experiments/mgpu/results/modal_20261125/bench8-jg/juggle/dp_b8N62_shard_c_20_T-p8.json"
+        ]
+      }
+    }
+  },
+  "repeated_points": {
+    "basketball": [
+      "4",
+      "8"
+    ],
+    "juggle": [
+      "4"
+    ]
+  },
+  "fixed_work": {
+    "basketball": {
+      "4": {
+        "one_gpu_s": 4.050859251890511,
+        "paths": [
+          "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json",
+          "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b4N62_shard_c_20_T-p4-r2.json",
+          "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b4N62_shard_c_20_T-p4-r3.json"
+        ],
+        "speedup": {
+          "mean": 3.421245455695262,
+          "sd": 0.009044721295796473,
+          "n": 2
+        },
+        "efficiency": {
+          "mean": 0.8553113639238155,
+          "sd": 0.002261180323949118,
+          "n": 2
+        }
+      },
+      "8": {
+        "one_gpu_s": 7.586426576747145,
+        "paths": [
+          "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b8N62_r1v8_shard_c_20_E-p1-v8.json",
+          "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b8N62_shard_c_20_T-p8-r2.json",
+          "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b8N62_shard_c_20_T-p8-r3.json"
+        ],
+        "speedup": {
+          "mean": 6.056468179048402,
+          "sd": 0.01823713312436436,
+          "n": 2
+        },
+        "efficiency": {
+          "mean": 0.7570585223810502,
+          "sd": 0.002279641640545545,
+          "n": 2
+        }
+      }
+    },
+    "juggle": {
+      "4": {
+        "one_gpu_s": 3.6302555957682356,
+        "paths": [
+          "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json",
+          "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b4N62_shard_c_20_T-p4-r2.json",
+          "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b4N62_shard_c_20_T-p4-r3.json"
+        ],
+        "speedup": {
+          "mean": 2.950094040371903,
+          "sd": 0.012852992840877089,
+          "n": 2
+        },
+        "efficiency": {
+          "mean": 0.7375235100929758,
+          "sd": 0.0032132482102192723,
+          "n": 2
+        }
+      }
+    }
+  }
+}

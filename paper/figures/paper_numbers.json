@@ -1,0 +1,661 @@
+{
+  "matched_step_extrapolation": {
+    "basketball": {
+      "wfN250L31": {
+        "train_psnr": 32.411808609331736,
+        "test_psnr_cc": 28.004424387094925,
+        "path": "experiments/g0/results/basketball/wfN250L31_50_cc.json"
+      },
+      "wfcN250L31": {
+        "train_psnr": 33.788209824335,
+        "test_psnr_cc": 28.765113995999705,
+        "path": "experiments/g0/results/basketball/wfcN250L31_50_cc.json"
+      }
+    },
+    "juggle": {
+      "wfN250L31": {
+        "train_psnr": 35.24858185529529,
+        "test_psnr_cc": 30.7163162328759,
+        "path": "experiments/g0/results/juggle/wfN250L31_50_cc.json"
+      },
+      "wfcN250L31": {
+        "train_psnr": 35.4469787196868,
+        "test_psnr_cc": 30.78571703969216,
+        "path": "experiments/g0/results/juggle/wfcN250L31_50_cc.json"
+      }
+    }
+  },
+  "regularizer_weight": {
+    "seqn62_r0.25": {
+      "train_psnr": 33.1821685122074,
+      "test_psnr_cc": 28.668253626142228,
+      "path": "experiments/g0/results/basketball/seqn62_50_cc_r0.25.json"
+    },
+    "wfcN500L62_r0.25": {
+      "train_psnr": 34.59616948976178,
+      "test_psnr_cc": 29.056664135991312,
+      "path": "experiments/g0/results/basketball/wfcN500L62_50_cc_r0.25.json"
+    },
+    "b8N62_r0.25": {
+      "train_psnr": 34.93616815308956,
+      "test_psnr_cc": 29.16965389251709,
+      "path": "experiments/g0/results/basketball/b8N62_50_cc_r0.25.json"
+    },
+    "seqn500_r0.25": {
+      "train_psnr": 34.9719197366243,
+      "test_psnr_cc": 29.064641553528453,
+      "path": "experiments/g0/results/basketball/seqn500_50_cc_r0.25.json"
+    },
+    "seqn62": {
+      "train_psnr": 33.446865368682325,
+      "test_psnr_cc": 28.787232360061335,
+      "path": "experiments/g0/results/basketball/seqn62_50_cc.json"
+    },
+    "wfcN500L62": {
+      "train_psnr": 34.58458562232469,
+      "test_psnr_cc": 29.077461991991317,
+      "path": "experiments/g0/results/basketball/wfcN500L62_50_cc.json"
+    },
+    "b8N62": {
+      "train_psnr": 34.801900676228456,
+      "test_psnr_cc": 29.13417217682819,
+      "path": "experiments/g0/results/basketball/b8N62_50_cc.json"
+    },
+    "seqn500": {
+      "train_psnr": 35.00162294464228,
+      "test_psnr_cc": 29.08184070003276,
+      "path": "experiments/g0/results/basketball/seqn500_50_cc.json"
+    },
+    "seqn62_r4": {
+      "train_psnr": 33.15822496652062,
+      "test_psnr_cc": 28.538278132068868,
+      "path": "experiments/g0/results/basketball/seqn62_50_cc_r4.json"
+    },
+    "wfcN500L62_r4": {
+      "train_psnr": 34.02150413472816,
+      "test_psnr_cc": 28.75829202301648,
+      "path": "experiments/g0/results/basketball/wfcN500L62_50_cc_r4.json"
+    },
+    "b8N62_r4": {
+      "train_psnr": 34.13129082937089,
+      "test_psnr_cc": 28.867160057534978,
+      "path": "experiments/g0/results/basketball/b8N62_50_cc_r4.json"
+    },
+    "seqn500_r4": {
+      "train_psnr": 34.79628123069296,
+      "test_psnr_cc": 29.049455954104054,
+      "path": "experiments/g0/results/basketball/seqn500_50_cc_r4.json"
+    }
+  },
+  "basketball_150_frames": {
+    "seqn62": {
+      "path": "experiments/g0/results/basketball/seqn62_150_cc.json",
+      "first": {
+        "frames": [
+          1,
+          74
+        ],
+        "train_psnr": 33.26007266708082,
+        "test_psnr_cc": 28.737475859152305
+      },
+      "second": {
+        "frames": [
+          75,
+          149
+        ],
+        "train_psnr": 32.87625014505267,
+        "test_psnr_cc": 28.442681941986084
+      },
+      "all": {
+        "frames": [
+          1,
+          149
+        ],
+        "train_psnr": 33.0668734110264,
+        "test_psnr_cc": 28.58908965923642
+      }
+    },
+    "wfcN500L62": {
+      "path": "experiments/g0/results/basketball/wfcN500L62_150_cc.json",
+      "first": {
+        "frames": [
+          1,
+          74
+        ],
+        "train_psnr": 34.386891730674165,
+        "test_psnr_cc": 29.017808546891082
+      },
+      "second": {
+        "frames": [
+          75,
+          149
+        ],
+        "train_psnr": 33.81035500608846,
+        "test_psnr_cc": 28.710936476389566
+      },
+      "all": {
+        "frames": [
+          1,
+          149
+        ],
+        "train_psnr": 34.096688681386055,
+        "test_psnr_cc": 28.863342739591662
+      }
+    },
+    "seqn500": {
+      "path": "experiments/g0/results/basketball/seqn500_150_cc.json",
+      "first": {
+        "frames": [
+          1,
+          74
+        ],
+        "train_psnr": 34.80725994243755,
+        "test_psnr_cc": 29.05415313952678
+      },
+      "second": {
+        "frames": [
+          75,
+          149
+        ],
+        "train_psnr": 34.22457315327208,
+        "test_psnr_cc": 28.72211254755656
+      },
+      "all": {
+        "frames": [
+          1,
+          149
+        ],
+        "train_psnr": 34.51396122305897,
+        "test_psnr_cc": 28.88701861336727
+      }
+    }
+  },
+  "per_frame_contrast": {
+    "regularizer_share": {
+      "dynamic3dgs_basketball": {
+        "share": 0.6057711036020897,
+        "path": "experiments/g0/results/basketball/profile_step.json"
+      },
+      "dynamic3dgs_juggle": {
+        "share": 0.4988048534858957,
+        "path": "experiments/g0/results/juggle/profile_step.json"
+      },
+      "taogs_appearance": {
+        "share": 0.6577668132568603,
+        "path": "experiments/taogs/results/profile_step_appearance.json"
+      },
+      "taogs_motion": {
+        "share": 0.6233076331828111,
+        "path": "experiments/taogs/results/profile_step_motion.json"
+      }
+    },
+    "per_frame_costs": {
+      "basketball": {
+        "B-p8": {
+          "path": "experiments/mgpu/results/modal_20261125/bench8-b/basketball/dp_b8N62_shard_c_50_B-p8.json",
+          "steps": 62,
+          "load_s": 3.7742601450612256,
+          "ms_per_step": 20.713452999327966,
+          "step_time_s": 1.2842340859583339,
+          "load_share_at_static_steps": 0.006073766238112141
+        },
+        "T-p8": {
+          "path": "experiments/mgpu/results/modal_20261125/bench8-t/basketball/dp_b8N62_shard_c_20_T-p8.json",
+          "steps": 62,
+          "load_s": 0.23633550452631885,
+          "ms_per_step": 24.307918047491025,
+          "step_time_s": 1.5070909189444435,
+          "load_share_at_static_steps": 0.00032408576232181337
+        },
+        "C-w8-L62": {
+          "path": "experiments/mgpu/results/modal_20261125/bench8-c/basketball/ho_N500L62_w8_c_50_C-w8-L62.json",
+          "steps": 500,
+          "load_s": 0.05274880673469244,
+          "ms_per_step": 24.36032232942857,
+          "step_time_s": 12.180161164714285,
+          "load_share_at_static_steps": 7.21785834376653e-05,
+          "handoff_ms": {
+            "send": 163.6593953249978,
+            "recv": 100.01860569999863
+          },
+          "frame_interval_s": 1.7898918464779854
+        }
+      },
+      "juggle": {
+        "B-p8": {
+          "path": "experiments/mgpu/results/modal_20261125/bench8-jg/juggle/dp_b8N62_shard_c_50_B-p8.json",
+          "steps": 62,
+          "load_s": 0.6148902658979589,
+          "ms_per_step": 20.174186109542983,
+          "step_time_s": 1.2507995387916648,
+          "load_share_at_static_steps": 0.0010159687278240809
+        },
+        "T-p8": {
+          "path": "experiments/mgpu/results/modal_20261125/bench8-jg/juggle/dp_b8N62_shard_c_20_T-p8.json",
+          "steps": 62,
+          "load_s": 0.1814720015789338,
+          "ms_per_step": 20.77936703225796,
+          "step_time_s": 1.2883207559999934,
+          "load_share_at_static_steps": 0.00029110928691462076
+        },
+        "C-w8-L62": {
+          "path": "experiments/mgpu/results/modal_20261125/bench8-jg/juggle/ho_N500L62_w8_c_50_C-w8-L62.json",
+          "steps": 500,
+          "load_s": 0.04191298606121554,
+          "ms_per_step": 18.547481708326533,
+          "step_time_s": 9.273740854163266,
+          "load_share_at_static_steps": 7.532556480412381e-05,
+          "handoff_ms": {
+            "send": 113.74688549999946,
+            "recv": 72.19053612499806
+          },
+          "frame_interval_s": 1.3383820578455925
+        }
+      }
+    },
+    "camera_steps": {
+      "basketball": {
+        "1": {
+          "steps": 62,
+          "equivalent_steps": 63.43416354776185,
+          "raw_ms_per_step": 22.78891071953401
+        },
+        "2": {
+          "steps": 62,
+          "equivalent_steps": 118.4616346554403,
+          "raw_ms_per_step": 22.087791509856668
+        },
+        "4": {
+          "steps": 62,
+          "equivalent_steps": 201.44098285863936,
+          "raw_ms_per_step": 21.233798095878246
+        },
+        "8": {
+          "steps": 62,
+          "equivalent_steps": 312.5838949820746,
+          "raw_ms_per_step": 24.307918047491025
+        }
+      },
+      "juggle": {
+        "1": {
+          "steps": 62,
+          "equivalent_steps": 63.69051680511401,
+          "raw_ms_per_step": 18.96260832885305
+        },
+        "2": {
+          "steps": 62,
+          "equivalent_steps": 112.72575456360518,
+          "raw_ms_per_step": 17.743927715053815
+        },
+        "4": {
+          "steps": 62,
+          "equivalent_steps": 151.9346800387607,
+          "raw_ms_per_step": 17.835032808243845
+        },
+        "8": {
+          "steps": 62,
+          "equivalent_steps": 186.16442943009676,
+          "raw_ms_per_step": 20.77936703225796
+        }
+      }
+    }
+  },
+  "taogs_high_motion_splits": [
+    {
+      "critical_path_steps": 10000,
+      "split_gpus": 1,
+      "sequential": {
+        "run": "base",
+        "full": {
+          "heldout": 33.49931097498658,
+          "train4": 34.54823589281171
+        },
+        "heldout": 25.225119599767403,
+        "train4": 25.50933965887408
+      }
+    },
+    {
+      "critical_path_steps": 5000,
+      "split_gpus": 2,
+      "frame": {
+        "run": "wfN10000L5000",
+        "full": {
+          "heldout": 33.474101469188795,
+          "train4": null
+        },
+        "heldout": 25.199626570037406,
+        "train4": null
+      }
+    },
+    {
+      "critical_path_steps": 2500,
+      "split_gpus": 4,
+      "sequential": {
+        "run": "app2500",
+        "full": {
+          "heldout": 33.09905051214285,
+          "train4": 33.8953932735976
+        },
+        "heldout": 24.835262583435433,
+        "train4": 24.868157723038028
+      },
+      "frame": {
+        "run": "wfN10000L2500",
+        "full": {
+          "heldout": 33.42674724184914,
+          "train4": null
+        },
+        "heldout": 25.153071436590896,
+        "train4": null
+      },
+      "camera": {
+        "run": "camB4N2500",
+        "full": {
+          "heldout": 33.326648887754246,
+          "train4": 34.25861331551156
+        },
+        "heldout": 25.0570715650149,
+        "train4": 25.22476668361356
+      }
+    },
+    {
+      "critical_path_steps": 1250,
+      "split_gpus": 8,
+      "sequential": {
+        "run": "app1250",
+        "full": {
+          "heldout": 32.67746713545547,
+          "train4": 33.38184439877048
+        },
+        "heldout": 24.423055823142466,
+        "train4": 24.36584299809912
+      },
+      "frame": {
+        "run": "wfN10000L1250",
+        "full": {
+          "heldout": 33.35257226053068,
+          "train4": 34.32940212501574
+        },
+        "heldout": 25.080606829180454,
+        "train4": 25.29286895578796
+      },
+      "camera": {
+        "run": "camB8N1250",
+        "full": {
+          "heldout": 33.19670749302766,
+          "train4": 34.06136821414209
+        },
+        "heldout": 24.93073211474125,
+        "train4": 25.031511817105848
+      }
+    },
+    {
+      "critical_path_steps": 625,
+      "split_gpus": 8,
+      "sequential": {
+        "run": "app625",
+        "full": {
+          "heldout": 32.02062124230778,
+          "train4": 32.63135989399783
+        },
+        "heldout": 23.778482087449635,
+        "train4": 23.63010398650467
+      },
+      "camera": {
+        "run": "camB8N625",
+        "full": {
+          "heldout": 32.84593038184861,
+          "train4": 33.5741544236257
+        },
+        "heldout": 24.588138414761634,
+        "train4": 24.553842924939506
+      }
+    }
+  ],
+  "taogs_full_image_psnr": {
+    "low": 33.49931097498657,
+    "high": 34.54823589281172,
+    "n": 3
+  },
+  "gstream_quality": {
+    "rows": [
+      {
+        "setting": "Sequential, original",
+        "split_gpus": 1,
+        "run": "orig",
+        "delta": {
+          "all": 0.0,
+          "first": 0.0,
+          "second": 0.0
+        },
+        "path": "experiments/gstream/results/orig.json",
+        "psnr": {
+          "all": 34.64862224033901,
+          "first": 34.73291412989298,
+          "second": 34.567702026367186
+        },
+        "train_s": 5.736366232571452,
+        "points_added": 1084.795918367347,
+        "views_per_step": 1,
+        "steps_per_frame": 250,
+        "critical_path_steps": 250,
+        "images_per_frame": 250
+      },
+      {
+        "setting": "Sequential",
+        "split_gpus": 1,
+        "run": "b1s050",
+        "delta": {
+          "all": -0.2701283668985184,
+          "first": -0.16113503774006688,
+          "second": -0.3747619628906236
+        },
+        "path": "experiments/gstream/results/b1s050.json",
+        "psnr": {
+          "all": 34.37849387344049,
+          "first": 34.571779092152916,
+          "second": 34.19294006347656
+        },
+        "train_s": 2.891035620489767,
+        "points_added": 1944.204081632653,
+        "views_per_step": 1,
+        "steps_per_frame": 125,
+        "critical_path_steps": 125,
+        "images_per_frame": 125
+      },
+      {
+        "setting": "Camera split",
+        "split_gpus": 2,
+        "run": "b2s050",
+        "delta": {
+          "all": -0.007688172009530092,
+          "first": 0.07339493433634914,
+          "second": -0.08552795410156477
+        },
+        "path": "experiments/gstream/results/b2s050.json",
+        "psnr": {
+          "all": 34.64093406832948,
+          "first": 34.80630906422933,
+          "second": 34.48217407226562
+        },
+        "train_s": 5.477782633143148,
+        "points_added": 1300.8163265306123,
+        "views_per_step": 2,
+        "steps_per_frame": 125,
+        "critical_path_steps": 125,
+        "images_per_frame": 250
+      },
+      {
+        "setting": "Sequential",
+        "split_gpus": 1,
+        "run": "b1s025",
+        "delta": {
+          "all": -0.7783898334113957,
+          "first": -0.4376961390177385,
+          "second": -1.1054557800292955
+        },
+        "path": "experiments/gstream/results/b1s025.json",
+        "psnr": {
+          "all": 33.87023240692761,
+          "first": 34.295217990875244,
+          "second": 33.46224624633789
+        },
+        "train_s": 1.4971606061837,
+        "points_added": 4928.9795918367345,
+        "views_per_step": 1,
+        "steps_per_frame": 63,
+        "critical_path_steps": 63,
+        "images_per_frame": 63
+      },
+      {
+        "setting": "Camera split",
+        "split_gpus": 4,
+        "run": "b4s025",
+        "delta": {
+          "all": -0.25373474432498,
+          "first": -0.03387165069580078,
+          "second": -0.4648033142089858
+        },
+        "path": "experiments/gstream/results/b4s025.json",
+        "psnr": {
+          "all": 34.39488749601403,
+          "first": 34.69904247919718,
+          "second": 34.1028987121582
+        },
+        "train_s": 5.439893531285559,
+        "points_added": 2361.469387755102,
+        "views_per_step": 4,
+        "steps_per_frame": 63,
+        "critical_path_steps": 63,
+        "images_per_frame": 252
+      },
+      {
+        "setting": "Frame split",
+        "split_gpus": 4,
+        "run": "handoff_p4",
+        "delta": {
+          "all": -0.24519612837811167,
+          "first": -0.08768542607624852,
+          "second": -0.3964064025878926
+        },
+        "path": "experiments/gstream/results/handoff_p4.json",
+        "psnr": {
+          "all": 34.4034261119609,
+          "first": 34.645228703816734,
+          "second": 34.171295623779294
+        },
+        "train_s": 5.704734473775697,
+        "points_added": 1209,
+        "views_per_step": 1,
+        "steps_per_frame": 250,
+        "critical_path_steps": 62,
+        "images_per_frame": 250
+      },
+      {
+        "setting": "Camera split",
+        "split_gpus": 8,
+        "run": "b8s0125",
+        "delta": {
+          "all": -0.8383768042739561,
+          "first": -0.44340531031290453,
+          "second": -1.21754943847656
+        },
+        "path": "experiments/gstream/results/b8s0125.json",
+        "psnr": {
+          "all": 33.81024543606505,
+          "first": 34.28950881958008,
+          "second": 33.350152587890626
+        },
+        "train_s": 5.5298755855915545,
+        "points_added": 6184.836734693878,
+        "views_per_step": 8,
+        "steps_per_frame": 32,
+        "critical_path_steps": 32,
+        "images_per_frame": 256
+      },
+      {
+        "setting": "Frame split",
+        "split_gpus": 8,
+        "run": "handoff_p8",
+        "delta": {
+          "all": -0.38155863236408294,
+          "first": -0.21631336212158203,
+          "second": -0.5401940917968773
+        },
+        "path": "experiments/gstream/results/handoff_p8.json",
+        "psnr": {
+          "all": 34.267063607974926,
+          "first": 34.5166007677714,
+          "second": 34.02750793457031
+        },
+        "train_s": 5.721028496877492,
+        "points_added": 1432.1632653061224,
+        "views_per_step": 1,
+        "steps_per_frame": 250,
+        "critical_path_steps": 31,
+        "images_per_frame": 250
+      }
+    ],
+    "unmodified": {
+      "path": "experiments/gstream/results/baseline_50.json",
+      "psnr": {
+        "all": 34.64316263004225,
+        "first": 34.728124936421715,
+        "second": 34.56159881591797
+      },
+      "train_s": null,
+      "points_added": null
+    }
+  },
+  "camera_independent_shares": [
+    {
+      "pipeline": "Dynamic 3D Gaussians",
+      "case": "Basketball",
+      "loss": 0.6057711036020897,
+      "all": 0.6356841895932993,
+      "path": "experiments/g0/results/basketball/profile_step.json"
+    },
+    {
+      "pipeline": "Dynamic 3D Gaussians",
+      "case": "Juggle",
+      "loss": 0.4988048534858957,
+      "all": 0.5378766603234103,
+      "path": "experiments/g0/results/juggle/profile_step.json"
+    },
+    {
+      "pipeline": "TaoGS",
+      "case": "Appearance stage",
+      "loss": 0.6577668132568603,
+      "all": null,
+      "path": "experiments/taogs/results/profile_step_appearance.json"
+    },
+    {
+      "pipeline": "TaoGS",
+      "case": "Motion stage",
+      "loss": 0.6233076331828111,
+      "all": null,
+      "path": "experiments/taogs/results/profile_step_motion.json"
+    },
+    {
+      "pipeline": "3DGStream",
+      "case": "Stage 1",
+      "loss": 0.0,
+      "all": 0.13552791707674064,
+      "path": "experiments/gstream/results/profile_step.json"
+    },
+    {
+      "pipeline": "3DGStream",
+      "case": "Stage 2",
+      "loss": 0.0,
+      "all": 0.035581234545576615,
+      "path": "experiments/gstream/results/profile_step.json"
+    },
+    {
+      "pipeline": "3DGStream",
+      "case": "Frame, step-weighted",
+      "loss": 0.0,
+      "all": 0.09783997179832736,
+      "path": "experiments/gstream/results/profile_step.json"
+    }
+  ]
+}

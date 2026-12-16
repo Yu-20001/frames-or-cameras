@@ -1,0 +1,81 @@
+xFormers not available
+/usr/local/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[rank0]:[W1127 09:30:20.292716164 ProcessGroupNCCL.cpp:4718] [PG ID 0 PG GUID 0 Rank 0]  using GPU 0 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can pecify device_id in init_process_group() to force use of a particular device.
+[rank0]:[W1127 09:30:22.406379703 ProcessGroupNCCL.cpp:1479] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+W1127 09:30:23.314000 26 site-packages/torch/multiprocessing/spawn.py:169] Terminating process 37 via signal SIGTERM
+Traceback (most recent call last):
+  File "/workspace/experiments/taogs/mgpu_appearance.py", line 539, in <module>
+    main()
+  File "/workspace/experiments/taogs/mgpu_appearance.py", line 532, in main
+    mp.spawn(run_rank, args=(args, Path(private_root)), nprocs=args.ranks, join=True)
+  File "/usr/local/lib/python3.11/site-packages/torch/multiprocessing/spawn.py", line 340, in spawn
+    return start_processes(fn, args, nprocs, join, daemon, start_method="spawn")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/multiprocessing/spawn.py", line 296, in start_processes
+    while not context.join():
+              ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/multiprocessing/spawn.py", line 215, in join
+    raise ProcessRaisedException(msg, error_index, failed_process.pid)
+torch.multiprocessing.spawn.ProcessRaisedException: 
+
+-- Process 0 terminated with the following error:
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/torch/multiprocessing/spawn.py", line 90, in _wrap
+    fn(i, *args)
+  File "/workspace/experiments/taogs/mgpu_appearance.py", line 468, in run_rank
+    train_rank(args, rank, private_root)
+  File "/workspace/experiments/taogs/mgpu_appearance.py", line 399, in train_rank
+    dist.barrier()  # rank 0 has written frame t-1's checkpoint
+    ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py", line 4635, in barrier
+    work = group.barrier(opts=opts)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+torch.distributed.DistBackendError: NCCL error in: /pytorch/torch/csrc/distributed/c10d/NCCLUtils.cpp:77, invalid usage (run with NCCL_DEBUG=WARN for details), NCCL version 2.26.2
+ncclInvalidUsage: This usually reflects invalid usage of NCCL library.
+Last error:
+Duplicate GPU detected : rank 0 and rank 1 both on CUDA device d6000
+
+MGPU_GPU rank 0: cuda:0 uuid=febaf2f1-6453-def8-9fbc-be92e2b050c4 pci=0000:10:1d.0 CUDA_VISIBLE_DEVICES=0,1
+MGPU_GPU rank 0 sees all ranks: rank 0: uuid=febaf2f1-6453-def8-9fbc-be92e2b050c4 pci=0000:10:1d.0 visible=0,1; rank 1: uuid=cae096e1-dd33-8862-04cf-864c6919c3f1 pci=0000:20:1d.0 visible=1,0; shared GPUs: none
+NCCL version 2.26.2+cuda12.2
+xFormers not available
+[09:45:13] Training appearance: 0                                                                        train.py:mgpu:2 [27/11 09:45:13]
+Output folder: /tmp/taogs-bench/out/T-prof-p2-replicate-N100-K2/appearance [27/11 09:45:13]
+motion gs:  torch.Size([20000, 62]) [27/11 09:45:13]
+current_aval_number:  19716 [27/11 09:45:13]
+[09:45:13] Loading ply file :                                                                      gaussian_model.py:511 [27/11 09:45:13]
+           /tmp/taogs-bench/out/T-prof-p2-replicate-N100-K2/appearance/ckt/point_cloud_0.ply                             [27/11 09:45:13]
+           Loading ply file :  /tmp/taogs-bench/base/motion/track/ckt/point_cloud_0.ply            gaussian_model.py:511 [27/11 09:45:13]
+torch.Size([19716, 9]) [27/11 09:45:14]
+(177444, 3) [27/11 09:45:14]
+(19716, 3) [27/11 09:45:14]
+[09:45:14] Loading ply file :  /tmp/taogs-bench/base/motion/track/ckt/point_cloud_1.ply            gaussian_model.py:511 [27/11 09:45:14]
+new mask:  tensor(378, device='cuda:0') [27/11 09:45:14]
+           tensor(0.0010, device='cuda:0', grad_fn=<MinBackward1>)                                gaussian_model.py:1214 [27/11 09:45:14]
+           Sanitized edge-init attributes: children=3402 opacity_divisor=9                        gaussian_model.py:1254 [27/11 09:45:14]
+           Edge-based init done: 3402 new points created.                                         gaussian_model.py:1278 [27/11 09:45:14]
+[09:45:17] Number of points after densify :  180846                                                         train.py:600 [27/11 09:45:17]
+11111123132132131 [27/11 09:45:17]
+tensor(180845, device='cuda:0') [27/11 09:45:17]
+torch.Size([20094, 9]) [27/11 09:45:17]
+torch.Size([180846, 3]) [27/11 09:45:17]
+           Training appearance: 1                                                                        train.py:mgpu:2 [27/11 09:45:17]
+Output folder: /tmp/taogs-bench/out/T-prof-p2-replicate-N100-K2/appearance [27/11 09:45:17]
+Reading sequence cameras [27/11 09:45:17]
+Reading Training Transforms [27/11 09:45:17]
+fetch [27/11 09:45:18]
+Loading Training Cameras [27/11 09:45:18]
+Loading Test Cameras [27/11 09:45:20]
+[09:45:20] Loading dynamic point cloud                                                                    __init__.py:84 [27/11 09:45:20]
+           /tmp/taogs-bench/out/T-prof-p2-replicate-N100-K2/appearance/cpc/point_cloud_1.ply                             [27/11 09:45:20]
+[09:45:20] Loading ply file :                                                                      gaussian_model.py:511 [27/11 09:45:20]
+           /tmp/taogs-bench/out/T-prof-p2-replicate-N100-K2/appearance/cpc/point_cloud_1.ply                             [27/11 09:45:20]
+number of gaussians: 180846 [27/11 09:45:20]
+Training progress:   0%|          | 0/100 [00:00<?, ?it/s]Training progress:   0%|          | 0/100 [00:02<?, ?it/s, Loss=0.0013813, rgb_loss=0.0027167, scaling=0.0000000, rigid=0.0000001, reg_pos=0.0000137, reg_col=0.0000320]Training progress: 100%|██████████| 100/100 [00:02<00:00, 49.46it/s, Loss=0.0013813, rgb_loss=0.0027167, scaling=0.0000000, rigid=0.0000001, reg_pos=0.0000137, reg_col=0.0000320]Training progress: 100%|██████████| 100/100 [00:02<00:00, 49.46it/s, Loss=0.0013813, rgb_loss=0.0027167, scaling=0.0000000, rigid=0.0000001, reg_pos=0.0000137, reg_col=0.0000320]
+CHECK_REPLICAS frame 1: ranks=2 start_diff=0 end_diff=0 OK [27/11 09:45:23]
+MGPU frame 1 done in 11s (N=100, P=2, reg=replicate, load 3.0s, 19.51 ms/step) [27/11 09:45:23]
+MGPU_DONE

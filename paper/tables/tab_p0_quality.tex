@@ -1,0 +1,18 @@
+\begin{table}[!ht]
+\centering
+\caption{Hardware against emulation for the mixed splits, frames 1--49. \emph{Mean} is the mean per-frame difference, hardware minus emulation; \emph{Max} the largest absolute difference of a frame. The $4\times2$ hardware run has 248 steps, its emulation 250.}
+\label{tab:p0-quality}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lllrrrrrrrr@{}}
+\toprule
+Scene & Mix & Emulation & \multicolumn{4}{c}{Test CC (dB)} & \multicolumn{4}{c}{Training PSNR (dB)} \\
+ &  &  & HW & Emu. & Mean & Max & HW & Emu. & Mean & Max \\
+\midrule
+Basketball & 2$\times$2 & \texttt{wfcN124L62b2} & 29.08 & 29.08 & -0.000 & 0.081 & 34.50 & 34.50 & +0.006 & 0.104 \\
+Basketball & 2$\times$4 & \texttt{wfcN124L62b4} & 29.15 & 29.14 & +0.004 & 0.085 & 34.81 & 34.80 & +0.004 & 0.072 \\
+Basketball & 4$\times$2 & \texttt{wfcN250L62b2} & 29.13 & 29.12 & +0.013 & 0.083 & 34.75 & 34.74 & +0.007 & 0.122 \\
+Juggle & 2$\times$2 & \texttt{wfcN124L62b2} & 30.92 & 30.92 & +0.001 & 0.053 & 35.80 & 35.80 & +0.005 & 0.120 \\
+\bottomrule
+\end{tabular}
+\end{table}

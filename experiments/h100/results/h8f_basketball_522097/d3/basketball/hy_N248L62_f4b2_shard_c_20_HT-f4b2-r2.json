@@ -1,0 +1,176 @@
+{
+ "seq": "basketball",
+ "sched": "wfcN248L62b2",
+ "frames_done": 20,
+ "complete": true,
+ "per_frame": [
+  {
+   "frame": 0
+  },
+  {
+   "frame": 1,
+   "seconds": 3.9618706150213256
+  },
+  {
+   "frame": 2,
+   "seconds": 3.6596205350069795
+  },
+  {
+   "frame": 3,
+   "seconds": 3.712426746991696
+  },
+  {
+   "frame": 4,
+   "seconds": 3.7430571069999132
+  },
+  {
+   "frame": 5,
+   "seconds": 3.7409980200172868
+  },
+  {
+   "frame": 6,
+   "seconds": 3.776585123996483
+  },
+  {
+   "frame": 7,
+   "seconds": 3.7632629190047737
+  },
+  {
+   "frame": 8,
+   "seconds": 3.8000030829862226
+  },
+  {
+   "frame": 9,
+   "seconds": 3.99698137602536
+  },
+  {
+   "frame": 10,
+   "seconds": 4.02047841498279
+  },
+  {
+   "frame": 11,
+   "seconds": 3.980661678011529
+  },
+  {
+   "frame": 12,
+   "seconds": 3.849245669989614
+  },
+  {
+   "frame": 13,
+   "seconds": 3.8000807409989648
+  },
+  {
+   "frame": 14,
+   "seconds": 3.8039165230002254
+  },
+  {
+   "frame": 15,
+   "seconds": 3.840703024994582
+  },
+  {
+   "frame": 16,
+   "seconds": 3.8205512300191913
+  },
+  {
+   "frame": 17,
+   "seconds": 3.8004096979857422
+  },
+  {
+   "frame": 18,
+   "seconds": 3.73411744000623
+  },
+  {
+   "frame": 19,
+   "seconds": 3.7093085380038247
+  }
+ ],
+ "config": {
+  "seq": "basketball",
+  "frames": 20,
+  "groups": 4,
+  "ranks_per_group": 2,
+  "N": 248,
+  "L": 62,
+  "reg": "shard",
+  "compile": true,
+  "backend": "nccl",
+  "devices": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "seed": 1,
+  "eval": "skip",
+  "no_prefetch": false,
+  "tag": "_HT-f4b2-r2",
+  "F": 4,
+  "B": 2,
+  "prefetch": true,
+  "gpu_names": [
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3"
+  ],
+  "torch_version": "2.7.1+cu128",
+  "gaussians": 377102,
+  "compile_eager_terms": [
+   "background_rotation_normalization"
+  ]
+ },
+ "timing": {
+  "startup_s": 29.26141752899275,
+  "warmup_s": 12.027158351993421,
+  "compile_s": 2.160015352012124,
+  "total_s": 22.327749967575073,
+  "frame_interval_s": 1.0358218908309937,
+  "frame_interval_median_s": 1.0324223041534424,
+  "ms_per_step": 15.389278116307882,
+  "handoff_ms": {
+   "send": 42.92638564116454,
+   "recv": 27.330304714269005
+  },
+  "handoff_bytes": 92016520,
+  "idle_s": [
+   4.042504314042162,
+   0.9329879620054271,
+   2.1580274200532585,
+   3.1160394469916355
+  ],
+  "load_s": 0.01879141321038141,
+  "load_wait_s": 0.011593522249313537,
+  "upload_s": 0.008923303190385923,
+  "decode_s": 0.03736353840213269,
+  "exchange_s": 0.0022105736017692832,
+  "replica_max_diff": 0.0,
+  "peak_allocated_bytes": [
+   875739136,
+   883975680,
+   875739136,
+   883975680,
+   875739136,
+   883975680,
+   875739136,
+   883975680
+  ],
+  "peak_reserved_bytes": [
+   1019215872,
+   1061158912,
+   1019215872,
+   1061158912,
+   1019215872,
+   1061158912,
+   1019215872,
+   1061158912
+  ]
+ }
+}

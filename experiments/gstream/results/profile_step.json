@@ -1,0 +1,65 @@
+{
+ "method": "3DGStream",
+ "scene": "flame_steak",
+ "frame": 5,
+ "gaussians": 280768,
+ "gaussians_added_s2": [
+  13837,
+  784
+ ],
+ "cameras": 20,
+ "resolution": [
+  1345,
+  1008
+ ],
+ "iterations_s1": 150,
+ "iterations_s2": 100,
+ "stage1": {
+  "steps": 150,
+  "plain_ms_per_step": 23.968842726668907,
+  "segmented_ms": {
+   "ntc_forward": 1.0386074133445315,
+   "render": 1.9602711800447044,
+   "image_loss": 3.1137299333204282,
+   "backward_loss": 2.7852427532949755,
+   "backward_render": 13.203584480033896,
+   "backward_ntc": 2.0444440933836936,
+   "densify": 0.07125948001582097,
+   "optimizer": 0.23025259996453923
+  },
+  "segmented_total_ms": 24.44739193340259,
+  "segmented_over_plain": 1.0199654698472873,
+  "camera_independent_ms": 3.313304106692764,
+  "camera_independent_share": 0.13552791707674064,
+  "reg_share": 0.0
+ },
+ "stage2": {
+  "steps": 100,
+  "plain_ms_per_step": 21.508988780005893,
+  "segmented_ms": {
+   "render": 2.1217337500820577,
+   "image_loss": 3.115380399976857,
+   "backward_loss": 2.792574070044793,
+   "backward_render": 13.379075989942066,
+   "densify": 0.2556202199230029,
+   "optimizer": 0.5342340300921933
+  },
+  "segmented_total_ms": 22.19861846006097,
+  "segmented_over_plain": 1.0320623943370195,
+  "camera_independent_ms": 0.7898542500151962,
+  "camera_independent_share": 0.035581234545576615,
+  "reg_share": 0.0
+ },
+ "frame_weighted": {
+  "plain_ms_per_step": 22.9849011480037,
+  "camera_independent_share": 0.09783997179832736,
+  "reg_share": 0.0
+ },
+ "last_loss": {
+  "stage1_segmented": 0.02271636761724949,
+  "stage2_segmented": 0.021406400948762894
+ },
+ "gpu": "NVIDIA GeForce RTX 5070 Ti",
+ "other_gpu_procs": 3,
+ "gpu_mem_peak_mib": 1844.64013671875
+}

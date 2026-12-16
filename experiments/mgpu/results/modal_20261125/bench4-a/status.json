@@ -1,0 +1,38 @@
+[
+  {
+    "id": "A-p4-replicate-eager",
+    "rc": 0,
+    "seconds": 36.931,
+    "skipped": false
+  },
+  {
+    "id": "A-p4-replicate-compile",
+    "rc": 0,
+    "seconds": 79.961,
+    "skipped": false
+  },
+  {
+    "id": "A-p4-rank0-eager",
+    "rc": 0,
+    "seconds": 36.64,
+    "skipped": false
+  },
+  {
+    "id": "A-p4-rank0-compile",
+    "rc": 0,
+    "seconds": 31.996,
+    "skipped": false
+  },
+  {
+    "id": "A-p4-shard-eager",
+    "rc": 0,
+    "seconds": 30.669,
+    "skipped": false
+  },
+  {
+    "id": "A-p4-shard-compile",
+    "rc": 0,
+    "seconds": 72.428,
+    "skipped": false
+  }
+]

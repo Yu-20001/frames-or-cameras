@@ -1,0 +1,94 @@
+{
+ "seq": "juggle",
+ "sched": "wfcN124L62b2",
+ "frames_done": 4,
+ "complete": true,
+ "per_frame": [
+  {
+   "frame": 0
+  },
+  {
+   "frame": 1,
+   "seconds": 1.9623410750027688
+  },
+  {
+   "frame": 2,
+   "seconds": 1.6307079910002358
+  },
+  {
+   "frame": 3,
+   "seconds": 1.6132313159978366
+  }
+ ],
+ "config": {
+  "seq": "juggle",
+  "frames": 4,
+  "groups": 2,
+  "ranks_per_group": 2,
+  "N": 124,
+  "L": 62,
+  "reg": "shard",
+  "compile": true,
+  "backend": "nccl",
+  "devices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "seed": 1,
+  "eval": "skip",
+  "no_prefetch": false,
+  "tag": "_W-HT-f2b2",
+  "F": 2,
+  "B": 2,
+  "prefetch": true,
+  "gpu_names": [
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3"
+  ],
+  "torch_version": "2.7.1+cu128",
+  "gaussians": 342287,
+  "compile_eager_terms": [
+   "background_rotation_normalization"
+  ]
+ },
+ "timing": {
+  "startup_s": 57.57198453000092,
+  "warmup_s": 48.21915137700125,
+  "compile_s": 44.5002106039974,
+  "total_s": 3.6721017360687256,
+  "frame_interval_s": null,
+  "frame_interval_median_s": null,
+  "ms_per_step": 13.995377370970003,
+  "handoff_ms": {
+   "send": null,
+   "recv": null
+  },
+  "handoff_bytes": 83521660,
+  "idle_s": [
+   1.1649646239966387,
+   0.055334222997771576
+  ],
+  "load_s": 0.03206588733398045,
+  "load_wait_s": 0.034217868000268936,
+  "upload_s": 0.009057530001882697,
+  "decode_s": 0.0379278919990611,
+  "exchange_s": 0.00213923399860505,
+  "replica_max_diff": 0.0,
+  "peak_allocated_bytes": [
+   767546368,
+   763693056,
+   767546368,
+   765426688
+  ],
+  "peak_reserved_bytes": [
+   836763648,
+   834666496,
+   836763648,
+   857735168
+  ]
+ }
+}

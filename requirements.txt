@@ -1,0 +1,9 @@
+# Installed by scripts/setup.sh after torch==2.7.1 (cu128 index).
+numpy==2.4.6
+open3d==0.20.0
+pillow==13.0.0
+tqdm==4.70.1
+matplotlib==3.11.2
+pytest==9.2.0
+setuptools==78.1.0
+wheel==0.48.0

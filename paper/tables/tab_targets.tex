@@ -1,0 +1,42 @@
+\begin{tabular}{@{}llrrrrrrrr@{}}
+\toprule
+Split, GPUs & Config. & Test CC & Margin & Train & Margin & Frame & $n$ & \multicolumn{2}{c}{Speedup over} \\
+ &  & (dB) & (dB) & (dB) & (dB) & (s) &  & one GPU & original \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Basketball, target A (test $\ge29.030$, train $\ge35.209$~dB; original $1\times2000$: 41.66~s)}} \\
+One GPU, fastest & 4$\times$295$^{\ddagger}$ & 29.12 & $+0.087$ & 35.26 & $+0.053$ & 18.57 & 1 & 1.00$\times$ & 2.24$\times$ \\
+Camera, 4 & 4$\times$500 & 29.10 & $+0.074$ & 35.36 & $+0.152$ & 9.56{\scriptsize$\pm$0.04} & 2 & 1.94{\scriptsize$\pm$0.01}$\times$ & 4.36{\scriptsize$\pm$0.02}$\times$ \\
+Camera, 8 & 8$\times$250 & 29.13 & $+0.097$ & 35.33 & $+0.117$ & 4.96{\scriptsize$\pm{<}0.01$} & 3 & 3.74{\scriptsize$\pm{<}0.01$}$\times$ & 8.40{\scriptsize$\pm{<}0.01$}$\times$ \\
+Frame, 4 & 500/125 & 29.11 & $+0.075$ & 34.79 & $-0.418$ & 2.62{\scriptsize$\pm$0.01} & 3 & \multicolumn{2}{c}{\emph{unmet}} \\
+Frame, 8 & 500/62 (GPU) & 29.07 & $+0.043$ & 34.60 & $-0.610$ & 1.40 & 1 & \multicolumn{2}{c}{\emph{unmet}} \\
+Mixed, 4 & 2$\times$2, 124/62 & 29.08 & $+0.047$ & 34.50 & $-0.705$ & 1.30{\scriptsize$\pm$0.01} & 3 & \multicolumn{2}{c}{\emph{unmet}} \\
+Mixed, 8 & 2$\times$4, 124/62 & 29.15 & $+0.117$ & 34.81 & $-0.404$ & 1.37{\scriptsize$\pm$0.01} & 3 & \multicolumn{2}{c}{\emph{unmet}} \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Basketball, target B (test $\ge29.030$~dB; original $1\times2000$: 41.66~s)}} \\
+One GPU, fastest & 1$\times$158$^{\ddagger}$$^{\dagger}$ & 29.03 & $+0.004$ & 34.41 & ($-0.795$) & 3.47 & 1 & 1.00$\times$ & 12.02$\times$ \\
+Camera, 4 & 4$\times$62 & 29.10 & $+0.067$ & 34.58 & ($-0.633$) & 1.18{\scriptsize$\pm{<}0.01$} & 2 & 2.93{\scriptsize$\pm$0.01}$\times$ & 35.18{\scriptsize$\pm$0.09}$\times$ \\
+Camera, 8 & 8$\times$62 & 29.15 & $+0.118$ & 34.80 & ($-0.409$) & 1.25{\scriptsize$\pm{<}0.01$} & 2 & 2.77{\scriptsize$\pm$0.01}$\times$ & 33.25{\scriptsize$\pm$0.10}$\times$ \\
+Frame, 4 & 372/93 & 29.08 & $+0.052$ & 34.63 & ($-0.578$) & 2.17{\scriptsize$\pm$0.01} & 2 & 1.60{\scriptsize$\pm$0.01}$\times$ & 19.22{\scriptsize$\pm$0.07}$\times$ \\
+Frame, 8 & 500/62 (GPU) & 29.07 & $+0.043$ & 34.60 & ($-0.610$) & 1.40 & 1 & 2.48$\times$ & 29.82$\times$ \\
+Mixed, 4 & 2$\times$2, 124/62 & 29.08 & $+0.047$ & 34.50 & ($-0.705$) & 1.30{\scriptsize$\pm$0.01} & 3 & 2.66{\scriptsize$\pm$0.02}$\times$ & 31.94{\scriptsize$\pm$0.21}$\times$ \\
+Mixed, 8 & 2$\times$4, 124/62 & 29.15 & $+0.117$ & 34.81 & ($-0.404$) & 1.37{\scriptsize$\pm$0.01} & 3 & 2.53{\scriptsize$\pm$0.01}$\times$ & 30.40{\scriptsize$\pm$0.16}$\times$ \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Juggle, target A (test $\ge30.831$, train $\ge36.387$~dB; original $1\times2000$: 36.29~s)}} \\
+One GPU, fastest & 8$\times$141$^{\ddagger}$ & 30.96 & $+0.132$ & 36.39 & $+0.004$ & 15.21 & 1 & 1.00$\times$ & 2.39$\times$ \\
+Camera, 4 & 4$\times$500 & 30.91 & $+0.081$ & 36.53 & $+0.141$ & 8.92{\scriptsize$\pm$0.05} & 2 & 1.70{\scriptsize$\pm$0.01}$\times$ & 4.07{\scriptsize$\pm$0.02}$\times$ \\
+Camera, 8 & 8$\times$250 & 30.95 & $+0.117$ & 36.51 & $+0.123$ & 4.57{\scriptsize$\pm$0.05} & 3 & 3.33{\scriptsize$\pm$0.03}$\times$ & 7.94{\scriptsize$\pm$0.08}$\times$ \\
+Frame, 4 & 500/125 & 30.87 & $+0.043$ & 35.98 & $-0.411$ & 2.72{\scriptsize$\pm$0.01} & 3 & \multicolumn{2}{c}{\emph{unmet}} \\
+Frame, 8 & 500/62 (GPU) & 30.89 & $+0.062$ & 35.71 & $-0.678$ & 1.90 & 1 & \multicolumn{2}{c}{\emph{unmet}} \\
+Mixed, 4 & 2$\times$2, 124/62 & 30.92 & $+0.091$ & 35.80 & $-0.584$ & 1.51{\scriptsize$\pm$0.01} & 3 & \multicolumn{2}{c}{\emph{unmet}} \\
+Mixed, 8 & -- & -- & -- & -- & -- & -- & -- & -- & -- \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Juggle, target B (test $\ge30.831$~dB; original $1\times2000$: 36.29~s)}} \\
+One GPU, fastest & 4$\times$31$^{\ddagger}$ & 30.85 & $+0.014$ & 35.39 & ($-0.998$) & 1.76 & 1 & 1.00$\times$ & 20.60$\times$ \\
+Camera, 4 & 4$\times$62 & 30.92 & $+0.086$ & 35.82 & ($-0.566$) & 1.23{\scriptsize$\pm$0.01} & 2 & 1.43{\scriptsize$\pm$0.01}$\times$ & 29.49{\scriptsize$\pm$0.13}$\times$ \\
+Camera, 8 & 8$\times$31 & 30.92 & $+0.084$ & 35.64 & ($-0.748$) & 0.82{\scriptsize$\pm$0.25} & 2 & 2.25{\scriptsize$\pm$0.68}$\times$ & 46.27{\scriptsize$\pm$14.01}$\times$ \\
+Frame, 4 & 248/62 (GPU) & 30.86 & $+0.029$ & 35.62 & ($-0.772$) & 1.17 & 1 & 1.51$\times$ & 31.08$\times$ \\
+Frame, 8 & 500/62 (GPU) & 30.89 & $+0.062$ & 35.71 & ($-0.678$) & 1.90 & 1 & 0.93$\times$ & 19.14$\times$ \\
+Mixed, 4 & 2$\times$2, 124/62 & 30.92 & $+0.091$ & 35.80 & ($-0.584$) & 1.51{\scriptsize$\pm$0.01} & 3 & 1.17{\scriptsize$\pm$0.01}$\times$ & 24.07{\scriptsize$\pm$0.16}$\times$ \\
+Mixed, 8 & --$^{\mathrm{s}}$ & -- & -- & -- & -- & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}

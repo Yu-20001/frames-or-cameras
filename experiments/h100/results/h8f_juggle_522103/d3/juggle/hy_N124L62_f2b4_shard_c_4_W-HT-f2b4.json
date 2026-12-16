@@ -1,0 +1,110 @@
+{
+ "seq": "juggle",
+ "sched": "wfcN124L62b4",
+ "frames_done": 4,
+ "complete": true,
+ "per_frame": [
+  {
+   "frame": 0
+  },
+  {
+   "frame": 1,
+   "seconds": 1.9580348819872597
+  },
+  {
+   "frame": 2,
+   "seconds": 1.6199143250123598
+  },
+  {
+   "frame": 3,
+   "seconds": 1.5914971159945708
+  }
+ ],
+ "config": {
+  "seq": "juggle",
+  "frames": 4,
+  "groups": 2,
+  "ranks_per_group": 4,
+  "N": 124,
+  "L": 62,
+  "reg": "shard",
+  "compile": true,
+  "backend": "nccl",
+  "devices": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "seed": 1,
+  "eval": "skip",
+  "no_prefetch": false,
+  "tag": "_W-HT-f2b4",
+  "F": 2,
+  "B": 4,
+  "prefetch": true,
+  "gpu_names": [
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3"
+  ],
+  "torch_version": "2.7.1+cu128",
+  "gaussians": 342287,
+  "compile_eager_terms": [
+   "background_rotation_normalization"
+  ]
+ },
+ "timing": {
+  "startup_s": 69.65458816599858,
+  "warmup_s": 52.89330457500182,
+  "compile_s": 43.70672700200521,
+  "total_s": 3.6767477989196777,
+  "frame_interval_s": null,
+  "frame_interval_median_s": null,
+  "ms_per_step": 13.896361083317716,
+  "handoff_ms": {
+   "send": null,
+   "recv": null
+  },
+  "handoff_bytes": 83521660,
+  "idle_s": [
+   1.1739120429992909,
+   0.07006602898763958
+  ],
+  "load_s": 0.025407241662226927,
+  "load_wait_s": 0.02488698100205511,
+  "upload_s": 0.008336282990057953,
+  "decode_s": 0.024449191987514496,
+  "exchange_s": 0.001383927505230531,
+  "replica_max_diff": 0.0,
+  "peak_allocated_bytes": [
+   732012544,
+   738316800,
+   735922176,
+   737632768,
+   732655616,
+   737854464,
+   737916928,
+   737632768
+  ],
+  "peak_reserved_bytes": [
+   882900992,
+   834666496,
+   803209216,
+   853540864,
+   855638016,
+   845152256,
+   790626304,
+   853540864
+  ]
+ }
+}

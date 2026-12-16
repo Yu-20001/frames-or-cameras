@@ -1,0 +1,10 @@
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{2 GPUs} & \multicolumn{2}{c}{4 GPUs} \\
+Regularizer & Eager & Comp. & Eager & Comp. \\
+\midrule
+Replicate & 36.09 & 24.80 & 35.58 & 24.81 \\
+Rank zero & 35.17 & 23.57 & 34.26 & 23.06 \\
+Shard & 29.16 & 22.13 & 25.39 & 21.01 \\
+\bottomrule
+\end{tabular}

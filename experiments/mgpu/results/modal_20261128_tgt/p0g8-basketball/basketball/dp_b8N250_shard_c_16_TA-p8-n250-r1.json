@@ -1,0 +1,122 @@
+{
+ "seq": "basketball",
+ "sched": "b8N250",
+ "frames_done": 16,
+ "complete": true,
+ "per_frame": [
+  {
+   "frame": 0
+  },
+  {
+   "frame": 1,
+   "seconds": 5.130569446999999
+  },
+  {
+   "frame": 2,
+   "seconds": 4.8047694029999946
+  },
+  {
+   "frame": 3,
+   "seconds": 4.868983180000015
+  },
+  {
+   "frame": 4,
+   "seconds": 4.848792705999983
+  },
+  {
+   "frame": 5,
+   "seconds": 4.763549019999999
+  },
+  {
+   "frame": 6,
+   "seconds": 4.71737425500001
+  },
+  {
+   "frame": 7,
+   "seconds": 4.6461529729999995
+  },
+  {
+   "frame": 8,
+   "seconds": 4.712475057999995
+  },
+  {
+   "frame": 9,
+   "seconds": 4.959150198999993
+  },
+  {
+   "frame": 10,
+   "seconds": 4.929777895000001
+  },
+  {
+   "frame": 11,
+   "seconds": 4.802425357000004
+  },
+  {
+   "frame": 12,
+   "seconds": 4.959636279999984
+  },
+  {
+   "frame": 13,
+   "seconds": 4.917386143000044
+  },
+  {
+   "frame": 14,
+   "seconds": 4.882280587000025
+  },
+  {
+   "frame": 15,
+   "seconds": 4.840186579000033
+  }
+ ],
+ "config": {
+  "ranks": 8,
+  "devices": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "backend": "nccl",
+  "reg": "shard",
+  "compile": true,
+  "adam": "none",
+  "seed": 1,
+  "profile": false,
+  "views_per_rank": 1,
+  "prefetch": true,
+  "eval": "skip",
+  "gpu_names": [
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB"
+  ],
+  "torch": "2.7.1+cu128",
+  "gaussians": 377102,
+  "compile_eager_terms": [
+   "background_rotation_normalization"
+  ]
+ },
+ "timing": {
+  "ms_per_step": 19.329411324285736,
+  "load_s": 0.17244786213334085,
+  "load_wait_s": 0.1288634808666681,
+  "upload_s": 0.04494792860000227,
+  "decode_s": 0.090412764133337,
+  "exchange_s": 0.00242738226666764,
+  "interval_biased": false,
+  "frame_interval_s": 4.875029526714284,
+  "frame_interval_median_s": 4.892982076999999,
+  "compile_s": 7.304135917999986,
+  "grad_buffer_bytes": 15084080,
+  "replica_max_diff": 0.0
+ }
+}

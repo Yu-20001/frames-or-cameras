@@ -1,0 +1,1 @@
+{"job": "h8f_basketball", "jobid": "522097", "gpus": 8, "devices": "0,1,2,3,4,5,6,7", "backend": "nccl", "budget_s": 1410}

@@ -1,0 +1,11 @@
+# setting-minus-sequential per frame; slope interval is naive OLS 95% (frames are autocorrelated)
+basketball Camera split           test_psnr_cc  mean +0.0737  min -0.2363 (frame 43)  slope/100 frames -0.0328 ± 0.3271  mean 1-10 -0.0193  mean 40-49 -0.0030
+basketball Frame split, 500/62    test_psnr_cc  mean +0.0170  min -0.3453 (frame 12)  slope/100 frames +0.0512 ± 0.3136  mean 1-10 -0.0660  mean 40-49 -0.0586
+basketball Camera split           test_ssim     mean +0.0039  min -0.0000 (frame 1)  slope/100 frames +0.0054 ± 0.0018  mean 1-10 +0.0023  mean 40-49 +0.0045
+basketball Frame split, 500/62    test_ssim     mean +0.0023  min -0.0003 (frame 3)  slope/100 frames +0.0052 ± 0.0014  mean 1-10 +0.0008  mean 40-49 +0.0028
+juggle     Camera split           test_psnr_cc  mean +0.0513  min -0.3045 (frame 11)  slope/100 frames +0.6879 ± 0.1701  mean 1-10 -0.0868  mean 40-49 +0.1493
+juggle     Frame split, 500/62    test_psnr_cc  mean +0.0057  min -0.2522 (frame 7)  slope/100 frames +0.4388 ± 0.1741  mean 1-10 -0.0779  mean 40-49 +0.0663
+juggle     Camera split           test_ssim     mean +0.0046  min -0.0003 (frame 1)  slope/100 frames +0.0072 ± 0.0014  mean 1-10 +0.0029  mean 40-49 +0.0058
+juggle     Frame split, 500/62    test_ssim     mean +0.0027  min +0.0008 (frame 1)  slope/100 frames +0.0040 ± 0.0011  mean 1-10 +0.0019  mean 40-49 +0.0034
+basketball150 Frame split 500/62 vs seq 500 test_psnr_cc  mean -0.0237  min -0.5249 (frame 68)  slope/100 frames -0.0190 ± 0.0375
+basketball150 Frame split 500/62 vs seq 500 test_ssim     mean +0.0016  min -0.0021 (frame 3)  slope/100 frames +0.0008 ± 0.0003

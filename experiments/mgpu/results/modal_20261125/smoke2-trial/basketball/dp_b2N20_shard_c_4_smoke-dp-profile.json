@@ -1,0 +1,99 @@
+{
+ "seq": "basketball",
+ "sched": "b2N20",
+ "frames_done": 4,
+ "complete": true,
+ "per_frame": [
+  {
+   "test_psnr": 28.053858757019043,
+   "test_ssim": 0.9183554500341415,
+   "test_psnr_cc": 29.12992525100708,
+   "train_psnr": 34.297066582573784,
+   "frame": 0
+  },
+  {
+   "test_psnr": 26.708835124969482,
+   "test_ssim": 0.900720626115799,
+   "test_psnr_cc": 27.608421325683594,
+   "train_psnr": 30.783491064001012,
+   "frame": 1,
+   "seconds": 0.5960518339999936
+  },
+  {
+   "test_psnr": 26.17281484603882,
+   "test_ssim": 0.8995319604873657,
+   "test_psnr_cc": 26.98319673538208,
+   "train_psnr": 29.77433430707013,
+   "frame": 2,
+   "seconds": 0.43404818800000555
+  },
+  {
+   "test_psnr": 25.939268112182617,
+   "test_ssim": 0.8971286565065384,
+   "test_psnr_cc": 26.667109966278076,
+   "train_psnr": 29.380695837515372,
+   "frame": 3,
+   "seconds": 0.4676081409999995
+  }
+ ],
+ "config": {
+  "ranks": 2,
+  "devices": [
+   0,
+   1
+  ],
+  "backend": "nccl",
+  "reg": "shard",
+  "compile": true,
+  "adam": "none",
+  "seed": 1,
+  "profile": true,
+  "gpu_names": [
+   "NVIDIA A100-SXM4-40GB",
+   "NVIDIA A100-SXM4-40GB"
+  ],
+  "torch": "2.7.1+cu128",
+  "gaussians": 377102,
+  "compile_eager_terms": [
+   "background_rotation_normalization"
+  ]
+ },
+ "timing": {
+  "ms_per_step": 22.541408225000126,
+  "load_s": 4.0667580043333365,
+  "compile_s": 52.519711468,
+  "grad_buffer_bytes": 15084080,
+  "replica_max_diff": 0.0,
+  "segments_ms": {
+   "per_rank": [
+    {
+     "image_fwd": 6.201320133335268,
+     "reg_fwd": 1.2721816000000292,
+     "backward": 12.349553433332497,
+     "pack": 0.11213490000111885,
+     "allreduce": 0.6595411333340925,
+     "unpack": 0.03956686666413134,
+     "adam": 1.3890222000010037
+    },
+    {
+     "image_fwd": 5.6343893333329715,
+     "reg_fwd": 1.1166079666679707,
+     "backward": 11.659151900000117,
+     "pack": 0.1189651666668586,
+     "allreduce": 2.063232099999842,
+     "unpack": 0.04038506666717012,
+     "adam": 1.3819344999996968
+    }
+   ],
+   "max": {
+    "image_fwd": 6.201320133335268,
+    "reg_fwd": 1.2721816000000292,
+    "backward": 12.349553433332497,
+    "pack": 0.1189651666668586,
+    "allreduce": 2.063232099999842,
+    "unpack": 0.04038506666717012,
+    "adam": 1.3890222000010037
+   }
+  }
+ }
+}

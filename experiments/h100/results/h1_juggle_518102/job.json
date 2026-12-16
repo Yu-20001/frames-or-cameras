@@ -1,0 +1,1 @@
+{"job": "h1_juggle", "jobid": "518102", "gpus": 1, "devices": "0", "backend": "nccl", "budget_s": 3450}

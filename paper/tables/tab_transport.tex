@@ -1,0 +1,14 @@
+\begin{tabular}{@{}lrrllrrrrrr@{}}
+\toprule
+Video & $P$ & $N/L$ & Handoff & Set & $n$ & Frame (s) & Send (ms) & Recv (ms) & Stalls & Pauses \\
+\midrule
+Basketball & 4 & 248/62 & host memory & t & 2 & 1.57{\scriptsize$\pm$0.08} & 81.3 & 78.8 & 0 & 0 \\
+ &  &  & GPU to GPU & t & 2 & 1.40{\scriptsize$\pm{<}0.01$} & 2.7 & 7.7 & 0 & 0 \\
+Basketball & 8 & 500/62 & host memory & t & 3 & 2.28{\scriptsize$\pm$1.18} & 110.7 & 72.6 & 4 & 4 \\
+ &  &  & GPU to GPU & t & 1 & 1.40 & 2.7 & 10.4 & 0 & 0 \\
+Juggle & 4 & 248/62 & host memory & t & 2 & 1.37{\scriptsize$\pm$0.13} & 63.0 & 93.8 & 0 & 0 \\
+ &  &  & GPU to GPU & t & 1 & 1.17 & 2.7 & 11.1 & 0 & 0 \\
+Juggle & 8 & 500/62 & host memory & t & 2 & 2.39{\scriptsize$\pm$1.49} & 112.6 & 84.6 & 4 & 6 \\
+ &  &  & GPU to GPU & t & 1 & 1.90 & 2.6 & 139.0 & 0 & 0 \\
+\bottomrule
+\end{tabular}

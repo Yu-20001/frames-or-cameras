@@ -1,0 +1,13 @@
+{"ev": "frame_start", "frame": 1, "worker": 0, "time": 1796705841.5616767, "load_ms": 66.3887090049684, "start_ms": 20.548960994347}
+{"ev": "handoff_sent", "frame": 1, "worker": 0, "time": 1796705842.5621831, "send_ms": 1.6479290061397478, "bytes": 92016520, "copy_ms": 1.3203629932831973, "cpu_ms": 0.013096010661683977, "queue_ms": 0.016852995031513274, "ack_wait_ms": 0.12900600268039852, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 2, "worker": 1, "time": 1796705842.5806944, "recv_ms": 16.451881994726136, "queue_wait_ms": 1021.286899005645, "upload_ms": 1.440469000954181, "start_ms": 14.973372002714314, "transport": "d2d"}
+{"ev": "frame_start", "frame": 2, "worker": 1, "time": 1796705842.5807405, "load_ms": 106.8690779939061, "start_ms": 14.973372002714314}
+{"ev": "handoff_sent", "frame": 2, "worker": 1, "time": 1796705843.597115, "send_ms": 1.586657002917491, "bytes": 92016520, "copy_ms": 1.2761359685100615, "cpu_ms": 0.012481032172217965, "queue_ms": 0.016538004274480045, "ack_wait_ms": 0.11943800200242549, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 3, "worker": 2, "time": 1796705843.6106944, "recv_ms": 11.588982990360819, "queue_wait_ms": 2058.6649629985914, "upload_ms": 1.4561209973180667, "start_ms": 10.09331199747976, "transport": "d2d"}
+{"ev": "frame_start", "frame": 3, "worker": 2, "time": 1796705843.6107395, "load_ms": 77.9019299952779, "start_ms": 10.09331199747976}
+{"ev": "frame_end", "frame": 1, "worker": 0, "time": 1796705849.5635564, "train_ms": 8001.82537001092}
+{"ev": "eval_end", "frame": 1, "worker": 0, "time": 1796705849.563645, "eval_ms": 0.052732008043676615}
+{"ev": "frame_end", "frame": 2, "worker": 1, "time": 1796705850.6379893, "train_ms": 8057.234217005316}
+{"ev": "eval_end", "frame": 2, "worker": 1, "time": 1796705850.6380732, "eval_ms": 0.05337099719326943}
+{"ev": "frame_end", "frame": 3, "worker": 2, "time": 1796705851.8413367, "train_ms": 8230.583616008516}
+{"ev": "eval_end", "frame": 3, "worker": 2, "time": 1796705851.8414211, "eval_ms": 0.05061399133410305}

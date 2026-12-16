@@ -1,0 +1,68 @@
+{
+ "seq": "basketball",
+ "sched": "b1N100",
+ "frames_done": 6,
+ "complete": true,
+ "per_frame": [
+  {
+   "frame": 0
+  },
+  {
+   "frame": 1,
+   "seconds": 2.2496873339999865
+  },
+  {
+   "frame": 2,
+   "seconds": 2.126854729999991
+  },
+  {
+   "frame": 3,
+   "seconds": 2.1368059909999886
+  },
+  {
+   "frame": 4,
+   "seconds": 2.1956660680000084
+  },
+  {
+   "frame": 5,
+   "seconds": 2.148261778999995
+  }
+ ],
+ "config": {
+  "ranks": 1,
+  "devices": [
+   0
+  ],
+  "backend": "nccl",
+  "reg": "shard",
+  "compile": true,
+  "adam": "none",
+  "seed": 1,
+  "profile": false,
+  "views_per_rank": 1,
+  "prefetch": true,
+  "eval": "skip",
+  "gpu_names": [
+   "NVIDIA A100-SXM4-80GB"
+  ],
+  "torch": "2.7.1+cu128",
+  "gaussians": 377102,
+  "compile_eager_terms": [
+   "background_rotation_normalization"
+  ]
+ },
+ "timing": {
+  "ms_per_step": 21.518971419999957,
+  "load_s": 0.07696276540000327,
+  "load_wait_s": 0.01937332040000115,
+  "upload_s": 0.05758944500000211,
+  "decode_s": 0.10526147799998853,
+  "exchange_s": 0.0,
+  "interval_biased": false,
+  "frame_interval_s": 2.176770004749997,
+  "frame_interval_median_s": 2.1703047510000033,
+  "compile_s": 2.2759378690000176,
+  "grad_buffer_bytes": 15084080,
+  "replica_max_diff": 0.0
+ }
+}

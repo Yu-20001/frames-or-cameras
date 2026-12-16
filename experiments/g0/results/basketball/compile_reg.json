@@ -1,0 +1,38 @@
+{
+ "seq": "basketball",
+ "gaussians": 377102,
+ "foreground": 113420,
+ "steps": 300,
+ "gpu": "NVIDIA GeForce RTX 5070 Ti",
+ "torch": "2.7.1+cu128",
+ "reg_ms": {
+  "eager": 18.784533666669933,
+  "compile": 14.719729466669378,
+  "compile_max_autotune": 6.736388456653609
+ },
+ "step_ms": {
+  "eager": 29.920739283334115,
+  "compile": 25.874594286675954,
+  "compile_max_autotune": 17.839806050008825,
+  "d3_get_loss": 29.944477183332005
+ },
+ "compile_s": {
+  "eager": 0.019214798994653393,
+  "compile": 12.116043869995337,
+  "compile_max_autotune": 35.969149065997044
+ },
+ "check": {
+  "eager": {
+   "loss_rel": 0.0,
+   "grad_rel": 0.0
+  },
+  "compile": {
+   "loss_rel": 0.016381184459281734,
+   "grad_rel": 7.543527126312256
+  },
+  "compile_max_autotune": {
+   "loss_rel": 0.016381184459281734,
+   "grad_rel": 7.543527126312256
+  }
+ }
+}

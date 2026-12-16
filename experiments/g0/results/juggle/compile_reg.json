@@ -1,0 +1,38 @@
+{
+ "seq": "juggle",
+ "gaussians": 342287,
+ "foreground": 67556,
+ "steps": 300,
+ "gpu": "NVIDIA GeForce RTX 5070 Ti",
+ "torch": "2.7.1+cu128",
+ "reg_ms": {
+  "eager": 11.683525243327797,
+  "compile": 9.253301093316017,
+  "compile_max_autotune": 4.582500120013719
+ },
+ "step_ms": {
+  "eager": 22.309627076683682,
+  "compile": 19.74643207332216,
+  "compile_max_autotune": 15.1711252899986,
+  "d3_get_loss": 22.330778503334535
+ },
+ "compile_s": {
+  "eager": 0.011959147996094543,
+  "compile": 9.738799255996128,
+  "compile_max_autotune": 32.50408686099399
+ },
+ "check": {
+  "eager": {
+   "loss_rel": 0.0,
+   "grad_rel": 0.0
+  },
+  "compile": {
+   "loss_rel": 0.01683835176685696,
+   "grad_rel": 5.800495624542236
+  },
+  "compile_max_autotune": {
+   "loss_rel": 0.01683835176685696,
+   "grad_rel": 5.800495624542236
+  }
+ }
+}

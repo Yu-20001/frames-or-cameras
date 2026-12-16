@@ -1,0 +1,22 @@
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+Scene & Split & Config. & 1 GPU (s) & Speedup & Eff. \\
+\midrule
+Basketball & Camera, 4 & 4$\times$62 & 4.05 & 3.42{\scriptsize$\pm$0.01}$\times$ & 86\% \\
+Basketball & Camera, 4 & 4$\times$500 & 31.15 & 3.26{\scriptsize$\pm$0.02}$\times$ & 81\% \\
+Basketball & Camera, 8 & 8$\times$45 & 5.78 & 3.70{\scriptsize$\pm$1.78}$\times$ & 46\% \\
+Basketball & Camera, 8 & 8$\times$62 & 7.59 & 6.06{\scriptsize$\pm$0.02}$\times$ & 76\% \\
+Basketball & Camera, 8 & 8$\times$250 & 29.56 & 5.96{\scriptsize$\pm{<}0.01$}$\times$ & 74\% \\
+Basketball & Frame, 4 & 500/125 & 10.45 & 3.98{\scriptsize$\pm$0.02}$\times$ & 100\% \\
+Basketball & Frame, 8 & 500/62 & 10.45 & 5.33{\scriptsize$\pm$2.14}$\times$ & 67\% \\
+Basketball & Frame, 8 & 500/62 (GPU) & 10.45 & 7.48$\times$ & 94\% \\
+Juggle & Camera, 4 & 4$\times$31 & 1.76 & 3.02{\scriptsize$\pm{<}0.01$}$\times$ & 76\% \\
+Juggle & Camera, 4 & 4$\times$62 & 3.63 & 2.95{\scriptsize$\pm$0.01}$\times$ & 74\% \\
+Juggle & Camera, 4 & 4$\times$500 & 28.16 & 3.16{\scriptsize$\pm$0.02}$\times$ & 79\% \\
+Juggle & Camera, 8 & 8$\times$31 & 3.35 & 4.28{\scriptsize$\pm$1.30}$\times$ & 53\% \\
+Juggle & Camera, 8 & 8$\times$250 & 27.15 & 5.94{\scriptsize$\pm$0.06}$\times$ & 74\% \\
+Juggle & Frame, 4 & 500/125 & 8.58 & 3.16{\scriptsize$\pm$0.02}$\times$ & 79\% \\
+Juggle & Frame, 8 & 500/62 & 8.58 & 4.47{\scriptsize$\pm$2.79}$\times$ & 56\% \\
+Juggle & Frame, 8 & 500/62 (GPU) & 8.58 & 4.53$\times$ & 57\% \\
+\bottomrule
+\end{tabular}

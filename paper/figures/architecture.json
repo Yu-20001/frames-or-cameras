@@ -1,0 +1,8 @@
+{
+  "handoff_bytes": 92016520,
+  "grad_buffer_bytes": 15084080,
+  "paths": [
+    "experiments/mgpu/results/modal_20261125/bench8-c/basketball/ho_N500L62_w8_c_50_C-w8-L62.json",
+    "experiments/mgpu/results/modal_20261125/bench8-t/basketball/dp_b8N62_shard_c_20_T-p8.json"
+  ]
+}

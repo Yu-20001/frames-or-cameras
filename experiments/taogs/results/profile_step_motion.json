@@ -1,0 +1,44 @@
+{
+ "stage": "motion",
+ "frame": 5,
+ "steps": 300,
+ "timed_steps": 280,
+ "gaussians": 19817,
+ "cameras": 77,
+ "resolution": "1920x1080",
+ "plain_ms_per_step": 5.75412972857196,
+ "noreg_ms_per_step": 2.16753674642892,
+ "reg_share": 0.6233076331828111,
+ "segmented_ms": {
+  "render": 0.633759235706423,
+  "image_loss": 0.21929231783133218,
+  "reg_fwd": 1.2802350678595888,
+  "backward": 3.085291678582637,
+  "optimizer": 0.7899355571323342,
+  "other": 0.48805206431552506
+ },
+ "segmented_total_ms": 6.49656592142784,
+ "gpu": "NVIDIA GeForce RTX 5070 Ti",
+ "gpu_mem_peak_mib": 2231.49365234375,
+ "gpu_mem_reserved_peak_mib": 2376.0,
+ "other_gpu_procs": 3,
+ "other_gpu_proc_list": [
+  {
+   "name": "kgx",
+   "used_mib": "24"
+  },
+  {
+   "name": "nautilus",
+   "used_mib": "32"
+  },
+  {
+   "name": "chrome",
+   "used_mib": "56"
+  }
+ ],
+ "loss_at_last_step": {
+  "plain": 0.0026276051066815853,
+  "segmented": 0.0026273929979652166,
+  "noreg": 0.0022133116144686937
+ }
+}

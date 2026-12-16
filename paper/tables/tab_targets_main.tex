@@ -1,0 +1,16 @@
+\begin{tabular}{@{}llrrrrlll@{}}
+\toprule
+ &  &  & \multicolumn{3}{c}{Camera split} & Frame split &  &  \\
+Video & Target & $P$ & Config. & Frame (s) & Speedup & meets (dB) & Quality & A100 \\
+\midrule
+Basketball & A & 4 & 4$\times$500 & 9.56 & 1.94$\times$ & no ($-0.42$) & hardware & SXM4-80GB \\
+ &  & 8 & 8$\times$250 & 4.96 & 3.74$\times$ & no ($-0.61$) & hardware & SXM4-80GB \\
+ & B & 4 & 4$\times$62 & 1.18 & 2.93$\times$ & yes & hardware & SXM4-80GB \\
+ &  & 8 & 8$\times$62 & 1.25 & 2.77$\times$ & yes & hardware & SXM4-80GB \\
+\midrule
+Juggle & A & 4 & 4$\times$500 & 8.92 & 1.70$\times$ & no ($-0.41$) & hardware & SXM4-80GB \\
+ &  & 8 & 8$\times$250 & 4.57 & 3.33$\times$ & no ($-0.68$) & hardware & SXM4-80GB \\
+ & B & 4 & 4$\times$62 & 1.23 & 1.43$\times$ & yes & hardware & SXM4-80GB \\
+ &  & 8 & 8$\times$31 & 0.82 & 2.25$\times$ & yes & hardware & SXM4-80GB \\
+\bottomrule
+\end{tabular}

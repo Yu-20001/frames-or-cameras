@@ -1,0 +1,278 @@
+{
+ "seq": "basketball",
+ "sched": "wfcN124L62b2",
+ "frames_done": 50,
+ "complete": true,
+ "per_frame": [
+  {
+   "frame": 0
+  },
+  {
+   "frame": 1,
+   "seconds": 3.15099890099998
+  },
+  {
+   "frame": 2,
+   "seconds": 2.585878617999981
+  },
+  {
+   "frame": 3,
+   "seconds": 2.5529068399999915
+  },
+  {
+   "frame": 4,
+   "seconds": 2.6103647140000135
+  },
+  {
+   "frame": 5,
+   "seconds": 2.596584854000014
+  },
+  {
+   "frame": 6,
+   "seconds": 2.6188854720000165
+  },
+  {
+   "frame": 7,
+   "seconds": 2.5940005559999975
+  },
+  {
+   "frame": 8,
+   "seconds": 2.6518794389999982
+  },
+  {
+   "frame": 9,
+   "seconds": 2.783439614999992
+  },
+  {
+   "frame": 10,
+   "seconds": 2.827146865000003
+  },
+  {
+   "frame": 11,
+   "seconds": 2.7431232120000004
+  },
+  {
+   "frame": 12,
+   "seconds": 2.686429013999998
+  },
+  {
+   "frame": 13,
+   "seconds": 2.6656203689999813
+  },
+  {
+   "frame": 14,
+   "seconds": 2.6734296169999823
+  },
+  {
+   "frame": 15,
+   "seconds": 2.6717377379999903
+  },
+  {
+   "frame": 16,
+   "seconds": 2.641343283999987
+  },
+  {
+   "frame": 17,
+   "seconds": 2.6385292459999903
+  },
+  {
+   "frame": 18,
+   "seconds": 2.570737751999985
+  },
+  {
+   "frame": 19,
+   "seconds": 2.5850478710000004
+  },
+  {
+   "frame": 20,
+   "seconds": 2.5672551760000033
+  },
+  {
+   "frame": 21,
+   "seconds": 2.5701782250000065
+  },
+  {
+   "frame": 22,
+   "seconds": 2.5859000089999995
+  },
+  {
+   "frame": 23,
+   "seconds": 2.5833542869999917
+  },
+  {
+   "frame": 24,
+   "seconds": 2.5934061629999974
+  },
+  {
+   "frame": 25,
+   "seconds": 2.585365440000004
+  },
+  {
+   "frame": 26,
+   "seconds": 2.592784877000014
+  },
+  {
+   "frame": 27,
+   "seconds": 2.5946961140000155
+  },
+  {
+   "frame": 28,
+   "seconds": 2.580894878999999
+  },
+  {
+   "frame": 29,
+   "seconds": 2.5410612619999995
+  },
+  {
+   "frame": 30,
+   "seconds": 2.5828966409999907
+  },
+  {
+   "frame": 31,
+   "seconds": 2.5715986550000025
+  },
+  {
+   "frame": 32,
+   "seconds": 2.563046261000011
+  },
+  {
+   "frame": 33,
+   "seconds": 2.5704907940000226
+  },
+  {
+   "frame": 34,
+   "seconds": 2.5679510719999996
+  },
+  {
+   "frame": 35,
+   "seconds": 2.5866498879999824
+  },
+  {
+   "frame": 36,
+   "seconds": 2.5937229920000107
+  },
+  {
+   "frame": 37,
+   "seconds": 2.5640705479999895
+  },
+  {
+   "frame": 38,
+   "seconds": 2.5024164919999805
+  },
+  {
+   "frame": 39,
+   "seconds": 2.5220012000000054
+  },
+  {
+   "frame": 40,
+   "seconds": 2.5782494439999937
+  },
+  {
+   "frame": 41,
+   "seconds": 2.602126814999991
+  },
+  {
+   "frame": 42,
+   "seconds": 2.572958306000004
+  },
+  {
+   "frame": 43,
+   "seconds": 2.5665167450000013
+  },
+  {
+   "frame": 44,
+   "seconds": 2.6443422989999874
+  },
+  {
+   "frame": 45,
+   "seconds": 2.6124912040000083
+  },
+  {
+   "frame": 46,
+   "seconds": 2.6095785130000024
+  },
+  {
+   "frame": 47,
+   "seconds": 2.634203683999999
+  },
+  {
+   "frame": 48,
+   "seconds": 2.621572327000024
+  },
+  {
+   "frame": 49,
+   "seconds": 2.527344521999993
+  }
+ ],
+ "config": {
+  "seq": "basketball",
+  "frames": 50,
+  "groups": 2,
+  "ranks_per_group": 2,
+  "N": 124,
+  "L": 62,
+  "reg": "shard",
+  "compile": true,
+  "backend": "nccl",
+  "devices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "seed": 1,
+  "eval": "none",
+  "no_prefetch": false,
+  "tag": "_H-f2b2",
+  "F": 2,
+  "B": 2,
+  "prefetch": true,
+  "gpu_names": [
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB"
+  ],
+  "torch_version": "2.7.1+cu128",
+  "gaussians": 377102,
+  "compile_eager_terms": [
+   "background_rotation_normalization"
+  ]
+ },
+ "timing": {
+  "startup_s": 66.04574572499999,
+  "warmup_s": 56.555364005,
+  "compile_s": 54.311042033999996,
+  "total_s": 73.10376238822937,
+  "frame_interval_s": 1.464779951355674,
+  "frame_interval_median_s": 1.4219311475753784,
+  "ms_per_step": 21.105531404048705,
+  "handoff_ms": {
+   "send": 74.59791095652135,
+   "recv": 47.11060454348031
+  },
+  "handoff_bytes": 92016520,
+  "idle_s": [
+   5.20302516299995,
+   3.990682468999921
+  ],
+  "load_s": 0.017265014755106358,
+  "load_wait_s": 0.032834811333331736,
+  "upload_s": 0.014504074791667895,
+  "decode_s": 0.15070634866666785,
+  "exchange_s": 0.0022726891666652684,
+  "replica_max_diff": 0.0,
+  "peak_allocated_bytes": [
+   828729344,
+   831641600,
+   825928704,
+   831641600
+  ],
+  "peak_reserved_bytes": [
+   966787072,
+   966787072,
+   966787072,
+   966787072
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+experiments/env/
+experiments/g0/data/
+experiments/g0/out/
+experiments/*/third_party/
+experiments/mgpu/out/
+experiments/taogs/data/
+experiments/taogs/runs*/
+experiments/taogs/work/
+experiments/h100/out/
+experiments/inductor_cache/
+experiments/setup_logs/
+paper/figures/perframe_*.png
+*.done

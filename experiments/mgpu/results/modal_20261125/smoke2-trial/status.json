@@ -1,0 +1,20 @@
+[
+  {
+    "id": "smoke-dp-profile",
+    "rc": 0,
+    "seconds": 87.369,
+    "skipped": false
+  },
+  {
+    "id": "smoke-handoff",
+    "rc": 0,
+    "seconds": 23.967,
+    "skipped": false
+  },
+  {
+    "id": "smoke-dp-single",
+    "rc": 0,
+    "seconds": 10.967,
+    "skipped": false
+  }
+]

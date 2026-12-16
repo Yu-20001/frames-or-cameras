@@ -1,0 +1,19 @@
+\begin{tabular}{@{}llrrrrrrrrrr@{}}
+\toprule
+Scene & Split & GPUs & $n$ & Test CC & Train & Interval & \multicolumn{4}{c}{Test-matched, $\epsilon$ (dB)} & Train \\
+ &  &  &  & (dB) & (dB) & (s) & 0.00 & 0.03 & 0.05 & 0.10 & matched \\
+\midrule
+Basketball & Camera & 4 & 2 & 29.10 & 34.58 & 1.18{\tiny$\pm$0.00} & 3.42{\tiny$\pm$0.01}$^{\dagger}$ & 3.42{\tiny$\pm$0.01}$^{\dagger}$ & 2.91{\tiny$\pm$0.01} & 2.64{\tiny$\pm$0.01} & 3.42{\tiny$\pm$0.01}$^{\dagger}$ \\
+Basketball & Camera & 8 & 2 & 29.15 & 34.80 & 1.25{\tiny$\pm$0.00} & 6.06{\tiny$\pm$0.02}$^{\dagger}$ & 6.06{\tiny$\pm$0.02}$^{\dagger}$ & 6.06{\tiny$\pm$0.02}$^{\dagger}$ & 2.75{\tiny$\pm$0.01} & 5.30{\tiny$\pm$0.02} \\
+Basketball & Frame & 4 & 3 & 29.11 & 34.79 & 2.62{\tiny$\pm$0.01} & 2.89{\tiny$\pm$0.01} & 1.54{\tiny$\pm$0.01} & 1.33{\tiny$\pm$0.01} & 1.24{\tiny$\pm$0.00} & 2.48{\tiny$\pm$0.01} \\
+Basketball & Frame & 8 & 3 & 29.07 & 34.60 & 2.16{\tiny$\pm$0.03} & 1.88{\tiny$\pm$0.03} & 1.59{\tiny$\pm$0.02} & 1.55{\tiny$\pm$0.02} & 1.17{\tiny$\pm$0.02} & 2.08{\tiny$\pm$0.03} \\
+Basketball & Mix $2\times2$$^{\S}$ & 4 & 3 & 29.08 & 34.50 & 1.30{\tiny$\pm$0.01} & 3.11{\tiny$\pm$0.02} & 2.64{\tiny$\pm$0.02} & 2.58{\tiny$\pm$0.02} & 1.96{\tiny$\pm$0.01} & 2.97{\tiny$\pm$0.02} \\
+Basketball & Mix $2\times4$$^{\S}$ & 8 & 3 & 29.15 & 34.81 & 1.37{\tiny$\pm$0.01} & 5.54{\tiny$\pm$0.03} & 5.54{\tiny$\pm$0.03} & 2.96{\tiny$\pm$0.02} & 2.51{\tiny$\pm$0.01} & 4.90{\tiny$\pm$0.03} \\
+Basketball & Mix $4\times2$$^{\S}$ & 8 & 3 & 29.13 & 34.75 & 1.42{\tiny$\pm$0.00} & 5.36{\tiny$\pm$0.01} & 5.36{\tiny$\pm$0.01} & 2.86{\tiny$\pm$0.01} & 2.39{\tiny$\pm$0.01} & 4.17{\tiny$\pm$0.01} \\
+Juggle & Camera & 4 & 2 & 30.92 & 35.82 & 1.23{\tiny$\pm$0.01} & 2.95{\tiny$\pm$0.01}$^{\dagger}$ & 2.95{\tiny$\pm$0.01}$^{\dagger}$ & 2.71{\tiny$\pm$0.01} & 1.39{\tiny$\pm$0.01} & 2.35{\tiny$\pm$0.01} \\
+Juggle & Camera & 8 & 1 & 30.96 & 35.93 & 1.35 & 5.05$^{\dagger}$ & 5.05$^{\dagger}$ & 2.62 & 1.44 & 2.54 \\
+Juggle & Frame & 4 & 3 & 30.87 & 35.98 & 2.72{\tiny$\pm$0.01} & 1.34{\tiny$\pm$0.01} & 0.80{\tiny$\pm$0.00} & 0.67{\tiny$\pm$0.00} & 0.43{\tiny$\pm$0.00} & 1.40{\tiny$\pm$0.01} \\
+Juggle & Frame & 8 & 1 & 30.89 & 35.71 & 1.33 & 1.46 & 1.46 & 1.46 & 1.01 & 1.73 \\
+Juggle & Mix $2\times2$$^{\S}$ & 4 & 3 & 30.92 & 35.80 & 1.51{\tiny$\pm$0.01} & 4.48{\tiny$\pm$0.03} & 2.41{\tiny$\pm$0.02} & 2.41{\tiny$\pm$0.02} & 1.18{\tiny$\pm$0.01} & 1.86{\tiny$\pm$0.01} \\
+\bottomrule
+\end{tabular}

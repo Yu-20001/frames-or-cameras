@@ -1,0 +1,98 @@
+{
+ "seq": "basketball",
+ "sched": "b4N500",
+ "frames_done": 12,
+ "complete": true,
+ "per_frame": [
+  {
+   "frame": 0
+  },
+  {
+   "frame": 1,
+   "seconds": 9.848293686000005
+  },
+  {
+   "frame": 2,
+   "seconds": 9.375312159000003
+  },
+  {
+   "frame": 3,
+   "seconds": 9.561994967000004
+  },
+  {
+   "frame": 4,
+   "seconds": 9.55096089600002
+  },
+  {
+   "frame": 5,
+   "seconds": 9.262364509999998
+  },
+  {
+   "frame": 6,
+   "seconds": 9.264285633000014
+  },
+  {
+   "frame": 7,
+   "seconds": 9.15522611099999
+  },
+  {
+   "frame": 8,
+   "seconds": 9.26047317399997
+  },
+  {
+   "frame": 9,
+   "seconds": 9.574820273
+  },
+  {
+   "frame": 10,
+   "seconds": 9.552223906999984
+  },
+  {
+   "frame": 11,
+   "seconds": 9.409436061999997
+  }
+ ],
+ "config": {
+  "ranks": 4,
+  "devices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "backend": "nccl",
+  "reg": "shard",
+  "compile": true,
+  "adam": "none",
+  "seed": 1,
+  "profile": false,
+  "views_per_rank": 1,
+  "prefetch": true,
+  "eval": "skip",
+  "gpu_names": [
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB"
+  ],
+  "torch": "2.7.1+cu128",
+  "gaussians": 377102,
+  "compile_eager_terms": [
+   "background_rotation_normalization"
+  ]
+ },
+ "timing": {
+  "ms_per_step": 18.793419538399995,
+  "load_s": 0.13255655599999985,
+  "load_wait_s": 0.09250066481818274,
+  "upload_s": 0.04169511399999237,
+  "decode_s": 0.07145709763636111,
+  "exchange_s": 0.0021095819090843097,
+  "interval_biased": false,
+  "frame_interval_s": 9.4240810982,
+  "frame_interval_median_s": 9.435339022999983,
+  "compile_s": 3.3949797220000164,
+  "grad_buffer_bytes": 15084080,
+  "replica_max_diff": 0.0
+ }
+}

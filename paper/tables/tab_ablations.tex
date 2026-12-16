@@ -1,0 +1,30 @@
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Variant & Basketball & Juggle \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Extrapolation, $N{=}250$, $L{=}31$}} \\
+Step-62 snapshot of $t-2$ & 28.00/32.41 & 30.72/35.25 \\
+Step-31 snapshot of $t-2$ & 28.77/33.79 & 30.79/35.45 \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Adam, 8 views per step}} \\
+Default & 29.13/34.80 & 30.96/35.91 \\
+Grendel-style & 29.07/34.84 & 30.89/35.82 \\
+gsplat-style & 29.06/34.64 & 30.87/35.75 \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Regularizer weight $\times0.25$ / $\times4$}} \\
+62 sequential, $\times0.25$ & 28.67/33.18 & -- \\
+62 sequential, $\times4$ & 28.54/33.16 & -- \\
+Handoff, $\times0.25$ & 29.06/34.60 & -- \\
+Handoff, $\times4$ & 28.76/34.02 & -- \\
+8 cameras, $\times0.25$ & 29.17/34.94 & -- \\
+8 cameras, $\times4$ & 28.87/34.13 & -- \\
+500 sequential, $\times0.25$ & 29.06/34.97 & -- \\
+500 sequential, $\times4$ & 29.05/34.80 & -- \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{After handoff (tennis, first column)}} \\
+No correction & 29.20/34.58 & -- \\
+Full parameter shift & 28.42/32.82 & -- \\
+Damped shift & 29.05/34.46 & -- \\
+Reference only & 29.20/34.50 & -- \\
+\bottomrule
+\end{tabular}

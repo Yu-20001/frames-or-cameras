@@ -1,0 +1,3669 @@
+{
+  "rows": [
+    {
+      "scene": "Basketball",
+      "split": "Camera",
+      "gpus": 4,
+      "repeated": true,
+      "test_cc": 29.09769682008393,
+      "train": 34.57586283982926,
+      "emulated": false,
+      "fixed_work": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "scored": false,
+      "baselines": [
+        "E-p1-v4",
+        "E-p1-v4",
+        "sequential",
+        "sequential"
+      ],
+      "warmup_raw": {
+        "mean": 3.451722310888889,
+        "sd": null,
+        "n": 1
+      },
+      "interval_calibrated": {
+        "mean": 1.1840347207909891,
+        "sd": 0.003130223830118145,
+        "n": 2
+      },
+      "interval_raw": {
+        "mean": 1.2388838627222216,
+        "sd": 0.003275228100786866,
+        "n": 2
+      },
+      "ratios_calibrated": [
+        {
+          "mean": 3.421245455695262,
+          "sd": 0.009044721295796473,
+          "n": 2
+        },
+        {
+          "mean": 3.421245455695262,
+          "sd": 0.009044721295796473,
+          "n": 2
+        },
+        {
+          "mean": 2.9093513951373065,
+          "sd": 0.007691430755647362,
+          "n": 2
+        },
+        {
+          "mean": 2.636677813115117,
+          "sd": 0.006970565624497114,
+          "n": 2
+        },
+        {
+          "mean": 3.421245455695262,
+          "sd": 0.009044721295796473,
+          "n": 2
+        }
+      ],
+      "ratios_raw": [
+        {
+          "mean": 3.2697765543499155,
+          "sd": 0.008644284082100485,
+          "n": 2
+        },
+        {
+          "mean": 3.2697765543499155,
+          "sd": 0.008644284082100485,
+          "n": 2
+        },
+        {
+          "mean": 2.780545594689573,
+          "sd": 0.007350907814099627,
+          "n": 2
+        },
+        {
+          "mean": 2.5199440982367047,
+          "sd": 0.006661957566241476,
+          "n": 2
+        },
+        {
+          "mean": 3.2697765543499155,
+          "sd": 0.008644284082100485,
+          "n": 2
+        }
+      ]
+    },
+    {
+      "scene": "Basketball",
+      "split": "Camera",
+      "gpus": 8,
+      "repeated": true,
+      "test_cc": 29.148272056968846,
+      "train": 34.800559954308056,
+      "emulated": false,
+      "fixed_work": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "scored": false,
+      "baselines": [
+        "E-p1-v8",
+        "E-p1-v8",
+        "E-p1-v8",
+        "sequential"
+      ],
+      "warmup_raw": {
+        "mean": 2.1078052111666667,
+        "sd": null,
+        "n": 1
+      },
+      "interval_calibrated": {
+        "mean": 1.2526212879405705,
+        "sd": 0.003771871742282334,
+        "n": 2
+      },
+      "interval_raw": {
+        "mean": 1.2689370082500013,
+        "sd": 0.003821001359495961,
+        "n": 2
+      },
+      "ratios_calibrated": [
+        {
+          "mean": 6.056468179048402,
+          "sd": 0.01823713312436436,
+          "n": 2
+        },
+        {
+          "mean": 6.056468179048402,
+          "sd": 0.01823713312436436,
+          "n": 2
+        },
+        {
+          "mean": 6.056468179048402,
+          "sd": 0.01823713312436436,
+          "n": 2
+        },
+        {
+          "mean": 2.7520588188275976,
+          "sd": 0.008286952322917337,
+          "n": 2
+        },
+        {
+          "mean": 5.296750873389489,
+          "sd": 0.015949485401205298,
+          "n": 2
+        }
+      ],
+      "ratios_raw": [
+        {
+          "mean": 5.978595408193843,
+          "sd": 0.018002643972130535,
+          "n": 2
+        },
+        {
+          "mean": 5.978595408193843,
+          "sd": 0.018002643972130535,
+          "n": 2
+        },
+        {
+          "mean": 5.978595408193843,
+          "sd": 0.018002643972130535,
+          "n": 2
+        },
+        {
+          "mean": 2.716673435888047,
+          "sd": 0.008180400464598864,
+          "n": 2
+        },
+        {
+          "mean": 5.2286463849577585,
+          "sd": 0.01574441033349651,
+          "n": 2
+        }
+      ]
+    },
+    {
+      "scene": "Basketball",
+      "split": "Frame",
+      "gpus": 4,
+      "repeated": true,
+      "test_cc": 29.10576834970591,
+      "train": 34.791078003806234,
+      "emulated": false,
+      "fixed_work": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "scored": false,
+      "baselines": [
+        "E-p1-v8",
+        "E-p1-v4",
+        "sequential",
+        "sequential"
+      ],
+      "warmup_raw": null,
+      "interval_calibrated": {
+        "mean": 2.624334367176343,
+        "sd": 0.010450876921279672,
+        "n": 3
+      },
+      "interval_raw": {
+        "mean": 2.7459038496017456,
+        "sd": 0.010935002615818736,
+        "n": 3
+      },
+      "ratios_calibrated": [
+        {
+          "mean": 2.890830802662146,
+          "sd": 0.011489240200481558,
+          "n": 3
+        },
+        {
+          "mean": 1.5435921753341624,
+          "sd": 0.006134811230621286,
+          "n": 3
+        },
+        {
+          "mean": 1.3261254342067543,
+          "sd": 0.005270517262905256,
+          "n": 3
+        },
+        {
+          "mean": 1.2447466911400875,
+          "sd": 0.004947087774937592,
+          "n": 3
+        },
+        {
+          "mean": 2.4750383929576265,
+          "sd": 0.009836726029042103,
+          "n": 3
+        }
+      ],
+      "ratios_raw": [
+        {
+          "mean": 2.7628449649533637,
+          "sd": 0.010980576728948813,
+          "n": 3
+        },
+        {
+          "mean": 1.4752526732578268,
+          "sd": 0.0058632045513881265,
+          "n": 3
+        },
+        {
+          "mean": 1.2674138435984161,
+          "sd": 0.005037175496092072,
+          "n": 3
+        },
+        {
+          "mean": 1.1896379840327427,
+          "sd": 0.004728065211420254,
+          "n": 3
+        },
+        {
+          "mean": 2.3654609449131514,
+          "sd": 0.009401224366344083,
+          "n": 3
+        }
+      ]
+    },
+    {
+      "scene": "Basketball",
+      "split": "Frame",
+      "gpus": 8,
+      "repeated": true,
+      "test_cc": 29.073467332489635,
+      "train": 34.59902360271705,
+      "emulated": false,
+      "fixed_work": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "scored": false,
+      "baselines": [
+        "E-p1-v4",
+        "sequential",
+        "sequential",
+        "sequential"
+      ],
+      "warmup_raw": null,
+      "interval_calibrated": {
+        "mean": 2.1573024082139383,
+        "sd": 0.029651157948467555,
+        "n": 3
+      },
+      "interval_raw": {
+        "mean": 2.1854018370310464,
+        "sd": 0.030037372045733198,
+        "n": 3
+      },
+      "ratios_calibrated": [
+        {
+          "mean": 1.8779790563625298,
+          "sd": 0.025774936176942577,
+          "n": 3
+        },
+        {
+          "mean": 1.5884593454055185,
+          "sd": 0.021801328459326214,
+          "n": 3
+        },
+        {
+          "mean": 1.5487260363989663,
+          "sd": 0.021255995698413476,
+          "n": 3
+        },
+        {
+          "mean": 1.169068480400779,
+          "sd": 0.016045261722550504,
+          "n": 3
+        },
+        {
+          "mean": 2.0756021550781782,
+          "sd": 0.02848727886214354,
+          "n": 3
+        }
+      ],
+      "ratios_raw": [
+        {
+          "mean": 1.8538324038247205,
+          "sd": 0.025443527567277545,
+          "n": 3
+        },
+        {
+          "mean": 1.5680352753105966,
+          "sd": 0.021521011646746992,
+          "n": 3
+        },
+        {
+          "mean": 1.5288128486823693,
+          "sd": 0.020982690657691056,
+          "n": 3
+        },
+        {
+          "mean": 1.154036848235605,
+          "sd": 0.01583895518341194,
+          "n": 3
+        },
+        {
+          "mean": 2.048914507058036,
+          "sd": 0.028120995531079912,
+          "n": 3
+        }
+      ]
+    },
+    {
+      "scene": "Basketball",
+      "split": "Mix $2\\times2$",
+      "gpus": 4,
+      "repeated": true,
+      "test_cc": 29.077818685648392,
+      "train": 34.504621267859356,
+      "emulated": false,
+      "fixed_work": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "scored": true,
+      "baselines": [
+        "E-p1-v4",
+        "sequential",
+        "sequential",
+        "sequential"
+      ],
+      "warmup_raw": null,
+      "interval_calibrated": {
+        "mean": 1.3040629488067113,
+        "sd": 0.008487388752117768,
+        "n": 3
+      },
+      "interval_raw": {
+        "mean": 1.3644722700119019,
+        "sd": 0.008880557957476349,
+        "n": 3
+      },
+      "ratios_calibrated": [
+        {
+          "mean": 3.1064250231819623,
+          "sd": 0.020240293539154353,
+          "n": 3
+        },
+        {
+          "mean": 2.6420428583996665,
+          "sd": 0.017214554543556918,
+          "n": 3
+        },
+        {
+          "mean": 2.5759549834757878,
+          "sd": 0.01678395088248172,
+          "n": 3
+        },
+        {
+          "mean": 1.9620928801738173,
+          "sd": 0.012784256999425009,
+          "n": 3
+        },
+        {
+          "mean": 2.966764858897803,
+          "sd": 0.019330320596062982,
+          "n": 3
+        }
+      ],
+      "ratios_raw": [
+        {
+          "mean": 2.968894176165479,
+          "sd": 0.01934419442408491,
+          "n": 3
+        },
+        {
+          "mean": 2.525071616712539,
+          "sd": 0.016452414060616198,
+          "n": 3
+        },
+        {
+          "mean": 2.461909652231685,
+          "sd": 0.016040874528175503,
+          "n": 3
+        },
+        {
+          "mean": 1.8752250840024784,
+          "sd": 0.012218259210813723,
+          "n": 3
+        },
+        {
+          "mean": 2.8354171904692858,
+          "sd": 0.01847450874004264,
+          "n": 3
+        }
+      ]
+    },
+    {
+      "scene": "Basketball",
+      "split": "Mix $2\\times4$",
+      "gpus": 8,
+      "repeated": true,
+      "test_cc": 29.147427198838216,
+      "train": 34.805771741917525,
+      "emulated": false,
+      "fixed_work": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "scored": true,
+      "baselines": [
+        "E-p1-v8",
+        "E-p1-v8",
+        "E-p1-v4",
+        "sequential"
+      ],
+      "warmup_raw": null,
+      "interval_calibrated": {
+        "mean": 1.3703357639205593,
+        "sd": 0.007230624082049296,
+        "n": 3
+      },
+      "interval_raw": {
+        "mean": 1.3881847461064656,
+        "sd": 0.007324804854259673,
+        "n": 3
+      },
+      "ratios_calibrated": [
+        {
+          "mean": 5.536283296860541,
+          "sd": 0.029131145627536846,
+          "n": 3
+        },
+        {
+          "mean": 5.536283296860541,
+          "sd": 0.029131145627536846,
+          "n": 3
+        },
+        {
+          "mean": 2.95616179597831,
+          "sd": 0.015554908439392735,
+          "n": 3
+        },
+        {
+          "mean": 2.5129961886840744,
+          "sd": 0.013223033217160974,
+          "n": 3
+        },
+        {
+          "mean": 4.8987545495124145,
+          "sd": 0.0257765588434266,
+          "n": 3
+        }
+      ],
+      "ratios_raw": [
+        {
+          "mean": 5.465098951823648,
+          "sd": 0.02875658359548787,
+          "n": 3
+        },
+        {
+          "mean": 5.465098951823648,
+          "sd": 0.02875658359548787,
+          "n": 3
+        },
+        {
+          "mean": 2.918152100667174,
+          "sd": 0.015354906757760084,
+          "n": 3
+        },
+        {
+          "mean": 2.480684621847687,
+          "sd": 0.013053014287765353,
+          "n": 3
+        },
+        {
+          "mean": 4.835767412582249,
+          "sd": 0.025445129369863612,
+          "n": 3
+        }
+      ]
+    },
+    {
+      "scene": "Basketball",
+      "split": "Mix $4\\times2$",
+      "gpus": 8,
+      "repeated": true,
+      "test_cc": 29.13411435302423,
+      "train": 34.74828958259058,
+      "emulated": false,
+      "fixed_work": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "scored": true,
+      "baselines": [
+        "E-p1-v8",
+        "E-p1-v8",
+        "E-p1-v4",
+        "sequential"
+      ],
+      "warmup_raw": null,
+      "interval_calibrated": {
+        "mean": 1.4166039522207645,
+        "sd": 0.0034917239264892867,
+        "n": 3
+      },
+      "interval_raw": {
+        "mean": 1.4350555896759034,
+        "sd": 0.0035372045450375892,
+        "n": 3
+      },
+      "ratios_calibrated": [
+        {
+          "mean": 5.3553833889788685,
+          "sd": 0.013187363098449211,
+          "n": 3
+        },
+        {
+          "mean": 5.3553833889788685,
+          "sd": 0.013187363098449211,
+          "n": 3
+        },
+        {
+          "mean": 2.8595682208483946,
+          "sd": 0.007041543376842027,
+          "n": 3
+        },
+        {
+          "mean": 2.3902368117890567,
+          "sd": 0.00588583831238128,
+          "n": 3
+        },
+        {
+          "mean": 4.166786109206903,
+          "sd": 0.010260501888393045,
+          "n": 3
+        }
+      ],
+      "ratios_raw": [
+        {
+          "mean": 5.2865250162178326,
+          "sd": 0.013017802807801212,
+          "n": 3
+        },
+        {
+          "mean": 5.2865250162178326,
+          "sd": 0.013017802807801212,
+          "n": 3
+        },
+        {
+          "mean": 2.822800505040781,
+          "sd": 0.006951004720047999,
+          "n": 3
+        },
+        {
+          "mean": 2.359503658731885,
+          "sd": 0.005810159463811924,
+          "n": 3
+        },
+        {
+          "mean": 4.113210465731267,
+          "sd": 0.010128574552397001,
+          "n": 3
+        }
+      ]
+    },
+    {
+      "scene": "Juggle",
+      "split": "Camera",
+      "gpus": 4,
+      "repeated": true,
+      "test_cc": 30.91766592921043,
+      "train": 35.82158197819601,
+      "emulated": false,
+      "fixed_work": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "scored": false,
+      "baselines": [
+        "E-p1-v4",
+        "E-p1-v4",
+        "sequential",
+        "sequential"
+      ],
+      "warmup_raw": {
+        "mean": 1.6201964807777784,
+        "sd": null,
+        "n": 1
+      },
+      "interval_calibrated": {
+        "mean": 1.2305675686135826,
+        "sd": 0.005361346429353816,
+        "n": 2
+      },
+      "interval_raw": {
+        "mean": 1.1569630953611114,
+        "sd": 0.005040665883301968,
+        "n": 2
+      },
+      "ratios_calibrated": [
+        {
+          "mean": 2.950094040371903,
+          "sd": 0.012852992840877089,
+          "n": 2
+        },
+        {
+          "mean": 2.950094040371903,
+          "sd": 0.012852992840877089,
+          "n": 2
+        },
+        {
+          "mean": 2.71077602731652,
+          "sd": 0.011810330245583608,
+          "n": 2
+        },
+        {
+          "mean": 1.3929096378537085,
+          "sd": 0.0060686396292184575,
+          "n": 2
+        },
+        {
+          "mean": 2.3541122047938106,
+          "sd": 0.010256414507729473,
+          "n": 2
+        }
+      ],
+      "ratios_raw": [
+        {
+          "mean": 3.137775150303119,
+          "sd": 0.0136706833718573,
+          "n": 2
+        },
+        {
+          "mean": 3.137775150303119,
+          "sd": 0.0136706833718573,
+          "n": 2
+        },
+        {
+          "mean": 2.8832320394365807,
+          "sd": 0.012561687951070748,
+          "n": 2
+        },
+        {
+          "mean": 1.4815247203862354,
+          "sd": 0.006454718515449703,
+          "n": 2
+        },
+        {
+          "mean": 2.503877732757328,
+          "sd": 0.010908914133972564,
+          "n": 2
+        }
+      ]
+    },
+    {
+      "scene": "Juggle",
+      "split": "Camera",
+      "gpus": 8,
+      "repeated": false,
+      "test_cc": 30.958189010620117,
+      "train": 35.93395621544109,
+      "emulated": false,
+      "fixed_work": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "scored": false,
+      "warmup_raw": null,
+      "baselines": [
+        "E-p1-v8",
+        "E-p1-v8",
+        "E-p1-v4",
+        "E-p1-v2"
+      ],
+      "interval_calibrated": {
+        "mean": 1.347362913973814,
+        "sd": null,
+        "n": 1
+      },
+      "interval_raw": {
+        "mean": 1.3588920435000016,
+        "sd": null,
+        "n": 1
+      },
+      "ratios_calibrated": [
+        {
+          "mean": 5.045660210082851,
+          "sd": null,
+          "n": 1
+        },
+        {
+          "mean": 5.045660210082851,
+          "sd": null,
+          "n": 1
+        },
+        {
+          "mean": 2.6231969731600486,
+          "sd": null,
+          "n": 1
+        },
+        {
+          "mean": 1.4412839437508262,
+          "sd": null,
+          "n": 1
+        },
+        {
+          "mean": 2.5443004145874126,
+          "sd": null,
+          "n": 1
+        }
+      ],
+      "ratios_raw": [
+        {
+          "mean": 5.002851754190103,
+          "sd": null,
+          "n": 1
+        },
+        {
+          "mean": 5.002851754190103,
+          "sd": null,
+          "n": 1
+        },
+        {
+          "mean": 2.6009412113275117,
+          "sd": null,
+          "n": 1
+        },
+        {
+          "mean": 1.4290557837943376,
+          "sd": null,
+          "n": 1
+        },
+        {
+          "mean": 2.5227140279619094,
+          "sd": null,
+          "n": 1
+        }
+      ]
+    },
+    {
+      "scene": "Juggle",
+      "split": "Frame",
+      "gpus": 4,
+      "repeated": true,
+      "test_cc": 30.874314512525284,
+      "train": 35.97616106870944,
+      "emulated": false,
+      "fixed_work": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "scored": false,
+      "baselines": [
+        "E-p1-v4",
+        "sequential",
+        "sequential",
+        "sequential"
+      ],
+      "warmup_raw": null,
+      "interval_calibrated": {
+        "mean": 2.71793011859229,
+        "sd": 0.014954540926487124,
+        "n": 3
+      },
+      "interval_raw": {
+        "mean": 2.5553613821665446,
+        "sd": 0.014060058465140773,
+        "n": 3
+      },
+      "ratios_calibrated": [
+        {
+          "mean": 1.3356960997326768,
+          "sd": 0.007328515608869396,
+          "n": 3
+        },
+        {
+          "mean": 0.8029680635959876,
+          "sd": 0.004405615909685256,
+          "n": 3
+        },
+        {
+          "mean": 0.6698776553124124,
+          "sd": 0.0036753935674232923,
+          "n": 3
+        },
+        {
+          "mean": 0.4342037932049466,
+          "sd": 0.0023823302894794554,
+          "n": 3
+        },
+        {
+          "mean": 1.3967505521887786,
+          "sd": 0.0076635008707902266,
+          "n": 3
+        }
+      ],
+      "ratios_raw": [
+        {
+          "mean": 1.4206713320805318,
+          "sd": 0.007794746150946462,
+          "n": 3
+        },
+        {
+          "mean": 0.8540518376562938,
+          "sd": 0.004685895410116435,
+          "n": 3
+        },
+        {
+          "mean": 0.71249439232033,
+          "sd": 0.00390921728108401,
+          "n": 3
+        },
+        {
+          "mean": 0.46182726850093253,
+          "sd": 0.002533891014945686,
+          "n": 3
+        },
+        {
+          "mean": 1.4856099886489063,
+          "sd": 0.008151042735458129,
+          "n": 3
+        }
+      ]
+    },
+    {
+      "scene": "Juggle",
+      "split": "Frame",
+      "gpus": 8,
+      "repeated": false,
+      "test_cc": 30.893364390548395,
+      "train": 35.70958357080761,
+      "emulated": false,
+      "fixed_work": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "scored": false,
+      "warmup_raw": null,
+      "baselines": [
+        "E-p1-v2",
+        "E-p1-v2",
+        "E-p1-v2",
+        "sequential"
+      ],
+      "interval_calibrated": {
+        "mean": 1.3270269394060996,
+        "sd": null,
+        "n": 1
+      },
+      "interval_raw": {
+        "mean": 1.3383820578455925,
+        "sd": null,
+        "n": 1
+      },
+      "ratios_calibrated": [
+        {
+          "mean": 1.463370845496837,
+          "sd": null,
+          "n": 1
+        },
+        {
+          "mean": 1.463370845496837,
+          "sd": null,
+          "n": 1
+        },
+        {
+          "mean": 1.463370845496837,
+          "sd": null,
+          "n": 1
+        },
+        {
+          "mean": 1.0075972837726443,
+          "sd": null,
+          "n": 1
+        },
+        {
+          "mean": 1.7311401369395114,
+          "sd": null,
+          "n": 1
+        }
+      ],
+      "ratios_raw": [
+        {
+          "mean": 1.4509552955616671,
+          "sd": null,
+          "n": 1
+        },
+        {
+          "mean": 1.4509552955616671,
+          "sd": null,
+          "n": 1
+        },
+        {
+          "mean": 1.4509552955616671,
+          "sd": null,
+          "n": 1
+        },
+        {
+          "mean": 0.9990486138099232,
+          "sd": null,
+          "n": 1
+        },
+        {
+          "mean": 1.7164527753038132,
+          "sd": null,
+          "n": 1
+        }
+      ]
+    },
+    {
+      "scene": "Juggle",
+      "split": "Mix $2\\times2$",
+      "gpus": 4,
+      "repeated": true,
+      "test_cc": 30.922205010238958,
+      "train": 35.803407483090076,
+      "emulated": false,
+      "fixed_work": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "scored": true,
+      "baselines": [
+        "E-p1-v8",
+        "E-p1-v4",
+        "E-p1-v4",
+        "sequential"
+      ],
+      "warmup_raw": null,
+      "interval_calibrated": {
+        "mean": 1.5081040976330204,
+        "sd": 0.01030456991258807,
+        "n": 3
+      },
+      "interval_raw": {
+        "mean": 1.417899211247762,
+        "sd": 0.009688218190135382,
+        "n": 3
+      },
+      "ratios_calibrated": [
+        {
+          "mean": 4.484297831051845,
+          "sd": 0.030523462081103153,
+          "n": 3
+        },
+        {
+          "mean": 2.407239768687741,
+          "sd": 0.01638546202057876,
+          "n": 3
+        },
+        {
+          "mean": 2.407239768687741,
+          "sd": 0.01638546202057876,
+          "n": 3
+        },
+        {
+          "mean": 1.1843940768280175,
+          "sd": 0.00806186588294994,
+          "n": 3
+        },
+        {
+          "mean": 1.861140992224463,
+          "sd": 0.012668308092824805,
+          "n": 3
+        }
+      ],
+      "ratios_raw": [
+        {
+          "mean": 4.769582972025811,
+          "sd": 0.03246532466715185,
+          "n": 3
+        },
+        {
+          "mean": 2.560385202519716,
+          "sd": 0.01742788360330581,
+          "n": 3
+        },
+        {
+          "mean": 2.560385202519716,
+          "sd": 0.01742788360330581,
+          "n": 3
+        },
+        {
+          "mean": 1.2597436731097067,
+          "sd": 0.008574751206713338,
+          "n": 3
+        },
+        {
+          "mean": 1.9795443388225726,
+          "sd": 0.013474249222590166,
+          "n": 3
+        }
+      ]
+    }
+  ],
+  "repeated": {
+    "rows": [
+      {
+        "handoff_ms": {
+          "send": 48.0385417857116,
+          "recv": 37.4663574762053
+        },
+        "interval_count": 10,
+        "median_raw_s": 2.7068717082341514,
+        "median_speedup": 1.5658337115928347,
+        "scene": "basketball",
+        "name": "CT-w4-L125",
+        "gpus": 4,
+        "split": "Frame",
+        "runs": [
+          {
+            "handoff_ms": {
+              "send": 47.51019842857675,
+              "recv": 37.58564814286761
+            },
+            "raw_median_s": 2.7166882753372192,
+            "median_s": 2.5964122548961517,
+            "interval_count": 10,
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/ho_N500L125_w4_c_20_CT-w4-L125-r1.json",
+            "run": "p0g4-basketball-own",
+            "repeat": 1,
+            "warmup": false,
+            "raw_s": 2.7583414554595946,
+            "calibration_ms_per_step": 22.38416630500002,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b1N100_shard_c_6_L-head.json"
+            ],
+            "frame_s": 2.636221322541834,
+            "ms_per_step": 21.199553831684213
+          },
+          {
+            "handoff_ms": {
+              "send": 48.72280592855662,
+              "recv": 37.3997381428889
+            },
+            "raw_median_s": 2.7001044750213623,
+            "median_s": 2.580562669662639,
+            "interval_count": 10,
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/ho_N500L125_w4_c_20_CT-w4-L125-r2.json",
+            "run": "p0g4-basketball-own",
+            "repeat": 2,
+            "warmup": false,
+            "raw_s": 2.7377999067306518,
+            "calibration_ms_per_step": 22.38416630500002,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b1N100_shard_c_6_L-head.json"
+            ],
+            "frame_s": 2.6165892104078967,
+            "ms_per_step": 21.08292674852634
+          },
+          {
+            "handoff_ms": {
+              "send": 47.882621000001436,
+              "recv": 37.4136861428594
+            },
+            "raw_median_s": 2.703822374343872,
+            "median_s": 2.5841159663183757,
+            "interval_count": 10,
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/ho_N500L125_w4_c_20_CT-w4-L125-r3.json",
+            "run": "p0g4-basketball-own",
+            "repeat": 3,
+            "warmup": false,
+            "raw_s": 2.7415701866149904,
+            "calibration_ms_per_step": 22.38416630500002,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b1N100_shard_c_6_L-head.json"
+            ],
+            "frame_s": 2.6201925685792977,
+            "ms_per_step": 21.100788696315778
+          }
+        ],
+        "warmup_runs": [],
+        "quality": {
+          "train_psnr": 34.791078003806234,
+          "test_psnr_cc": 29.10576834970591,
+          "source": "earlier run",
+          "paths": [
+            "experiments/mgpu/results/modal_20261125/bench4-c/quality_C-w4-L125.json"
+          ]
+        },
+        "warmup_raw_s": null,
+        "frame_s": {
+          "mean": 2.624334367176343,
+          "sd": 0.010450876921279672,
+          "n": 3
+        },
+        "raw_s": {
+          "mean": 2.7459038496017456,
+          "sd": 0.010935002615818736,
+          "n": 3
+        },
+        "test": {
+          "0.00": {
+            "baseline": {
+              "kind": "E-p1-v8",
+              "cameras": 8,
+              "steps": 62,
+              "frame_s": 7.586426576747145,
+              "test_psnr_cc": 29.148272056968846,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench8-b/basketball/dp_b8N62_shard_c_50_B-p8.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b8N62_r1v8_shard_c_20_E-p1-v8.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 2.890830802662146,
+              "sd": 0.011489240200481558,
+              "n": 3
+            },
+            "raw": {
+              "mean": 2.7628449649533637,
+              "sd": 0.010980576728948813,
+              "n": 3
+            }
+          },
+          "0.03": {
+            "baseline": {
+              "kind": "E-p1-v4",
+              "cameras": 4,
+              "steps": 62,
+              "frame_s": 4.050859251890511,
+              "test_psnr_cc": 29.09769682008393,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench4-b/basketball/dp_b4N62_shard_c_50_B-p4.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 1.5435921753341624,
+              "sd": 0.006134811230621286,
+              "n": 3
+            },
+            "raw": {
+              "mean": 1.4752526732578268,
+              "sd": 0.0058632045513881265,
+              "n": 3
+            }
+          },
+          "0.05": {
+            "baseline": {
+              "kind": "sequential",
+              "steps": 162.25382016200183,
+              "frame_s": 3.480159831181325,
+              "test_psnr_cc": 29.05576834970591,
+              "quality_paths": [
+                "experiments/g0/results/basketball/seqn151_50_cc.json",
+                "experiments/g0/results/basketball/seqn163_50_cc.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N125_w1_c_50_C-seq-n125.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N250_w1_c_20_C-seq-n250.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 1.3261254342067543,
+              "sd": 0.005270517262905256,
+              "n": 3
+            },
+            "raw": {
+              "mean": 1.2674138435984161,
+              "sd": 0.005037175496092072,
+              "n": 3
+            }
+          },
+          "0.10": {
+            "baseline": {
+              "kind": "sequential",
+              "steps": 152.2834407650686,
+              "frame_s": 3.2665970524068966,
+              "test_psnr_cc": 29.00576834970591,
+              "quality_paths": [
+                "experiments/g0/results/basketball/seqn151_50_cc.json",
+                "experiments/g0/results/basketball/seqn163_50_cc.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N125_w1_c_50_C-seq-n125.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N250_w1_c_20_C-seq-n250.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 1.2447466911400875,
+              "sd": 0.004947087774937592,
+              "n": 3
+            },
+            "raw": {
+              "mean": 1.1896379840327427,
+              "sd": 0.004728065211420254,
+              "n": 3
+            }
+          }
+        },
+        "train": {
+          "calibrated": {
+            "mean": 2.4750383929576265,
+            "sd": 0.009836726029042103,
+            "n": 3
+          },
+          "raw": {
+            "mean": 2.3654609449131514,
+            "sd": 0.009401224366344083,
+            "n": 3
+          },
+          "fixed_work": false
+        }
+      },
+      {
+        "handoff_ms": {
+          "send": 301.6094620666725,
+          "recv": 179.62784183333346
+        },
+        "interval_count": 2,
+        "median_raw_s": 1.8667411903540294,
+        "median_speedup": 1.8593822394699253,
+        "scene": "basketball",
+        "name": "CT-w8-L62",
+        "gpus": 8,
+        "split": "Frame",
+        "runs": [
+          {
+            "handoff_ms": {
+              "send": 297.52918679999993,
+              "recv": 182.58218440000746
+            },
+            "raw_median_s": 1.875037282705307,
+            "median_s": 1.8509284548632017,
+            "interval_count": 2,
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/ho_N500L62_w8_c_20_CT-w8-L62-r1.json",
+            "run": "p0g8-basketball",
+            "repeat": 1,
+            "warmup": false,
+            "raw_s": 2.1831624507904053,
+            "calibration_ms_per_step": 21.671802847499784,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 2.155091815522015,
+            "ms_per_step": 22.67986343863158
+          },
+          {
+            "handoff_ms": {
+              "send": 306.07607659998166,
+              "recv": 175.98060850000365
+            },
+            "raw_median_s": 1.8526073098182678,
+            "median_s": 1.8287868817641693,
+            "interval_count": 2,
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/ho_N500L62_w8_c_20_CT-w8-L62-r2.json",
+            "run": "p0g8-basketball",
+            "repeat": 2,
+            "warmup": false,
+            "raw_s": 2.1565468311309814,
+            "calibration_ms_per_step": 21.671802847499784,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 2.1288184138004413,
+            "ms_per_step": 22.583645881789476
+          },
+          {
+            "handoff_ms": {
+              "send": 301.223122800036,
+              "recv": 180.32073259998924
+            },
+            "raw_median_s": 1.8725789785385132,
+            "median_s": 1.8485017590449393,
+            "interval_count": 2,
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/ho_N500L62_w8_c_20_CT-w8-L62-r3.json",
+            "run": "p0g8-basketball",
+            "repeat": 3,
+            "warmup": false,
+            "raw_s": 2.216496229171753,
+            "calibration_ms_per_step": 21.671802847499784,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 2.1879969953193585,
+            "ms_per_step": 22.659168527789486
+          }
+        ],
+        "warmup_runs": [],
+        "quality": {
+          "train_psnr": 34.59902360271705,
+          "test_psnr_cc": 29.073467332489635,
+          "source": "earlier run",
+          "paths": [
+            "experiments/mgpu/results/modal_20261125/bench8-c/quality_C-w8-L62.json"
+          ]
+        },
+        "warmup_raw_s": null,
+        "frame_s": {
+          "mean": 2.1573024082139383,
+          "sd": 0.029651157948467555,
+          "n": 3
+        },
+        "raw_s": {
+          "mean": 2.1854018370310464,
+          "sd": 0.030037372045733198,
+          "n": 3
+        },
+        "test": {
+          "0.00": {
+            "baseline": {
+              "kind": "E-p1-v4",
+              "cameras": 4,
+              "steps": 62,
+              "frame_s": 4.050859251890511,
+              "test_psnr_cc": 29.09769682008393,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench4-b/basketball/dp_b4N62_shard_c_50_B-p4.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 1.8779790563625298,
+              "sd": 0.025774936176942577,
+              "n": 3
+            },
+            "raw": {
+              "mean": 1.8538324038247205,
+              "sd": 0.025443527567277545,
+              "n": 3
+            }
+          },
+          "0.03": {
+            "baseline": {
+              "kind": "sequential",
+              "steps": 159.74194828546217,
+              "frame_s": 3.4263562278757025,
+              "test_psnr_cc": 29.043467332489634,
+              "quality_paths": [
+                "experiments/g0/results/basketball/seqn151_50_cc.json",
+                "experiments/g0/results/basketball/seqn163_50_cc.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N125_w1_c_50_C-seq-n125.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N250_w1_c_20_C-seq-n250.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 1.5884593454055185,
+              "sd": 0.021801328459326214,
+              "n": 3
+            },
+            "raw": {
+              "mean": 1.5680352753105966,
+              "sd": 0.021521011646746992,
+              "n": 3
+            }
+          },
+          "0.05": {
+            "baseline": {
+              "kind": "sequential",
+              "steps": 155.7406837439501,
+              "frame_s": 3.340650244173643,
+              "test_psnr_cc": 29.023467332489634,
+              "quality_paths": [
+                "experiments/g0/results/basketball/seqn151_50_cc.json",
+                "experiments/g0/results/basketball/seqn163_50_cc.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N125_w1_c_50_C-seq-n125.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N250_w1_c_20_C-seq-n250.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 1.5487260363989663,
+              "sd": 0.021255995698413476,
+              "n": 3
+            },
+            "raw": {
+              "mean": 1.5288128486823693,
+              "sd": 0.020982690657691056,
+              "n": 3
+            }
+          },
+          "0.10": {
+            "baseline": {
+              "kind": "sequential",
+              "steps": 117.33776076198458,
+              "frame_s": 2.52171708405404,
+              "test_psnr_cc": 28.973467332489633,
+              "quality_paths": [
+                "experiments/g0/results/basketball/seqn62_50_cc.json",
+                "experiments/g0/results/basketball/seqn125_50_cc.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N62_shard_c_50_D-p1-n62.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N125_w1_c_50_C-seq-n125.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 1.169068480400779,
+              "sd": 0.016045261722550504,
+              "n": 3
+            },
+            "raw": {
+              "mean": 1.154036848235605,
+              "sd": 0.01583895518341194,
+              "n": 3
+            }
+          }
+        },
+        "train": {
+          "calibrated": {
+            "mean": 2.0756021550781782,
+            "sd": 0.02848727886214354,
+            "n": 3
+          },
+          "raw": {
+            "mean": 2.048914507058036,
+            "sd": 0.028120995531079912,
+            "n": 3
+          },
+          "fixed_work": false
+        }
+      },
+      {
+        "scene": "basketball",
+        "name": "HT-f2b2",
+        "gpus": 4,
+        "split": "Mix $2\\times2$",
+        "runs": [
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/hy_N124L62_f2b2_shard_c_20_HT-f2b2-r1.json",
+            "run": "p0g4-basketball-own",
+            "repeat": 1,
+            "warmup": false,
+            "raw_s": 1.3728100742612566,
+            "calibration_ms_per_step": 22.38416630500002,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b1N100_shard_c_6_L-head.json"
+            ],
+            "frame_s": 1.3120316132016951,
+            "ms_per_step": 20.809818106112036
+          },
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/hy_N124L62_f2b2_shard_c_20_HT-f2b2-r2.json",
+            "run": "p0g4-basketball-own",
+            "repeat": 2,
+            "warmup": false,
+            "raw_s": 1.3551337378365653,
+            "calibration_ms_per_step": 22.38416630500002,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b1N100_shard_c_6_L-head.json"
+            ],
+            "frame_s": 1.2951378617428388,
+            "ms_per_step": 20.641284309422765
+          },
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/hy_N124L62_f2b2_shard_c_20_HT-f2b2-r3.json",
+            "run": "p0g4-basketball-own",
+            "repeat": 3,
+            "warmup": false,
+            "raw_s": 1.3654729979378837,
+            "calibration_ms_per_step": 22.38416630500002,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b1N100_shard_c_6_L-head.json"
+            ],
+            "frame_s": 1.3050193714755998,
+            "ms_per_step": 20.724880033106984
+          }
+        ],
+        "warmup_runs": [],
+        "quality": {
+          "train_psnr": 34.504621267859356,
+          "test_psnr_cc": 29.077818685648392,
+          "source": "scored",
+          "paths": [
+            "experiments/mgpu/results/modal_20261128_p0/eval/H-f2b2_eval.json"
+          ]
+        },
+        "warmup_raw_s": null,
+        "frame_s": {
+          "mean": 1.3040629488067113,
+          "sd": 0.008487388752117768,
+          "n": 3
+        },
+        "raw_s": {
+          "mean": 1.3644722700119019,
+          "sd": 0.008880557957476349,
+          "n": 3
+        },
+        "test": {
+          "0.00": {
+            "baseline": {
+              "kind": "E-p1-v4",
+              "cameras": 4,
+              "steps": 62,
+              "frame_s": 4.050859251890511,
+              "test_psnr_cc": 29.09769682008393,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench4-b/basketball/dp_b4N62_shard_c_50_B-p4.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 3.1064250231819623,
+              "sd": 0.020240293539154353,
+              "n": 3
+            },
+            "raw": {
+              "mean": 2.968894176165479,
+              "sd": 0.01934419442408491,
+              "n": 3
+            }
+          },
+          "0.03": {
+            "baseline": {
+              "kind": "sequential",
+              "steps": 160.62601984460747,
+              "frame_s": 3.4452927970161493,
+              "test_psnr_cc": 29.04781868564839,
+              "quality_paths": [
+                "experiments/g0/results/basketball/seqn151_50_cc.json",
+                "experiments/g0/results/basketball/seqn163_50_cc.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N125_w1_c_50_C-seq-n125.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N250_w1_c_20_C-seq-n250.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 2.6420428583996665,
+              "sd": 0.017214554543556918,
+              "n": 3
+            },
+            "raw": {
+              "mean": 2.525071616712539,
+              "sd": 0.016452414060616198,
+              "n": 3
+            }
+          },
+          "0.05": {
+            "baseline": {
+              "kind": "sequential",
+              "steps": 156.6026108118097,
+              "frame_s": 3.359112484413931,
+              "test_psnr_cc": 29.02781868564839,
+              "quality_paths": [
+                "experiments/g0/results/basketball/seqn151_50_cc.json",
+                "experiments/g0/results/basketball/seqn163_50_cc.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N125_w1_c_50_C-seq-n125.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N250_w1_c_20_C-seq-n250.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 2.5759549834757878,
+              "sd": 0.01678395088248172,
+              "n": 3
+            },
+            "raw": {
+              "mean": 2.461909652231685,
+              "sd": 0.016040874528175503,
+              "n": 3
+            }
+          },
+          "0.10": {
+            "baseline": {
+              "kind": "sequential",
+              "steps": 119.0997742168827,
+              "frame_s": 2.5586202909797495,
+              "test_psnr_cc": 28.97781868564839,
+              "quality_paths": [
+                "experiments/g0/results/basketball/seqn62_50_cc.json",
+                "experiments/g0/results/basketball/seqn125_50_cc.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N62_shard_c_50_D-p1-n62.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N125_w1_c_50_C-seq-n125.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 1.9620928801738173,
+              "sd": 0.012784256999425009,
+              "n": 3
+            },
+            "raw": {
+              "mean": 1.8752250840024784,
+              "sd": 0.012218259210813723,
+              "n": 3
+            }
+          }
+        },
+        "train": {
+          "calibrated": {
+            "mean": 2.966764858897803,
+            "sd": 0.019330320596062982,
+            "n": 3
+          },
+          "raw": {
+            "mean": 2.8354171904692858,
+            "sd": 0.01847450874004264,
+            "n": 3
+          },
+          "fixed_work": false
+        }
+      },
+      {
+        "scene": "basketball",
+        "name": "HT-f2b4",
+        "gpus": 8,
+        "split": "Mix $2\\times4$",
+        "runs": [
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/hy_N124L62_f2b4_shard_c_20_HT-f2b4-r1.json",
+            "run": "p0g8-basketball",
+            "repeat": 1,
+            "warmup": false,
+            "raw_s": 1.396562967981611,
+            "calibration_ms_per_step": 21.671802847499784,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 1.3786062604130287,
+            "ms_per_step": 20.670448207979646
+          },
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/hy_N124L62_f2b4_shard_c_20_HT-f2b4-r2.json",
+            "run": "p0g8-basketball",
+            "repeat": 2,
+            "warmup": false,
+            "raw_s": 1.3849990367889404,
+            "calibration_ms_per_step": 21.671802847499784,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 1.3671910157712197,
+            "ms_per_step": 20.676826598047434
+          },
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/hy_N124L62_f2b4_shard_c_20_HT-f2b4-r3.json",
+            "run": "p0g8-basketball",
+            "repeat": 3,
+            "warmup": false,
+            "raw_s": 1.3829922335488456,
+            "calibration_ms_per_step": 21.671802847499784,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 1.3652100155774294,
+            "ms_per_step": 20.643394063242734
+          }
+        ],
+        "warmup_runs": [],
+        "quality": {
+          "train_psnr": 34.805771741917525,
+          "test_psnr_cc": 29.147427198838216,
+          "source": "scored",
+          "paths": [
+            "experiments/mgpu/results/modal_20261128_p0/eval/H-f2b4_eval.json"
+          ]
+        },
+        "warmup_raw_s": null,
+        "frame_s": {
+          "mean": 1.3703357639205593,
+          "sd": 0.007230624082049296,
+          "n": 3
+        },
+        "raw_s": {
+          "mean": 1.3881847461064656,
+          "sd": 0.007324804854259673,
+          "n": 3
+        },
+        "test": {
+          "0.00": {
+            "baseline": {
+              "kind": "E-p1-v8",
+              "cameras": 8,
+              "steps": 62,
+              "frame_s": 7.586426576747145,
+              "test_psnr_cc": 29.148272056968846,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench8-b/basketball/dp_b8N62_shard_c_50_B-p8.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b8N62_r1v8_shard_c_20_E-p1-v8.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 5.536283296860541,
+              "sd": 0.029131145627536846,
+              "n": 3
+            },
+            "raw": {
+              "mean": 5.465098951823648,
+              "sd": 0.02875658359548787,
+              "n": 3
+            }
+          },
+          "0.03": {
+            "baseline": {
+              "kind": "E-p1-v8",
+              "cameras": 8,
+              "steps": 62,
+              "frame_s": 7.586426576747145,
+              "test_psnr_cc": 29.148272056968846,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench8-b/basketball/dp_b8N62_shard_c_50_B-p8.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b8N62_r1v8_shard_c_20_E-p1-v8.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 5.536283296860541,
+              "sd": 0.029131145627536846,
+              "n": 3
+            },
+            "raw": {
+              "mean": 5.465098951823648,
+              "sd": 0.02875658359548787,
+              "n": 3
+            }
+          },
+          "0.05": {
+            "baseline": {
+              "kind": "E-p1-v4",
+              "cameras": 4,
+              "steps": 62,
+              "frame_s": 4.050859251890511,
+              "test_psnr_cc": 29.09769682008393,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench4-b/basketball/dp_b4N62_shard_c_50_B-p4.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 2.95616179597831,
+              "sd": 0.015554908439392735,
+              "n": 3
+            },
+            "raw": {
+              "mean": 2.918152100667174,
+              "sd": 0.015354906757760084,
+              "n": 3
+            }
+          },
+          "0.10": {
+            "baseline": {
+              "kind": "sequential",
+              "steps": 160.54628093159252,
+              "frame_s": 3.4435848114759837,
+              "test_psnr_cc": 29.047427198838214,
+              "quality_paths": [
+                "experiments/g0/results/basketball/seqn151_50_cc.json",
+                "experiments/g0/results/basketball/seqn163_50_cc.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N125_w1_c_50_C-seq-n125.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N250_w1_c_20_C-seq-n250.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 2.5129961886840744,
+              "sd": 0.013223033217160974,
+              "n": 3
+            },
+            "raw": {
+              "mean": 2.480684621847687,
+              "sd": 0.013053014287765353,
+              "n": 3
+            }
+          }
+        },
+        "train": {
+          "calibrated": {
+            "mean": 4.8987545495124145,
+            "sd": 0.0257765588434266,
+            "n": 3
+          },
+          "raw": {
+            "mean": 4.835767412582249,
+            "sd": 0.025445129369863612,
+            "n": 3
+          },
+          "fixed_work": false
+        }
+      },
+      {
+        "scene": "basketball",
+        "name": "HT-f4b2",
+        "gpus": 8,
+        "split": "Mix $4\\times2$",
+        "runs": [
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/hy_N248L62_f4b2_shard_c_20_HT-f4b2-r1.json",
+            "run": "p0g8-basketball",
+            "repeat": 1,
+            "warmup": false,
+            "raw_s": 1.4340343236923219,
+            "calibration_ms_per_step": 21.671802847499784,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 1.415595817456496,
+            "ms_per_step": 20.988887728989905
+          },
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/hy_N248L62_f4b2_shard_c_20_HT-f4b2-r2.json",
+            "run": "p0g8-basketball",
+            "repeat": 2,
+            "warmup": false,
+            "raw_s": 1.432141375541687,
+            "calibration_ms_per_step": 21.671802847499784,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 1.4137272084278074,
+            "ms_per_step": 20.889523752759004
+          },
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/hy_N248L62_f4b2_shard_c_20_HT-f4b2-r3.json",
+            "run": "p0g8-basketball",
+            "repeat": 3,
+            "warmup": false,
+            "raw_s": 1.4389910697937012,
+            "calibration_ms_per_step": 21.671802847499784,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 1.4204888307779902,
+            "ms_per_step": 20.948517605899834
+          }
+        ],
+        "warmup_runs": [],
+        "quality": {
+          "train_psnr": 34.74828958259058,
+          "test_psnr_cc": 29.13411435302423,
+          "source": "scored",
+          "paths": [
+            "experiments/mgpu/results/modal_20261128_p0/eval/H-f4b2_eval.json"
+          ]
+        },
+        "warmup_raw_s": null,
+        "frame_s": {
+          "mean": 1.4166039522207645,
+          "sd": 0.0034917239264892867,
+          "n": 3
+        },
+        "raw_s": {
+          "mean": 1.4350555896759034,
+          "sd": 0.0035372045450375892,
+          "n": 3
+        },
+        "test": {
+          "0.00": {
+            "baseline": {
+              "kind": "E-p1-v8",
+              "cameras": 8,
+              "steps": 62,
+              "frame_s": 7.586426576747145,
+              "test_psnr_cc": 29.148272056968846,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench8-b/basketball/dp_b8N62_shard_c_50_B-p8.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b8N62_r1v8_shard_c_20_E-p1-v8.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 5.3553833889788685,
+              "sd": 0.013187363098449211,
+              "n": 3
+            },
+            "raw": {
+              "mean": 5.2865250162178326,
+              "sd": 0.013017802807801212,
+              "n": 3
+            }
+          },
+          "0.03": {
+            "baseline": {
+              "kind": "E-p1-v8",
+              "cameras": 8,
+              "steps": 62,
+              "frame_s": 7.586426576747145,
+              "test_psnr_cc": 29.148272056968846,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench8-b/basketball/dp_b8N62_shard_c_50_B-p8.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b8N62_r1v8_shard_c_20_E-p1-v8.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 5.3553833889788685,
+              "sd": 0.013187363098449211,
+              "n": 3
+            },
+            "raw": {
+              "mean": 5.2865250162178326,
+              "sd": 0.013017802807801212,
+              "n": 3
+            }
+          },
+          "0.05": {
+            "baseline": {
+              "kind": "E-p1-v4",
+              "cameras": 4,
+              "steps": 62,
+              "frame_s": 4.050859251890511,
+              "test_psnr_cc": 29.09769682008393,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench4-b/basketball/dp_b4N62_shard_c_50_B-p4.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 2.8595682208483946,
+              "sd": 0.007041543376842027,
+              "n": 3
+            },
+            "raw": {
+              "mean": 2.822800505040781,
+              "sd": 0.006951004720047999,
+              "n": 3
+            }
+          },
+          "0.10": {
+            "baseline": {
+              "kind": "sequential",
+              "steps": 157.85812317395792,
+              "frame_s": 3.3860052131829574,
+              "test_psnr_cc": 29.03411435302423,
+              "quality_paths": [
+                "experiments/g0/results/basketball/seqn151_50_cc.json",
+                "experiments/g0/results/basketball/seqn163_50_cc.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N125_w1_c_50_C-seq-n125.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N250_w1_c_20_C-seq-n250.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 2.3902368117890567,
+              "sd": 0.00588583831238128,
+              "n": 3
+            },
+            "raw": {
+              "mean": 2.359503658731885,
+              "sd": 0.005810159463811924,
+              "n": 3
+            }
+          }
+        },
+        "train": {
+          "calibrated": {
+            "mean": 4.166786109206903,
+            "sd": 0.010260501888393045,
+            "n": 3
+          },
+          "raw": {
+            "mean": 4.113210465731267,
+            "sd": 0.010128574552397001,
+            "n": 3
+          },
+          "fixed_work": false
+        }
+      },
+      {
+        "scene": "basketball",
+        "name": "T-p4",
+        "gpus": 4,
+        "split": "Camera",
+        "runs": [
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b4N62_shard_c_20_T-p4-r2.json",
+            "run": "p0g4-basketball-own",
+            "repeat": 2,
+            "warmup": false,
+            "raw_s": 1.2365679267222225,
+            "calibration_ms_per_step": 22.38416630500002,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b1N100_shard_c_6_L-head.json"
+            ],
+            "frame_s": 1.1818213182940809,
+            "ms_per_step": 19.510378306451575
+          },
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b4N62_shard_c_20_T-p4-r3.json",
+            "run": "p0g4-basketball-own",
+            "repeat": 3,
+            "warmup": false,
+            "raw_s": 1.2411997987222207,
+            "calibration_ms_per_step": 22.38416630500002,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b1N100_shard_c_6_L-head.json"
+            ],
+            "frame_s": 1.1862481232878974,
+            "ms_per_step": 19.591671786738463
+          }
+        ],
+        "warmup_runs": [
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b4N62_shard_c_20_T-p4-r1.json",
+            "run": "p0g4-basketball-own",
+            "repeat": 1,
+            "warmup": true,
+            "raw_s": 3.451722310888889,
+            "calibration_ms_per_step": 22.38416630500002,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b1N100_shard_c_6_L-head.json"
+            ],
+            "frame_s": 3.2989041068312934,
+            "ms_per_step": 21.220952091397805
+          }
+        ],
+        "quality": {
+          "train_psnr": 34.57586283982926,
+          "test_psnr_cc": 29.09769682008393,
+          "source": "earlier run",
+          "paths": [
+            "experiments/mgpu/results/modal_20261125/bench4-b/basketball/dp_b4N62_shard_c_50_B-p4.json"
+          ]
+        },
+        "warmup_raw_s": {
+          "mean": 3.451722310888889,
+          "sd": null,
+          "n": 1
+        },
+        "frame_s": {
+          "mean": 1.1840347207909891,
+          "sd": 0.003130223830118145,
+          "n": 2
+        },
+        "raw_s": {
+          "mean": 1.2388838627222216,
+          "sd": 0.003275228100786866,
+          "n": 2
+        },
+        "test": {
+          "0.00": {
+            "baseline": {
+              "kind": "E-p1-v4",
+              "cameras": 4,
+              "steps": 62,
+              "frame_s": 4.050859251890511,
+              "test_psnr_cc": 29.09769682008393,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench4-b/basketball/dp_b4N62_shard_c_50_B-p4.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 3.421245455695262,
+              "sd": 0.009044721295796473,
+              "n": 2
+            },
+            "raw": {
+              "mean": 3.2697765543499155,
+              "sd": 0.008644284082100485,
+              "n": 2
+            }
+          },
+          "0.03": {
+            "baseline": {
+              "kind": "E-p1-v4",
+              "cameras": 4,
+              "steps": 62,
+              "frame_s": 4.050859251890511,
+              "test_psnr_cc": 29.09769682008393,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench4-b/basketball/dp_b4N62_shard_c_50_B-p4.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 3.421245455695262,
+              "sd": 0.009044721295796473,
+              "n": 2
+            },
+            "raw": {
+              "mean": 3.2697765543499155,
+              "sd": 0.008644284082100485,
+              "n": 2
+            }
+          },
+          "0.05": {
+            "baseline": {
+              "kind": "sequential",
+              "steps": 160.6011937482469,
+              "frame_s": 3.444761028874356,
+              "test_psnr_cc": 29.047696820083928,
+              "quality_paths": [
+                "experiments/g0/results/basketball/seqn151_50_cc.json",
+                "experiments/g0/results/basketball/seqn163_50_cc.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N125_w1_c_50_C-seq-n125.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N250_w1_c_20_C-seq-n250.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 2.9093513951373065,
+              "sd": 0.007691430755647362,
+              "n": 2
+            },
+            "raw": {
+              "mean": 2.780545594689573,
+              "sd": 0.007350907814099627,
+              "n": 2
+            }
+          },
+          "0.10": {
+            "baseline": {
+              "kind": "sequential",
+              "steps": 145.52845731145445,
+              "frame_s": 3.1219071685522404,
+              "test_psnr_cc": 28.997696820083927,
+              "quality_paths": [
+                "experiments/g0/results/basketball/seqn125_50_cc.json",
+                "experiments/g0/results/basketball/seqn151_50_cc.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N125_w1_c_50_C-seq-n125.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N250_w1_c_20_C-seq-n250.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 2.636677813115117,
+              "sd": 0.006970565624497114,
+              "n": 2
+            },
+            "raw": {
+              "mean": 2.5199440982367047,
+              "sd": 0.006661957566241476,
+              "n": 2
+            }
+          }
+        },
+        "train": {
+          "calibrated": {
+            "mean": 3.421245455695262,
+            "sd": 0.009044721295796473,
+            "n": 2
+          },
+          "raw": {
+            "mean": 3.2697765543499155,
+            "sd": 0.008644284082100485,
+            "n": 2
+          },
+          "fixed_work": true
+        }
+      },
+      {
+        "scene": "basketball",
+        "name": "T-p8",
+        "gpus": 8,
+        "split": "Camera",
+        "runs": [
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b8N62_shard_c_20_T-p8-r2.json",
+            "run": "p0g8-basketball",
+            "repeat": 2,
+            "warmup": false,
+            "raw_s": 1.271638864222224,
+            "calibration_ms_per_step": 21.671802847499784,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 1.2552884040273042,
+            "ms_per_step": 20.10154192652323
+          },
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b8N62_shard_c_20_T-p8-r3.json",
+            "run": "p0g8-basketball",
+            "repeat": 3,
+            "warmup": false,
+            "raw_s": 1.2662351522777788,
+            "calibration_ms_per_step": 21.671802847499784,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 1.2499541718538367,
+            "ms_per_step": 20.0159784014335
+          }
+        ],
+        "warmup_runs": [
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b8N62_shard_c_20_T-p8-r1.json",
+            "run": "p0g8-basketball",
+            "repeat": 1,
+            "warmup": true,
+            "raw_s": 2.1078052111666667,
+            "calibration_ms_per_step": 21.671802847499784,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 2.080703503147618,
+            "ms_per_step": 22.184905570788462
+          }
+        ],
+        "quality": {
+          "train_psnr": 34.800559954308056,
+          "test_psnr_cc": 29.148272056968846,
+          "source": "earlier run",
+          "paths": [
+            "experiments/mgpu/results/modal_20261125/bench8-b/basketball/dp_b8N62_shard_c_50_B-p8.json"
+          ]
+        },
+        "warmup_raw_s": {
+          "mean": 2.1078052111666667,
+          "sd": null,
+          "n": 1
+        },
+        "frame_s": {
+          "mean": 1.2526212879405705,
+          "sd": 0.003771871742282334,
+          "n": 2
+        },
+        "raw_s": {
+          "mean": 1.2689370082500013,
+          "sd": 0.003821001359495961,
+          "n": 2
+        },
+        "test": {
+          "0.00": {
+            "baseline": {
+              "kind": "E-p1-v8",
+              "cameras": 8,
+              "steps": 62,
+              "frame_s": 7.586426576747145,
+              "test_psnr_cc": 29.148272056968846,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench8-b/basketball/dp_b8N62_shard_c_50_B-p8.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b8N62_r1v8_shard_c_20_E-p1-v8.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 6.056468179048402,
+              "sd": 0.01823713312436436,
+              "n": 2
+            },
+            "raw": {
+              "mean": 5.978595408193843,
+              "sd": 0.018002643972130535,
+              "n": 2
+            }
+          },
+          "0.03": {
+            "baseline": {
+              "kind": "E-p1-v8",
+              "cameras": 8,
+              "steps": 62,
+              "frame_s": 7.586426576747145,
+              "test_psnr_cc": 29.148272056968846,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench8-b/basketball/dp_b8N62_shard_c_50_B-p8.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b8N62_r1v8_shard_c_20_E-p1-v8.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 6.056468179048402,
+              "sd": 0.01823713312436436,
+              "n": 2
+            },
+            "raw": {
+              "mean": 5.978595408193843,
+              "sd": 0.018002643972130535,
+              "n": 2
+            }
+          },
+          "0.05": {
+            "baseline": {
+              "kind": "E-p1-v8",
+              "cameras": 8,
+              "steps": 62,
+              "frame_s": 7.586426576747145,
+              "test_psnr_cc": 29.148272056968846,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench8-b/basketball/dp_b8N62_shard_c_50_B-p8.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b8N62_r1v8_shard_c_20_E-p1-v8.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 6.056468179048402,
+              "sd": 0.01823713312436436,
+              "n": 2
+            },
+            "raw": {
+              "mean": 5.978595408193843,
+              "sd": 0.018002643972130535,
+              "n": 2
+            }
+          },
+          "0.10": {
+            "baseline": {
+              "kind": "sequential",
+              "steps": 160.71841302460066,
+              "frame_s": 3.4472718334673824,
+              "test_psnr_cc": 29.048272056968845,
+              "quality_paths": [
+                "experiments/g0/results/basketball/seqn151_50_cc.json",
+                "experiments/g0/results/basketball/seqn163_50_cc.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N125_w1_c_50_C-seq-n125.json",
+                "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N250_w1_c_20_C-seq-n250.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 2.7520588188275976,
+              "sd": 0.008286952322917337,
+              "n": 2
+            },
+            "raw": {
+              "mean": 2.716673435888047,
+              "sd": 0.008180400464598864,
+              "n": 2
+            }
+          }
+        },
+        "train": {
+          "calibrated": {
+            "mean": 5.296750873389489,
+            "sd": 0.015949485401205298,
+            "n": 2
+          },
+          "raw": {
+            "mean": 5.2286463849577585,
+            "sd": 0.01574441033349651,
+            "n": 2
+          },
+          "fixed_work": false
+        }
+      },
+      {
+        "handoff_ms": {
+          "send": 200.8061803809491,
+          "recv": 111.5214128571492
+        },
+        "interval_count": 10,
+        "median_raw_s": 2.5462547739346824,
+        "median_speedup": 0.8058236380723647,
+        "scene": "juggle",
+        "name": "CT-w4-L125",
+        "gpus": 4,
+        "split": "Frame",
+        "runs": [
+          {
+            "handoff_ms": {
+              "send": 207.42446635713918,
+              "recv": 114.98773528571503
+            },
+            "raw_median_s": 2.561488389968872,
+            "median_s": 2.724446918587396,
+            "interval_count": 10,
+            "path": "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/ho_N500L125_w4_c_20_CT-w4-L125-r1.json",
+            "run": "p0g4-juggle",
+            "repeat": 1,
+            "warmup": false,
+            "raw_s": 2.571397042274475,
+            "calibration_ms_per_step": 18.567344964999837,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 2.734985946344489,
+            "ms_per_step": 18.320384782105258
+          },
+          {
+            "handoff_ms": {
+              "send": 191.03314042857684,
+              "recv": 111.48515978572553
+            },
+            "raw_median_s": 2.5396870970726013,
+            "median_s": 2.701258656058051,
+            "interval_count": 10,
+            "path": "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/ho_N500L125_w4_c_20_CT-w4-L125-r2.json",
+            "run": "p0g4-juggle",
+            "repeat": 2,
+            "warmup": false,
+            "raw_s": 2.5495409250259398,
+            "calibration_ms_per_step": 18.567344964999837,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 2.7117393716095632,
+            "ms_per_step": 18.24586337578949
+          },
+          {
+            "handoff_ms": {
+              "send": 203.9609343571312,
+              "recv": 108.09134350000704
+            },
+            "raw_median_s": 2.5375888347625732,
+            "median_s": 2.6990269050544824,
+            "interval_count": 10,
+            "path": "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/ho_N500L125_w4_c_20_CT-w4-L125-r3.json",
+            "run": "p0g4-juggle",
+            "repeat": 3,
+            "warmup": false,
+            "raw_s": 2.545146179199219,
+            "calibration_ms_per_step": 18.567344964999837,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 2.7070650378228187,
+            "ms_per_step": 18.255989978105248
+          }
+        ],
+        "warmup_runs": [],
+        "quality": {
+          "train_psnr": 35.97616106870944,
+          "test_psnr_cc": 30.874314512525284,
+          "source": "earlier run",
+          "paths": [
+            "experiments/mgpu/results/modal_20261125/bench4-jg/quality_C-w4-L125.json"
+          ]
+        },
+        "warmup_raw_s": null,
+        "frame_s": {
+          "mean": 2.71793011859229,
+          "sd": 0.014954540926487124,
+          "n": 3
+        },
+        "raw_s": {
+          "mean": 2.5553613821665446,
+          "sd": 0.014060058465140773,
+          "n": 3
+        },
+        "test": {
+          "0.00": {
+            "baseline": {
+              "kind": "E-p1-v4",
+              "cameras": 4,
+              "steps": 62,
+              "frame_s": 3.6302555957682356,
+              "test_psnr_cc": 30.91766592921043,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench4-jg/juggle/dp_b4N62_shard_c_50_B-p4.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 1.3356960997326768,
+              "sd": 0.007328515608869396,
+              "n": 3
+            },
+            "raw": {
+              "mean": 1.4206713320805318,
+              "sd": 0.007794746150946462,
+              "n": 3
+            }
+          },
+          "0.03": {
+            "baseline": {
+              "kind": "sequential",
+              "steps": 113.65741791970235,
+              "frame_s": 2.182367161718834,
+              "test_psnr_cc": 30.844314512525283,
+              "quality_paths": [
+                "experiments/g0/results/juggle/seqn62_50_cc.json",
+                "experiments/g0/results/juggle/seqn125_50_cc.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N62_shard_c_50_D-p1-n62.json",
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/seq_N125_w1_c_50_C-seq-n125.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 0.8029680635959876,
+              "sd": 0.004405615909685256,
+              "n": 3
+            },
+            "raw": {
+              "mean": 0.8540518376562938,
+              "sd": 0.004685895410116435,
+              "n": 3
+            }
+          },
+          "0.05": {
+            "baseline": {
+              "kind": "sequential",
+              "steps": 95.0137818794807,
+              "frame_s": 1.8206440126348284,
+              "test_psnr_cc": 30.824314512525284,
+              "quality_paths": [
+                "experiments/g0/results/juggle/seqn62_50_cc.json",
+                "experiments/g0/results/juggle/seqn125_50_cc.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N62_shard_c_50_D-p1-n62.json",
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/seq_N125_w1_c_50_C-seq-n125.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 0.6698776553124124,
+              "sd": 0.0036753935674232923,
+              "n": 3
+            },
+            "raw": {
+              "mean": 0.71249439232033,
+              "sd": 0.00390921728108401,
+              "n": 3
+            }
+          },
+          "0.10": {
+            "baseline": {
+              "kind": "sequential",
+              "steps": 62,
+              "frame_s": 1.1801118160796626,
+              "test_psnr_cc": 30.776661999371587,
+              "quality_paths": [
+                "experiments/g0/results/juggle/seqn62_50_cc.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N62_shard_c_50_D-p1-n62.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 0.4342037932049466,
+              "sd": 0.0023823302894794554,
+              "n": 3
+            },
+            "raw": {
+              "mean": 0.46182726850093253,
+              "sd": 0.002533891014945686,
+              "n": 3
+            }
+          }
+        },
+        "train": {
+          "calibrated": {
+            "mean": 1.3967505521887786,
+            "sd": 0.0076635008707902266,
+            "n": 3
+          },
+          "raw": {
+            "mean": 1.4856099886489063,
+            "sd": 0.008151042735458129,
+            "n": 3
+          },
+          "fixed_work": false
+        }
+      },
+      {
+        "scene": "juggle",
+        "name": "HT-f2b2",
+        "gpus": 4,
+        "split": "Mix $2\\times2$",
+        "runs": [
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/hy_N124L62_f2b2_shard_c_20_HT-f2b2-r1.json",
+            "run": "p0g4-juggle",
+            "repeat": 1,
+            "warmup": false,
+            "raw_s": 1.4290495600019182,
+            "calibration_ms_per_step": 18.567344964999837,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 1.5199638169366105,
+            "ms_per_step": 19.18847920033953
+          },
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/hy_N124L62_f2b2_shard_c_20_HT-f2b2-r2.json",
+            "run": "p0g4-juggle",
+            "repeat": 2,
+            "warmup": false,
+            "raw_s": 1.4115405423300607,
+            "calibration_ms_per_step": 18.567344964999837,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 1.5013408985465082,
+            "ms_per_step": 19.051607536927076
+          },
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/hy_N124L62_f2b2_shard_c_20_HT-f2b2-r3.json",
+            "run": "p0g4-juggle",
+            "repeat": 3,
+            "warmup": false,
+            "raw_s": 1.4131075314113073,
+            "calibration_ms_per_step": 18.567344964999837,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 1.5030075774159426,
+            "ms_per_step": 19.07276725169783
+          }
+        ],
+        "warmup_runs": [],
+        "quality": {
+          "train_psnr": 35.803407483090076,
+          "test_psnr_cc": 30.922205010238958,
+          "source": "scored",
+          "paths": [
+            "experiments/mgpu/results/modal_20261128_p0_juggle/eval/H-f2b2_eval.json"
+          ]
+        },
+        "warmup_raw_s": null,
+        "frame_s": {
+          "mean": 1.5081040976330204,
+          "sd": 0.01030456991258807,
+          "n": 3
+        },
+        "raw_s": {
+          "mean": 1.417899211247762,
+          "sd": 0.009688218190135382,
+          "n": 3
+        },
+        "test": {
+          "0.00": {
+            "baseline": {
+              "kind": "E-p1-v8",
+              "cameras": 8,
+              "steps": 62,
+              "frame_s": 6.762578246678592,
+              "test_psnr_cc": 30.958189010620117,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench8-jg/juggle/dp_b8N62_shard_c_50_B-p8.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b8N62_r1v8_shard_c_20_E-p1-v8.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 4.484297831051845,
+              "sd": 0.030523462081103153,
+              "n": 3
+            },
+            "raw": {
+              "mean": 4.769582972025811,
+              "sd": 0.03246532466715185,
+              "n": 3
+            }
+          },
+          "0.03": {
+            "baseline": {
+              "kind": "E-p1-v4",
+              "cameras": 4,
+              "steps": 62,
+              "frame_s": 3.6302555957682356,
+              "test_psnr_cc": 30.91766592921043,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench4-jg/juggle/dp_b4N62_shard_c_50_B-p4.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 2.407239768687741,
+              "sd": 0.01638546202057876,
+              "n": 3
+            },
+            "raw": {
+              "mean": 2.560385202519716,
+              "sd": 0.01742788360330581,
+              "n": 3
+            }
+          },
+          "0.05": {
+            "baseline": {
+              "kind": "E-p1-v4",
+              "cameras": 4,
+              "steps": 62,
+              "frame_s": 3.6302555957682356,
+              "test_psnr_cc": 30.91766592921043,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench4-jg/juggle/dp_b4N62_shard_c_50_B-p4.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 2.407239768687741,
+              "sd": 0.01638546202057876,
+              "n": 3
+            },
+            "raw": {
+              "mean": 2.560385202519716,
+              "sd": 0.01742788360330581,
+              "n": 3
+            }
+          },
+          "0.10": {
+            "baseline": {
+              "kind": "sequential",
+              "steps": 93.23510445118315,
+              "frame_s": 1.7861341777946511,
+              "test_psnr_cc": 30.822205010238957,
+              "quality_paths": [
+                "experiments/g0/results/juggle/seqn62_50_cc.json",
+                "experiments/g0/results/juggle/seqn125_50_cc.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N62_shard_c_50_D-p1-n62.json",
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/seq_N125_w1_c_50_C-seq-n125.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 1.1843940768280175,
+              "sd": 0.00806186588294994,
+              "n": 3
+            },
+            "raw": {
+              "mean": 1.2597436731097067,
+              "sd": 0.008574751206713338,
+              "n": 3
+            }
+          }
+        },
+        "train": {
+          "calibrated": {
+            "mean": 1.861140992224463,
+            "sd": 0.012668308092824805,
+            "n": 3
+          },
+          "raw": {
+            "mean": 1.9795443388225726,
+            "sd": 0.013474249222590166,
+            "n": 3
+          },
+          "fixed_work": false
+        }
+      },
+      {
+        "scene": "juggle",
+        "name": "T-p4",
+        "gpus": 4,
+        "split": "Camera",
+        "runs": [
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b4N62_shard_c_20_T-p4-r2.json",
+            "run": "p0g4-juggle",
+            "repeat": 2,
+            "warmup": false,
+            "raw_s": 1.16052738438889,
+            "calibration_ms_per_step": 18.567344964999837,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 1.234358613030069,
+            "ms_per_step": 18.11250920967741
+          },
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b4N62_shard_c_20_T-p4-r3.json",
+            "run": "p0g4-juggle",
+            "repeat": 3,
+            "warmup": false,
+            "raw_s": 1.153398806333333,
+            "calibration_ms_per_step": 18.567344964999837,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 1.2267765241970963,
+            "ms_per_step": 18.038433719533973
+          }
+        ],
+        "warmup_runs": [
+          {
+            "path": "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b4N62_shard_c_20_T-p4-r1.json",
+            "run": "p0g4-juggle",
+            "repeat": 1,
+            "warmup": true,
+            "raw_s": 1.6201964807777784,
+            "calibration_ms_per_step": 18.567344964999837,
+            "calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b1N100_shard_c_6_L-tail.json"
+            ],
+            "frame_s": 1.723271253872364,
+            "ms_per_step": 18.922889373655874
+          }
+        ],
+        "quality": {
+          "train_psnr": 35.82158197819601,
+          "test_psnr_cc": 30.91766592921043,
+          "source": "earlier run",
+          "paths": [
+            "experiments/mgpu/results/modal_20261125/bench4-jg/juggle/dp_b4N62_shard_c_50_B-p4.json"
+          ]
+        },
+        "warmup_raw_s": {
+          "mean": 1.6201964807777784,
+          "sd": null,
+          "n": 1
+        },
+        "frame_s": {
+          "mean": 1.2305675686135826,
+          "sd": 0.005361346429353816,
+          "n": 2
+        },
+        "raw_s": {
+          "mean": 1.1569630953611114,
+          "sd": 0.005040665883301968,
+          "n": 2
+        },
+        "test": {
+          "0.00": {
+            "baseline": {
+              "kind": "E-p1-v4",
+              "cameras": 4,
+              "steps": 62,
+              "frame_s": 3.6302555957682356,
+              "test_psnr_cc": 30.91766592921043,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench4-jg/juggle/dp_b4N62_shard_c_50_B-p4.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 2.950094040371903,
+              "sd": 0.012852992840877089,
+              "n": 2
+            },
+            "raw": {
+              "mean": 3.137775150303119,
+              "sd": 0.0136706833718573,
+              "n": 2
+            }
+          },
+          "0.03": {
+            "baseline": {
+              "kind": "E-p1-v4",
+              "cameras": 4,
+              "steps": 62,
+              "frame_s": 3.6302555957682356,
+              "test_psnr_cc": 30.91766592921043,
+              "quality_paths": [
+                "experiments/mgpu/results/modal_20261125/bench4-jg/juggle/dp_b4N62_shard_c_50_B-p4.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json"
+              ],
+              "timing_calibration_paths": [
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N100_shard_c_6_L-head.json",
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N100_shard_c_6_L-tail.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 2.950094040371903,
+              "sd": 0.012852992840877089,
+              "n": 2
+            },
+            "raw": {
+              "mean": 3.137775150303119,
+              "sd": 0.0136706833718573,
+              "n": 2
+            }
+          },
+          "0.05": {
+            "baseline": {
+              "kind": "sequential",
+              "steps": 175.84395651756748,
+              "frame_s": 3.3357614053549307,
+              "test_psnr_cc": 30.86766592921043,
+              "quality_paths": [
+                "experiments/g0/results/juggle/seqn125_50_cc.json",
+                "experiments/g0/results/juggle/seqn250_50_cc.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/seq_N125_w1_c_50_C-seq-n125.json",
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/seq_N250_w1_c_20_C-seq-n250.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 2.71077602731652,
+              "sd": 0.011810330245583608,
+              "n": 2
+            },
+            "raw": {
+              "mean": 2.8832320394365807,
+              "sd": 0.012561687951070748,
+              "n": 2
+            }
+          },
+          "0.10": {
+            "baseline": {
+              "kind": "sequential",
+              "steps": 89.5199640294573,
+              "frame_s": 1.7140531583123604,
+              "test_psnr_cc": 30.817665929210428,
+              "quality_paths": [
+                "experiments/g0/results/juggle/seqn62_50_cc.json",
+                "experiments/g0/results/juggle/seqn125_50_cc.json"
+              ],
+              "timing_paths": [
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N62_shard_c_50_D-p1-n62.json",
+                "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/seq_N125_w1_c_50_C-seq-n125.json"
+              ]
+            },
+            "calibrated": {
+              "mean": 1.3929096378537085,
+              "sd": 0.0060686396292184575,
+              "n": 2
+            },
+            "raw": {
+              "mean": 1.4815247203862354,
+              "sd": 0.006454718515449703,
+              "n": 2
+            }
+          }
+        },
+        "train": {
+          "calibrated": {
+            "mean": 2.3541122047938106,
+            "sd": 0.010256414507729473,
+            "n": 2
+          },
+          "raw": {
+            "mean": 2.503877732757328,
+            "sd": 0.010908914133972564,
+            "n": 2
+          },
+          "fixed_work": false
+        }
+      }
+    ],
+    "baselines": {
+      "basketball": {
+        "reference_ms_per_step": 21.393151447499577,
+        "time_curve": [
+          {
+            "steps": 62,
+            "frame_s": 1.3627356752979787,
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N62_shard_c_50_D-p1-n62.json"
+          },
+          {
+            "steps": 125,
+            "frame_s": 2.682193270730564,
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N125_w1_c_50_C-seq-n125.json"
+          },
+          {
+            "steps": 250,
+            "frame_s": 5.359658819836423,
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N250_w1_c_20_C-seq-n250.json"
+          },
+          {
+            "steps": 500,
+            "frame_s": 10.45335745327735,
+            "path": "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N500_w1_c_20_C-seq-n500.json"
+          }
+        ],
+        "multiview": [
+          {
+            "kind": "E-p1-v4",
+            "cameras": 4,
+            "steps": 62,
+            "frame_s": 4.050859251890511,
+            "test_psnr_cc": 29.09769682008393,
+            "quality_paths": [
+              "experiments/mgpu/results/modal_20261125/bench4-b/basketball/dp_b4N62_shard_c_50_B-p4.json"
+            ],
+            "timing_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json"
+            ],
+            "timing_calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+            ]
+          },
+          {
+            "kind": "E-p1-v8",
+            "cameras": 8,
+            "steps": 62,
+            "frame_s": 7.586426576747145,
+            "test_psnr_cc": 29.148272056968846,
+            "quality_paths": [
+              "experiments/mgpu/results/modal_20261125/bench8-b/basketball/dp_b8N62_shard_c_50_B-p8.json"
+            ],
+            "timing_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b8N62_r1v8_shard_c_20_E-p1-v8.json"
+            ],
+            "timing_calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N100_shard_c_6_L-tail.json"
+            ]
+          }
+        ]
+      },
+      "juggle": {
+        "reference_ms_per_step": 19.74857507625,
+        "time_curve": [
+          {
+            "steps": 62,
+            "frame_s": 1.1801118160796626,
+            "path": "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N62_shard_c_50_D-p1-n62.json"
+          },
+          {
+            "steps": 125,
+            "frame_s": 2.402435527137337,
+            "path": "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/seq_N125_w1_c_50_C-seq-n125.json"
+          },
+          {
+            "steps": 250,
+            "frame_s": 4.697019638365761,
+            "path": "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/seq_N250_w1_c_20_C-seq-n250.json"
+          },
+          {
+            "steps": 500,
+            "frame_s": 8.581762542831719,
+            "path": "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/seq_N500_w1_c_20_C-seq-n500.json"
+          }
+        ],
+        "multiview": [
+          {
+            "kind": "E-p1-v4",
+            "cameras": 4,
+            "steps": 62,
+            "frame_s": 3.6302555957682356,
+            "test_psnr_cc": 30.91766592921043,
+            "quality_paths": [
+              "experiments/mgpu/results/modal_20261125/bench4-jg/juggle/dp_b4N62_shard_c_50_B-p4.json"
+            ],
+            "timing_paths": [
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json"
+            ],
+            "timing_calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N100_shard_c_6_L-tail.json"
+            ]
+          },
+          {
+            "kind": "E-p1-v8",
+            "cameras": 8,
+            "steps": 62,
+            "frame_s": 6.762578246678592,
+            "test_psnr_cc": 30.958189010620117,
+            "quality_paths": [
+              "experiments/mgpu/results/modal_20261125/bench8-jg/juggle/dp_b8N62_shard_c_50_B-p8.json"
+            ],
+            "timing_paths": [
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b8N62_r1v8_shard_c_20_E-p1-v8.json"
+            ],
+            "timing_calibration_paths": [
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N100_shard_c_6_L-head.json",
+              "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N100_shard_c_6_L-tail.json"
+            ]
+          }
+        ]
+      }
+    },
+    "fixed_work": {
+      "basketball": {
+        "4": {
+          "one_gpu_s": 4.050859251890511,
+          "paths": [
+            "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json",
+            "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b4N62_shard_c_20_T-p4-r2.json",
+            "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b4N62_shard_c_20_T-p4-r3.json"
+          ],
+          "speedup": {
+            "mean": 3.421245455695262,
+            "sd": 0.009044721295796473,
+            "n": 2
+          },
+          "efficiency": {
+            "mean": 0.8553113639238155,
+            "sd": 0.002261180323949118,
+            "n": 2
+          }
+        },
+        "8": {
+          "one_gpu_s": 7.586426576747145,
+          "paths": [
+            "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b8N62_r1v8_shard_c_20_E-p1-v8.json",
+            "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b8N62_shard_c_20_T-p8-r2.json",
+            "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b8N62_shard_c_20_T-p8-r3.json"
+          ],
+          "speedup": {
+            "mean": 6.056468179048402,
+            "sd": 0.01823713312436436,
+            "n": 2
+          },
+          "efficiency": {
+            "mean": 0.7570585223810502,
+            "sd": 0.002279641640545545,
+            "n": 2
+          }
+        }
+      },
+      "juggle": {
+        "4": {
+          "one_gpu_s": 3.6302555957682356,
+          "paths": [
+            "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json",
+            "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b4N62_shard_c_20_T-p4-r2.json",
+            "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b4N62_shard_c_20_T-p4-r3.json"
+          ],
+          "speedup": {
+            "mean": 2.950094040371903,
+            "sd": 0.012852992840877089,
+            "n": 2
+          },
+          "efficiency": {
+            "mean": 0.7375235100929758,
+            "sd": 0.0032132482102192723,
+            "n": 2
+          }
+        }
+      }
+    },
+    "hardware_check": [
+      {
+        "scene": "basketball",
+        "groups": 2,
+        "cameras": 2,
+        "steps": 124,
+        "schedule": "wfcN124L62b2",
+        "paths": [
+          "experiments/mgpu/results/modal_20261128_p0/eval/H-f2b2_eval.json",
+          "experiments/g0/results/basketball/wfcN124L62b2_50_cc.json"
+        ],
+        "train_psnr": {
+          "hardware": 34.504621267859356,
+          "emulated": 34.49900494357085,
+          "mean_difference": 0.005616324288504609,
+          "max_frame_difference": 0.10387936344853443
+        },
+        "test_psnr_cc": {
+          "hardware": 29.077818685648392,
+          "emulated": 29.07809759646046,
+          "mean_difference": -0.00027891081206652584,
+          "max_frame_difference": 0.08094978332519531
+        }
+      },
+      {
+        "scene": "basketball",
+        "groups": 2,
+        "cameras": 4,
+        "steps": 124,
+        "schedule": "wfcN124L62b4",
+        "paths": [
+          "experiments/mgpu/results/modal_20261128_p0/eval/H-f2b4_eval.json",
+          "experiments/g0/results/basketball/wfcN124L62b4_50_cc.json"
+        ],
+        "train_psnr": {
+          "hardware": 34.805771741917525,
+          "emulated": 34.801543738205865,
+          "mean_difference": 0.004228003711657736,
+          "max_frame_difference": 0.07214447304055227
+        },
+        "test_psnr_cc": {
+          "hardware": 29.147427198838216,
+          "emulated": 29.143545267533284,
+          "mean_difference": 0.0038819313049316406,
+          "max_frame_difference": 0.08496904373168945
+        }
+      },
+      {
+        "scene": "basketball",
+        "groups": 4,
+        "cameras": 2,
+        "steps": 248,
+        "schedule": "wfcN250L62b2",
+        "paths": [
+          "experiments/mgpu/results/modal_20261128_p0/eval/H-f4b2_eval.json",
+          "experiments/g0/results/basketball/wfcN250L62b2_50_cc.json"
+        ],
+        "train_psnr": {
+          "hardware": 34.74828958259058,
+          "emulated": 34.74085634653981,
+          "mean_difference": 0.007433236050768156,
+          "max_frame_difference": 0.12187562165437527
+        },
+        "test_psnr_cc": {
+          "hardware": 29.13411435302423,
+          "emulated": 29.120901740327174,
+          "mean_difference": 0.01321261269705636,
+          "max_frame_difference": 0.08281087875366211
+        }
+      },
+      {
+        "scene": "juggle",
+        "groups": 2,
+        "cameras": 2,
+        "steps": 124,
+        "schedule": "wfcN124L62b2",
+        "paths": [
+          "experiments/mgpu/results/modal_20261128_p0_juggle/eval/H-f2b2_eval.json",
+          "experiments/g0/results/juggle/wfcN124L62b2_50_cc.json"
+        ],
+        "train_psnr": {
+          "hardware": 35.803407483090076,
+          "emulated": 35.797960432748944,
+          "mean_difference": 0.005447050341132353,
+          "max_frame_difference": 0.12018754747178662
+        },
+        "test_psnr_cc": {
+          "hardware": 30.922205010238958,
+          "emulated": 30.92169710081451,
+          "mean_difference": 0.0005079094244509327,
+          "max_frame_difference": 0.05295276641845703
+        }
+      }
+    ],
+    "step_time": {
+      "basketball": {
+        "4": {
+          "mean": 19.55102504659502,
+          "sd": 0.0574831711771135,
+          "n": 2,
+          "paths": [
+            "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b4N62_shard_c_20_T-p4-r2.json",
+            "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b4N62_shard_c_20_T-p4-r3.json"
+          ]
+        },
+        "8": {
+          "mean": 20.058760163978363,
+          "sd": 0.06050254881317242,
+          "n": 2,
+          "paths": [
+            "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b8N62_shard_c_20_T-p8-r2.json",
+            "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b8N62_shard_c_20_T-p8-r3.json"
+          ]
+        }
+      },
+      "juggle": {
+        "4": {
+          "mean": 18.07547146460569,
+          "sd": 0.05237928140014066,
+          "n": 2,
+          "paths": [
+            "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b4N62_shard_c_20_T-p4-r2.json",
+            "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b4N62_shard_c_20_T-p4-r3.json"
+          ]
+        }
+      }
+    }
+  },
+  "profiles": [
+    {
+      "scene": "basketball",
+      "gpus": 8,
+      "prefetch": true,
+      "n": 1,
+      "paths": [
+        "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball-prof/basketball/dp_b8N62_shard_c_20_T-p8-prof-pf-r2.json"
+      ],
+      "warmup_paths": [
+        "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball-prof/basketball/dp_b8N62_shard_c_20_T-p8-prof-pf-r1.json"
+      ],
+      "ms_per_step": 20.697303011648838,
+      "load_s": 0.1280069528421055,
+      "ranks": [
+        {
+          "rank": 0,
+          "compute_ms": 17.408169240890928,
+          "transfer_ms": 2.3509489554661416,
+          "wait_ms": 0.12191406072971933,
+          "image_fwd_ms": 5.42732882186284,
+          "reg_fwd_ms": 0.7566009129558398,
+          "backward_ms": 9.821803187247747,
+          "pack_ms": 0.06880516700299527,
+          "allreduce_ms": 2.472863016195861,
+          "unpack_ms": 0.02282360323809036,
+          "adam_ms": 1.310807548583412
+        },
+        {
+          "rank": 1,
+          "compute_ms": 17.41425366700234,
+          "transfer_ms": 2.3509489554661416,
+          "wait_ms": 0.1140298825912982,
+          "image_fwd_ms": 5.447069673077068,
+          "reg_fwd_ms": 0.7346667975701342,
+          "backward_ms": 9.832492514170575,
+          "pack_ms": 0.06757987854206549,
+          "allreduce_ms": 2.46497883805744,
+          "unpack_ms": 0.02361607388543087,
+          "adam_ms": 1.3088287297570649
+        },
+        {
+          "rank": 2,
+          "compute_ms": 17.40899814473729,
+          "transfer_ms": 2.3509489554661416,
+          "wait_ms": 0.11952586943198273,
+          "image_fwd_ms": 5.441435935222527,
+          "reg_fwd_ms": 0.7529949311747107,
+          "backward_ms": 9.809590323884743,
+          "pack_ms": 0.06971999291623508,
+          "allreduce_ms": 2.4704748248981243,
+          "unpack_ms": 0.023164625506565742,
+          "adam_ms": 1.3120923360325056
+        },
+        {
+          "rank": 3,
+          "compute_ms": 17.456297970647352,
+          "transfer_ms": 2.3509489554661416,
+          "wait_ms": 0.07842657085045168,
+          "image_fwd_ms": 5.454613090080559,
+          "reg_fwd_ms": 0.7340464483798826,
+          "backward_ms": 9.863338766195403,
+          "pack_ms": 0.06841286437181247,
+          "allreduce_ms": 2.4293755263165933,
+          "unpack_ms": 0.02326727732793188,
+          "adam_ms": 1.3126195242917607
+        },
+        {
+          "rank": 4,
+          "compute_ms": 17.387181947368713,
+          "transfer_ms": 2.3509489554661416,
+          "wait_ms": 0.14788363056722753,
+          "image_fwd_ms": 5.454127594130519,
+          "reg_fwd_ms": 0.742319730768914,
+          "backward_ms": 9.794719581983466,
+          "pack_ms": 0.0688188542505987,
+          "allreduce_ms": 2.498832586033369,
+          "unpack_ms": 0.023451467611311814,
+          "adam_ms": 1.3037447186239022
+        },
+        {
+          "rank": 5,
+          "compute_ms": 17.52987591194129,
+          "transfer_ms": 2.3509489554661416,
+          "wait_ms": 0.0,
+          "image_fwd_ms": 5.506370599189687,
+          "reg_fwd_ms": 0.7392433795542763,
+          "backward_ms": 9.882003113361062,
+          "pack_ms": 0.06761388967494089,
+          "allreduce_ms": 2.3509489554661416,
+          "unpack_ms": 0.022656715587933154,
+          "adam_ms": 1.311988214573391
+        },
+        {
+          "rank": 6,
+          "compute_ms": 17.507250700403965,
+          "transfer_ms": 2.3509489554661416,
+          "wait_ms": 0.019990231780792733,
+          "image_fwd_ms": 5.4987134129554915,
+          "reg_fwd_ms": 0.7378049412948819,
+          "backward_ms": 9.872016710526335,
+          "pack_ms": 0.0685428593119689,
+          "allreduce_ms": 2.3709391872469343,
+          "unpack_ms": 0.02340589574969143,
+          "adam_ms": 1.3067668805655952
+        },
+        {
+          "rank": 7,
+          "compute_ms": 17.506178602226882,
+          "transfer_ms": 2.3509489554661416,
+          "wait_ms": 0.02589713967525009,
+          "image_fwd_ms": 5.497486413966831,
+          "reg_fwd_ms": 0.7298697641701152,
+          "backward_ms": 9.88209462854287,
+          "pack_ms": 0.06824527935151882,
+          "allreduce_ms": 2.3768460951413917,
+          "unpack_ms": 0.022652924089837913,
+          "adam_ms": 1.3058295921057113
+        }
+      ]
+    },
+    {
+      "scene": "basketball",
+      "gpus": 8,
+      "prefetch": false,
+      "n": 2,
+      "paths": [
+        "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball-prof/basketball/dp_b8N62_shard_c_20_T-p8-prof-nopf-r1.json",
+        "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball-prof/basketball/dp_b8N62_shard_c_20_T-p8-prof-nopf-r2.json"
+      ],
+      "warmup_paths": [],
+      "ms_per_step": 19.856174848566354,
+      "load_s": 1.383385928973682,
+      "ranks": [
+        {
+          "rank": 0,
+          "compute_ms": 17.334256314271073,
+          "transfer_ms": 2.2700384600209427,
+          "wait_ms": 0.23924650202385767,
+          "image_fwd_ms": 5.409968062753144,
+          "reg_fwd_ms": 0.742779620445563,
+          "backward_ms": 9.781881416497974,
+          "pack_ms": 0.0691576978742252,
+          "allreduce_ms": 2.5092849620448003,
+          "unpack_ms": 0.023497408400025302,
+          "adam_ms": 1.3069721083001409
+        },
+        {
+          "rank": 1,
+          "compute_ms": 17.424867705465335,
+          "transfer_ms": 2.2700384600209427,
+          "wait_ms": 0.1481188162949838,
+          "image_fwd_ms": 5.455504493927153,
+          "reg_fwd_ms": 0.7278768679141345,
+          "backward_ms": 9.838935833502983,
+          "pack_ms": 0.06829128593069311,
+          "allreduce_ms": 2.4181572763159265,
+          "unpack_ms": 0.023065504554622803,
+          "adam_ms": 1.3111937196357515
+        },
+        {
+          "rank": 2,
+          "compute_ms": 17.36989947773212,
+          "transfer_ms": 2.2700384600209427,
+          "wait_ms": 0.20831409362291775,
+          "image_fwd_ms": 5.434114569331726,
+          "reg_fwd_ms": 0.7386800713559671,
+          "backward_ms": 9.795786035425692,
+          "pack_ms": 0.06900319584998019,
+          "allreduce_ms": 2.4783525536438606,
+          "unpack_ms": 0.023586081984200223,
+          "adam_ms": 1.3087295237845553
+        },
+        {
+          "rank": 3,
+          "compute_ms": 17.454857741397127,
+          "transfer_ms": 2.2700384600209427,
+          "wait_ms": 0.11775494382451845,
+          "image_fwd_ms": 5.45683787854198,
+          "reg_fwd_ms": 0.728002319332004,
+          "backward_ms": 9.865024860830342,
+          "pack_ms": 0.06890134919031295,
+          "allreduce_ms": 2.3877934038454613,
+          "unpack_ms": 0.02288298380606545,
+          "adam_ms": 1.313208349696426
+        },
+        {
+          "rank": 4,
+          "compute_ms": 17.40056826821882,
+          "transfer_ms": 2.2700384600209427,
+          "wait_ms": 0.1720701320837119,
+          "image_fwd_ms": 5.455274694331328,
+          "reg_fwd_ms": 0.7412099716597841,
+          "backward_ms": 9.806878354757929,
+          "pack_ms": 0.06886746609321115,
+          "allreduce_ms": 2.4421085921046544,
+          "unpack_ms": 0.022954577935254662,
+          "adam_ms": 1.3053832034413144
+        },
+        {
+          "rank": 5,
+          "compute_ms": 17.56821215080891,
+          "transfer_ms": 2.2700384600209427,
+          "wait_ms": 0.007414448380093974,
+          "image_fwd_ms": 5.520415076922831,
+          "reg_fwd_ms": 0.7298480566803858,
+          "backward_ms": 9.906299026315564,
+          "pack_ms": 0.06914464979765547,
+          "allreduce_ms": 2.2774529084010364,
+          "unpack_ms": 0.02289172925068944,
+          "adam_ms": 1.3196136118417838
+        },
+        {
+          "rank": 6,
+          "compute_ms": 17.548113027832414,
+          "transfer_ms": 2.2700384600209427,
+          "wait_ms": 0.025512501518495156,
+          "image_fwd_ms": 5.507053741902078,
+          "reg_fwd_ms": 0.7418411244945895,
+          "backward_ms": 9.892289180667493,
+          "pack_ms": 0.06990693674079416,
+          "allreduce_ms": 2.295550961539438,
+          "unpack_ms": 0.0236236857285489,
+          "adam_ms": 1.3133983582989117
+        },
+        {
+          "rank": 7,
+          "compute_ms": 17.512891260628187,
+          "transfer_ms": 2.2700384600209427,
+          "wait_ms": 0.060523867408171395,
+          "image_fwd_ms": 5.501005270243309,
+          "reg_fwd_ms": 0.7263186219641486,
+          "backward_ms": 9.88612696558614,
+          "pack_ms": 0.06813715536438222,
+          "allreduce_ms": 2.330562327429114,
+          "unpack_ms": 0.02289621406877,
+          "adam_ms": 1.3084070334014397
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+ "seq": "basketball",
+ "sched": "wfcN124L62b4",
+ "frames_done": 4,
+ "complete": true,
+ "per_frame": [
+  {
+   "frame": 0
+  },
+  {
+   "frame": 1,
+   "seconds": 2.1501333560154308
+  },
+  {
+   "frame": 2,
+   "seconds": 1.804372932005208
+  },
+  {
+   "frame": 3,
+   "seconds": 1.7606370790163055
+  }
+ ],
+ "config": {
+  "seq": "basketball",
+  "frames": 4,
+  "groups": 2,
+  "ranks_per_group": 4,
+  "N": 124,
+  "L": 62,
+  "reg": "shard",
+  "compile": true,
+  "backend": "nccl",
+  "devices": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "seed": 1,
+  "eval": "skip",
+  "no_prefetch": false,
+  "tag": "_W-HT-f2b4",
+  "F": 2,
+  "B": 4,
+  "prefetch": true,
+  "gpu_names": [
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3"
+  ],
+  "torch_version": "2.7.1+cu128",
+  "gaussians": 377102,
+  "compile_eager_terms": [
+   "background_rotation_normalization"
+  ]
+ },
+ "timing": {
+  "startup_s": 70.86076302800211,
+  "warmup_s": 54.069720462022815,
+  "compile_s": 45.056622431002324,
+  "total_s": 4.040716648101807,
+  "frame_interval_s": null,
+  "frame_interval_median_s": null,
+  "ms_per_step": 15.363288621067055,
+  "handoff_ms": {
+   "send": null,
+   "recv": null
+  },
+  "handoff_bytes": 92016520,
+  "idle_s": [
+   1.2758940279891249,
+   0.08120935599436052
+  ],
+  "load_s": 0.029417501005809754,
+  "load_wait_s": 0.03778714998043142,
+  "upload_s": 0.008304140996187925,
+  "decode_s": 0.0376015120127704,
+  "exchange_s": 0.0013640089891850948,
+  "replica_max_diff": 0.0,
+  "peak_allocated_bytes": [
+   829590528,
+   829444096,
+   830301696,
+   828176896,
+   829024768,
+   828438016,
+   830260224,
+   828899840
+  ],
+  "peak_reserved_bytes": [
+   1000341504,
+   1000341504,
+   941621248,
+   998244352,
+   905969664,
+   905969664,
+   876609536,
+   901775360
+  ]
+ }
+}

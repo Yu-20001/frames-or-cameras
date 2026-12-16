@@ -1,0 +1,133 @@
+{"ev": "frame_start", "frame": 1, "worker": 0, "time": 1796333172.1657083, "load_ms": 198.49453399999106, "start_ms": 85.3900410000108}
+{"ev": "handoff_sent", "frame": 1, "worker": 0, "time": 1796333173.5245326, "send_ms": 2.9462170000158494, "bytes": 92016520, "copy_ms": 2.417979000000514, "cpu_ms": 0.0243350000062037, "queue_ms": 0.04361200001312682, "ack_wait_ms": 0.1938030000019353, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 2, "worker": 1, "time": 1796333173.5426066, "recv_ms": 12.94059500000344, "queue_wait_ms": 1451.4310899999998, "upload_ms": 1.697208000024375, "start_ms": 11.169829000010623, "transport": "d2d"}
+{"ev": "frame_start", "frame": 2, "worker": 1, "time": 1796333173.5426455, "load_ms": 225.78405600000906, "start_ms": 11.169829000010623}
+{"ev": "handoff_sent", "frame": 2, "worker": 1, "time": 1796333174.9060643, "send_ms": 2.780025999982172, "bytes": 92016520, "copy_ms": 2.2923330000423903, "cpu_ms": 0.02201099997023448, "queue_ms": 0.038692000003948124, "ack_wait_ms": 0.17498799999771109, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 3, "worker": 2, "time": 1796333174.9245393, "recv_ms": 13.332222000002503, "queue_wait_ms": 2832.10184699999, "upload_ms": 2.007558999991943, "start_ms": 11.254030999992892, "transport": "d2d"}
+{"ev": "frame_start", "frame": 3, "worker": 2, "time": 1796333174.9245787, "load_ms": 235.4745780000087, "start_ms": 11.254030999992892}
+{"ev": "handoff_sent", "frame": 3, "worker": 2, "time": 1796333176.312332, "send_ms": 2.674367999986771, "bytes": 92016520, "copy_ms": 2.178338999982543, "cpu_ms": 0.02119000001243876, "queue_ms": 0.039865000019290164, "ack_wait_ms": 0.18393400000604743, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 4, "worker": 3, "time": 1796333176.3309522, "recv_ms": 13.752329999988433, "queue_wait_ms": 4241.470888999998, "upload_ms": 1.877401000001555, "start_ms": 11.796201000009887, "transport": "d2d"}
+{"ev": "frame_start", "frame": 4, "worker": 3, "time": 1796333176.3310661, "load_ms": 198.5997159999897, "start_ms": 11.796201000009887}
+{"ev": "frame_end", "frame": 1, "worker": 0, "time": 1796333177.454725, "train_ms": 5288.868715000007}
+{"ev": "eval_end", "frame": 1, "worker": 0, "time": 1796333177.454757, "eval_ms": 0.0019029999975828105}
+{"ev": "handoff_sent", "frame": 4, "worker": 3, "time": 1796333177.742281, "send_ms": 2.7580149999835157, "bytes": 92016520, "copy_ms": 2.2365669999828697, "cpu_ms": 0.023053999996136554, "queue_ms": 0.04273999999782063, "ack_wait_ms": 0.21154599997430523, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 5, "worker": 0, "time": 1796333177.7542312, "recv_ms": 6.416045999998232, "queue_wait_ms": 274.5568590000005, "upload_ms": 1.7436649999922338, "start_ms": 4.629971000014166, "transport": "d2d"}
+{"ev": "frame_start", "frame": 5, "worker": 0, "time": 1796333177.7542598, "load_ms": 17.70602900000995, "start_ms": 4.629971000014166}
+{"ev": "frame_end", "frame": 2, "worker": 1, "time": 1796333178.848899, "train_ms": 5306.241857000004}
+{"ev": "eval_end", "frame": 2, "worker": 1, "time": 1796333178.8489308, "eval_ms": 0.0017229999969003984}
+{"ev": "handoff_sent", "frame": 5, "worker": 0, "time": 1796333179.114814, "send_ms": 2.655873999998448, "bytes": 92016520, "copy_ms": 2.214847000004738, "cpu_ms": 0.024285999984385853, "queue_ms": 0.04337100000384453, "ack_wait_ms": 0.13189699998861215, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 6, "worker": 1, "time": 1796333179.1266654, "recv_ms": 6.490865999978723, "queue_wait_ms": 253.9680510000153, "upload_ms": 1.80688399998985, "start_ms": 4.642474000007724, "transport": "d2d"}
+{"ev": "frame_start", "frame": 6, "worker": 1, "time": 1796333179.1266937, "load_ms": 16.597322999984954, "start_ms": 4.642474000007724}
+{"ev": "frame_end", "frame": 3, "worker": 2, "time": 1796333180.3018782, "train_ms": 5377.288559000021}
+{"ev": "eval_end", "frame": 3, "worker": 2, "time": 1796333180.3019092, "eval_ms": 0.0013930000193340675}
+{"ev": "handoff_sent", "frame": 6, "worker": 1, "time": 1796333180.4913743, "send_ms": 2.5709749999975884, "bytes": 92016520, "copy_ms": 2.1083290000092347, "cpu_ms": 0.023282999990215103, "queue_ms": 0.04042599999820595, "ack_wait_ms": 0.13990200000080222, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 7, "worker": 2, "time": 1796333180.503029, "recv_ms": 6.407330000001821, "queue_wait_ms": 176.91797500000916, "upload_ms": 1.8843189999984133, "start_ms": 4.480470999993713, "transport": "d2d"}
+{"ev": "frame_start", "frame": 7, "worker": 2, "time": 1796333180.503056, "load_ms": 17.034210999980814, "start_ms": 4.480470999993713}
+{"ev": "frame_end", "frame": 4, "worker": 3, "time": 1796333181.8393505, "train_ms": 5508.270347000007}
+{"ev": "eval_end", "frame": 4, "worker": 3, "time": 1796333181.839409, "eval_ms": 0.002235000010841759}
+{"ev": "handoff_sent", "frame": 7, "worker": 2, "time": 1796333181.867686, "send_ms": 3.1682880000118985, "bytes": 92016520, "copy_ms": 2.411715000107506, "cpu_ms": 0.036719999911838386, "queue_ms": 0.04678799999169314, "ack_wait_ms": 0.2992759999926875, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 8, "worker": 3, "time": 1796333181.8860812, "recv_ms": 11.062427000013031, "queue_wait_ms": 16.76107899999124, "upload_ms": 3.5303010000120594, "start_ms": 7.457396000006611, "transport": "d2d"}
+{"ev": "frame_start", "frame": 8, "worker": 3, "time": 1796333181.8861144, "load_ms": 18.00914700001499, "start_ms": 7.457396000006611}
+{"ev": "frame_end", "frame": 5, "worker": 0, "time": 1796333183.1815026, "train_ms": 5427.230893000001}
+{"ev": "eval_end", "frame": 5, "worker": 0, "time": 1796333183.1815364, "eval_ms": 0.002955999974574297}
+{"ev": "handoff_sent", "frame": 8, "worker": 3, "time": 1796333183.273846, "send_ms": 2.776479999994308, "bytes": 92016520, "copy_ms": 2.321228000056408, "cpu_ms": 0.024636999967242446, "queue_ms": 0.044333000005281065, "ack_wait_ms": 0.13716700001964455, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 9, "worker": 0, "time": 1796333183.294306, "recv_ms": 11.678961999990634, "queue_wait_ms": 83.00355500000478, "upload_ms": 4.257178000017348, "start_ms": 7.352924999992183, "transport": "d2d"}
+{"ev": "frame_start", "frame": 9, "worker": 0, "time": 1796333183.2943356, "load_ms": 17.473053000003347, "start_ms": 7.352924999992183}
+{"ev": "frame_end", "frame": 6, "worker": 1, "time": 1796333184.584318, "train_ms": 5457.613101999982}
+{"ev": "eval_end", "frame": 6, "worker": 1, "time": 1796333184.5843542, "eval_ms": 0.0030950000109442044}
+{"ev": "handoff_sent", "frame": 9, "worker": 0, "time": 1796333184.6996715, "send_ms": 2.6696040000047105, "bytes": 92016520, "copy_ms": 2.186283000014555, "cpu_ms": 0.024624999980460416, "queue_ms": 0.03959399998620938, "ack_wait_ms": 0.17036900001698996, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 10, "worker": 1, "time": 1796333184.7112687, "recv_ms": 6.234595000023546, "queue_wait_ms": 103.50747099997193, "upload_ms": 1.6434580000179722, "start_ms": 4.546374000000242, "transport": "d2d"}
+{"ev": "frame_start", "frame": 10, "worker": 1, "time": 1796333184.7112951, "load_ms": 16.490309000005254, "start_ms": 4.546374000000242}
+{"ev": "frame_end", "frame": 7, "worker": 2, "time": 1796333185.946423, "train_ms": 5443.355021999992}
+{"ev": "eval_end", "frame": 7, "worker": 2, "time": 1796333185.946455, "eval_ms": 0.002754999997023333}
+{"ev": "handoff_sent", "frame": 10, "worker": 1, "time": 1796333186.1246662, "send_ms": 2.602448999994067, "bytes": 92016520, "copy_ms": 2.13001700001314, "cpu_ms": 0.024967000001652195, "queue_ms": 0.03943400000139263, "ack_wait_ms": 0.15585100001658247, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 11, "worker": 2, "time": 1796333186.1363757, "recv_ms": 6.48517899998069, "queue_wait_ms": 165.74230400001966, "upload_ms": 1.755828999989717, "start_ms": 4.688823999998704, "transport": "d2d"}
+{"ev": "frame_start", "frame": 11, "worker": 2, "time": 1796333186.1364303, "load_ms": 17.02856399998609, "start_ms": 4.688823999998704}
+{"ev": "frame_end", "frame": 8, "worker": 3, "time": 1796333187.3978558, "train_ms": 5511.730029999995}
+{"ev": "eval_end", "frame": 8, "worker": 3, "time": 1796333187.3978903, "eval_ms": 0.0023839999983010784}
+{"ev": "handoff_sent", "frame": 11, "worker": 2, "time": 1796333187.5733333, "send_ms": 2.6104979999956868, "bytes": 92016520, "copy_ms": 2.135118000012426, "cpu_ms": 0.025768999989850272, "queue_ms": 0.0488820000157375, "ack_wait_ms": 0.15267500000959444, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 12, "worker": 3, "time": 1796333187.5850105, "recv_ms": 6.404743000018698, "queue_wait_ms": 162.93378699998584, "upload_ms": 1.6972980000105053, "start_ms": 4.667288999996799, "transport": "d2d"}
+{"ev": "frame_start", "frame": 12, "worker": 3, "time": 1796333187.58504, "load_ms": 17.137360000020863, "start_ms": 4.667288999996799}
+{"ev": "frame_end", "frame": 9, "worker": 0, "time": 1796333188.8826811, "train_ms": 5588.3336950000175}
+{"ev": "eval_end", "frame": 9, "worker": 0, "time": 1796333188.882712, "eval_ms": 0.0009819999888804887}
+{"ev": "handoff_sent", "frame": 12, "worker": 3, "time": 1796333189.0436695, "send_ms": 2.577967000007675, "bytes": 92016520, "copy_ms": 2.1330029999830913, "cpu_ms": 0.023233999996818966, "queue_ms": 0.04464399998482804, "ack_wait_ms": 0.13088500000435488, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 13, "worker": 0, "time": 1796333189.0567348, "recv_ms": 6.6885150000075555, "queue_wait_ms": 148.9235889999918, "upload_ms": 2.075316999992083, "start_ms": 4.57038900000839, "transport": "d2d"}
+{"ev": "frame_start", "frame": 13, "worker": 0, "time": 1796333189.0567634, "load_ms": 17.755777999980182, "start_ms": 4.57038900000839}
+{"ev": "frame_end", "frame": 10, "worker": 1, "time": 1796333190.2974358, "train_ms": 5586.128707999989}
+{"ev": "eval_end", "frame": 10, "worker": 1, "time": 1796333190.2974727, "eval_ms": 0.0009320000060597522}
+{"ev": "handoff_sent", "frame": 13, "worker": 0, "time": 1796333190.4953017, "send_ms": 2.7605389999791896, "bytes": 92016520, "copy_ms": 2.2577660000422384, "cpu_ms": 0.024976999952741608, "queue_ms": 0.04605600000218146, "ack_wait_ms": 0.17199100000198086, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 14, "worker": 1, "time": 1796333190.5081072, "recv_ms": 7.174929000001384, "queue_wait_ms": 184.90300499999535, "upload_ms": 2.171320000002197, "start_ms": 4.935572000022148, "transport": "d2d"}
+{"ev": "frame_start", "frame": 14, "worker": 1, "time": 1796333190.508138, "load_ms": 17.885720999998966, "start_ms": 4.935572000022148}
+{"ev": "handoff_sent", "frame": 14, "worker": 1, "time": 1796333191.891941, "send_ms": 3.40876300001014, "bytes": 92016520, "copy_ms": 2.867960000031644, "cpu_ms": 0.02450699997780248, "queue_ms": 0.05332000000635162, "ack_wait_ms": 0.19879200002037578, "slot": 0, "transport": "d2d"}
+{"ev": "frame_end", "frame": 11, "worker": 2, "time": 1796333191.9220185, "train_ms": 5785.576386999992}
+{"ev": "eval_end", "frame": 11, "worker": 2, "time": 1796333191.9220517, "eval_ms": 0.001081999982943671}
+{"ev": "handoff_recv", "frame": 15, "worker": 2, "time": 1796333191.9596896, "recv_ms": 11.806244000013066, "queue_wait_ms": 7.848186999979134, "upload_ms": 4.7327780000046005, "start_ms": 7.017211000004409, "transport": "d2d"}
+{"ev": "frame_start", "frame": 15, "worker": 2, "time": 1796333191.9597254, "load_ms": 17.32537399999501, "start_ms": 7.017211000004409}
+{"ev": "handoff_sent", "frame": 15, "worker": 2, "time": 1796333193.365274, "send_ms": 2.792211000013367, "bytes": 92016520, "copy_ms": 2.2409899999900063, "cpu_ms": 0.024705000043923064, "queue_ms": 0.04084700000817065, "ack_wait_ms": 0.2284480000014355, "slot": 0, "transport": "d2d"}
+{"ev": "frame_end", "frame": 12, "worker": 3, "time": 1796333193.4052563, "train_ms": 5820.203550999991}
+{"ev": "eval_end", "frame": 12, "worker": 3, "time": 1796333193.4052985, "eval_ms": 0.0011719999974957318}
+{"ev": "handoff_recv", "frame": 16, "worker": 3, "time": 1796333193.4411414, "recv_ms": 10.66931799999793, "queue_wait_ms": 6.357930999996597, "upload_ms": 2.830332000002045, "start_ms": 7.731995000000325, "transport": "d2d"}
+{"ev": "frame_start", "frame": 16, "worker": 3, "time": 1796333193.4411762, "load_ms": 18.079959999994344, "start_ms": 7.731995000000325}
+{"ev": "handoff_sent", "frame": 16, "worker": 3, "time": 1796333194.8251715, "send_ms": 2.730184999990115, "bytes": 92016520, "copy_ms": 2.2510640000064086, "cpu_ms": 0.025379999982533263, "queue_ms": 0.042589999992515004, "ack_wait_ms": 0.15619199999150624, "slot": 0, "transport": "d2d"}
+{"ev": "frame_end", "frame": 13, "worker": 0, "time": 1796333194.8256702, "train_ms": 5768.895356999991}
+{"ev": "eval_end", "frame": 13, "worker": 0, "time": 1796333194.8257015, "eval_ms": 0.0010119999842572724}
+{"ev": "handoff_recv", "frame": 17, "worker": 0, "time": 1796333194.8643467, "recv_ms": 13.65599699997233, "queue_wait_ms": 7.019069000023137, "upload_ms": 4.221848999975464, "start_ms": 9.32932199998504, "transport": "d2d"}
+{"ev": "frame_start", "frame": 17, "worker": 0, "time": 1796333194.8644009, "load_ms": 17.37507999999366, "start_ms": 9.32932199998504}
+{"ev": "frame_end", "frame": 14, "worker": 1, "time": 1796333196.0751064, "train_ms": 5566.956801000004}
+{"ev": "eval_end", "frame": 14, "worker": 1, "time": 1796333196.07514, "eval_ms": 0.0009120000186157995}
+{"ev": "handoff_sent", "frame": 17, "worker": 0, "time": 1796333196.2429216, "send_ms": 2.6376100000220504, "bytes": 92016520, "copy_ms": 2.1849630000190245, "cpu_ms": 0.0250059999871155, "queue_ms": 0.042520000022250315, "ack_wait_ms": 0.13540300000158823, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 18, "worker": 1, "time": 1796333196.254742, "recv_ms": 6.80176600002369, "queue_wait_ms": 155.37088699997526, "upload_ms": 1.9093260000033752, "start_ms": 4.8222679999980755, "transport": "d2d"}
+{"ev": "frame_start", "frame": 18, "worker": 1, "time": 1796333196.2547684, "load_ms": 16.797456999995575, "start_ms": 4.8222679999980755}
+{"ev": "frame_end", "frame": 15, "worker": 2, "time": 1796333197.5085762, "train_ms": 5548.838391000004}
+{"ev": "eval_end", "frame": 15, "worker": 2, "time": 1796333197.5086064, "eval_ms": 0.0010110000232543825}
+{"ev": "handoff_sent", "frame": 18, "worker": 1, "time": 1796333197.6397858, "send_ms": 2.7397009999958755, "bytes": 92016520, "copy_ms": 2.2502319999659903, "cpu_ms": 0.025560000040059094, "queue_ms": 0.04314099999191967, "ack_wait_ms": 0.14893900001311522, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 19, "worker": 2, "time": 1796333197.652201, "recv_ms": 6.834840000010445, "queue_wait_ms": 118.87997700000597, "upload_ms": 2.0704670000100123, "start_ms": 4.701143999994883, "transport": "d2d"}
+{"ev": "frame_start", "frame": 19, "worker": 2, "time": 1796333197.652239, "load_ms": 17.224096999996164, "start_ms": 4.701143999994883}
+{"ev": "frame_end", "frame": 16, "worker": 3, "time": 1796333198.941177, "train_ms": 5499.988211000016}
+{"ev": "eval_end", "frame": 16, "worker": 3, "time": 1796333198.941212, "eval_ms": 0.001131999994186117}
+{"ev": "handoff_sent", "frame": 19, "worker": 2, "time": 1796333199.0058324, "send_ms": 2.6256970000133606, "bytes": 92016520, "copy_ms": 2.1312020000152643, "cpu_ms": 0.04455199999142678, "queue_ms": 0.04777999998850646, "ack_wait_ms": 0.15261499999041916, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 20, "worker": 3, "time": 1796333199.026119, "recv_ms": 12.757753000016692, "queue_wait_ms": 54.33800000000133, "upload_ms": 4.682599000005894, "start_ms": 8.009791000006317, "transport": "d2d"}
+{"ev": "frame_start", "frame": 20, "worker": 3, "time": 1796333199.0261524, "load_ms": 17.104774000017642, "start_ms": 8.009791000006317}
+{"ev": "frame_end", "frame": 17, "worker": 0, "time": 1796333200.3407927, "train_ms": 5476.379355000006}
+{"ev": "eval_end", "frame": 17, "worker": 0, "time": 1796333200.340823, "eval_ms": 0.0010119999842572724}
+{"ev": "handoff_sent", "frame": 20, "worker": 3, "time": 1796333200.376917, "send_ms": 2.6099170000009053, "bytes": 92016520, "copy_ms": 2.1464720000778925, "cpu_ms": 0.02324199994063747, "queue_ms": 0.04505399999743531, "ack_wait_ms": 0.15166400001476177, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 21, "worker": 0, "time": 1796333200.3963807, "recv_ms": 12.82829199999469, "queue_wait_ms": 24.634073000015633, "upload_ms": 3.7851329999796235, "start_ms": 7.4709250000069005, "transport": "d2d"}
+{"ev": "frame_start", "frame": 21, "worker": 0, "time": 1796333200.3964431, "load_ms": 17.4656060000018, "start_ms": 7.4709250000069005}
+{"ev": "frame_end", "frame": 18, "worker": 1, "time": 1796333201.7257211, "train_ms": 5470.941987000004}
+{"ev": "eval_end", "frame": 18, "worker": 1, "time": 1796333201.72575, "eval_ms": 0.0009119999901940901}
+{"ev": "handoff_sent", "frame": 21, "worker": 0, "time": 1796333201.7734077, "send_ms": 2.698653000010154, "bytes": 92016520, "copy_ms": 2.2193439999966813, "cpu_ms": 0.025048000026117734, "queue_ms": 0.06404999999176653, "ack_wait_ms": 0.14463100001194107, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 22, "worker": 1, "time": 1796333201.7936594, "recv_ms": 12.132729000001063, "queue_wait_ms": 38.595259999993914, "upload_ms": 4.48392199999148, "start_ms": 7.557224999999335, "transport": "d2d"}
+{"ev": "frame_start", "frame": 22, "worker": 1, "time": 1796333201.793694, "load_ms": 16.55412799999567, "start_ms": 7.557224999999335}
+{"ev": "frame_end", "frame": 19, "worker": 2, "time": 1796333203.079059, "train_ms": 5426.808313999999}
+{"ev": "eval_end", "frame": 19, "worker": 2, "time": 1796333203.079088, "eval_ms": 0.0010020000047461508}
+{"ev": "handoff_sent", "frame": 22, "worker": 1, "time": 1796333203.1811566, "send_ms": 2.6200660000199605, "bytes": 92016520, "copy_ms": 2.1438060000491532, "cpu_ms": 0.025165999943510542, "queue_ms": 0.04133700002739715, "ack_wait_ms": 0.15911799999912546, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 23, "worker": 2, "time": 1796333203.1968372, "recv_ms": 6.8115149999812274, "queue_wait_ms": 93.07337500001722, "upload_ms": 2.0971169999768335, "start_ms": 4.661438999988832, "transport": "d2d"}
+{"ev": "frame_start", "frame": 23, "worker": 2, "time": 1796333203.1968727, "load_ms": 17.251693999980944, "start_ms": 4.661438999988832}
+{"ev": "frame_end", "frame": 20, "worker": 3, "time": 1796333204.4006186, "train_ms": 5374.4530650000115}
+{"ev": "eval_end", "frame": 20, "worker": 3, "time": 1796333204.4006605, "eval_ms": 0.0018730000022060267}
+{"ev": "handoff_sent", "frame": 23, "worker": 2, "time": 1796333204.5884356, "send_ms": 2.7021300000171777, "bytes": 92016520, "copy_ms": 2.1512259999951766, "cpu_ms": 0.02499799998645358, "queue_ms": 0.11213999999881707, "ack_wait_ms": 0.15626300000803894, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 24, "worker": 3, "time": 1796333204.607106, "recv_ms": 6.956414999990557, "queue_wait_ms": 180.31114800001546, "upload_ms": 1.6242110000064258, "start_ms": 5.263635000005706, "transport": "d2d"}
+{"ev": "frame_start", "frame": 24, "worker": 3, "time": 1796333204.6071382, "load_ms": 18.479493000000957, "start_ms": 5.263635000005706}
+{"ev": "frame_end", "frame": 21, "worker": 0, "time": 1796333205.83389, "train_ms": 5437.433657000014}
+{"ev": "eval_end", "frame": 21, "worker": 0, "time": 1796333205.8339207, "eval_ms": 0.0010720000034325494}
+{"ev": "handoff_sent", "frame": 24, "worker": 3, "time": 1796333205.9786198, "send_ms": 2.6016120000065257, "bytes": 92016520, "copy_ms": 2.165470999983654, "cpu_ms": 0.023567000027924223, "queue_ms": 0.04189899999573754, "ack_wait_ms": 0.12713800001051823, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 25, "worker": 0, "time": 1796333205.9962811, "recv_ms": 11.726498000001584, "queue_wait_ms": 132.53632999999354, "upload_ms": 2.060948999996981, "start_ms": 9.58652099998858, "transport": "d2d"}
+{"ev": "frame_start", "frame": 25, "worker": 0, "time": 1796333205.9963112, "load_ms": 17.5105889999827, "start_ms": 9.58652099998858}
+{"ev": "frame_end", "frame": 22, "worker": 1, "time": 1796333207.2634504, "train_ms": 5469.742709000002}
+{"ev": "eval_end", "frame": 22, "worker": 1, "time": 1796333207.2634947, "eval_ms": 0.0014629999895987567}
+{"ev": "handoff_sent", "frame": 25, "worker": 0, "time": 1796333207.3411186, "send_ms": 2.8150509999989026, "bytes": 92016520, "copy_ms": 2.278868999979977, "cpu_ms": 0.027039000030981697, "queue_ms": 0.04487400002517461, "ack_wait_ms": 0.1816399999938767, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 26, "worker": 1, "time": 1796333207.3531353, "recv_ms": 6.5054219999751695, "queue_wait_ms": 63.674887000019, "upload_ms": 1.8652729999928397, "start_ms": 4.585947999999007, "transport": "d2d"}
+{"ev": "frame_start", "frame": 26, "worker": 1, "time": 1796333207.3531628, "load_ms": 18.729774000007637, "start_ms": 4.585947999999007}
+{"ev": "frame_end", "frame": 23, "worker": 2, "time": 1796333208.6904504, "train_ms": 5493.566281999989}
+{"ev": "eval_end", "frame": 23, "worker": 2, "time": 1796333208.6904814, "eval_ms": 0.0009009999928366597}
+{"ev": "handoff_sent", "frame": 26, "worker": 1, "time": 1796333208.7078464, "send_ms": 2.5836890000050516, "bytes": 92016520, "copy_ms": 2.1261589999994612, "cpu_ms": 0.024047000010796182, "queue_ms": 0.03658900001823895, "ack_wait_ms": 0.15485999998077205, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 27, "worker": 2, "time": 1796333208.7225728, "recv_ms": 9.219323999985818, "queue_wait_ms": 5.000598999998829, "upload_ms": 4.872203999980229, "start_ms": 4.302556999988383, "transport": "d2d"}
+{"ev": "frame_start", "frame": 27, "worker": 2, "time": 1796333208.722602, "load_ms": 17.367372000023806, "start_ms": 4.302556999988383}
+{"ev": "frame_end", "frame": 24, "worker": 3, "time": 1796333210.0712068, "train_ms": 5464.056732000017}
+{"ev": "eval_end", "frame": 24, "worker": 3, "time": 1796333210.0712407, "eval_ms": 0.000830999994150261}
+{"ev": "frame_end", "frame": 25, "worker": 0, "time": 1796333211.386552, "train_ms": 5390.230107000036}
+{"ev": "eval_end", "frame": 25, "worker": 0, "time": 1796333211.3865798, "eval_ms": 0.0009420000424142927}
+{"ev": "frame_end", "frame": 26, "worker": 1, "time": 1796333212.6983001, "train_ms": 5345.126730999965}
+{"ev": "eval_end", "frame": 26, "worker": 1, "time": 1796333212.6983318, "eval_ms": 0.0009209999802806124}
+{"ev": "frame_end", "frame": 27, "worker": 2, "time": 1796333214.0599236, "train_ms": 5337.310478999996}
+{"ev": "eval_end", "frame": 27, "worker": 2, "time": 1796333214.0599542, "eval_ms": 0.0010019999763244414}

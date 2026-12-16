@@ -1,0 +1,20 @@
+basketball
+  wf8       test PSNR 28.187 (+0.026 vs seq)  SSIM 0.9174  train PSNR 35.096  worst frame 27.77  n=49
+  wf16      test PSNR 28.175 (+0.014 vs seq)  SSIM 0.9178  train PSNR 35.002  worst frame 27.67  n=49
+  wf4       test PSNR 28.162 (+0.001 vs seq)  SSIM 0.9168  train PSNR 35.169  worst frame 27.67  n=49
+  seq       test PSNR 28.161 (+0.000 vs seq)  SSIM 0.9162  train PSNR 35.243  worst frame 27.67  n=49
+  wfr8      test PSNR 28.145 (-0.016 vs seq)  SSIM 0.9162  train PSNR 35.125  worst frame 27.75  n=49
+  group4    test PSNR 27.743 (-0.418 vs seq)  SSIM 0.9106  train PSNR 33.787  worst frame 26.91  n=49
+  group8    test PSNR 26.629 (-1.532 vs seq)  SSIM 0.8988  train PSNR 31.938  worst frame 25.47  n=49
+  groupx8   test PSNR 25.238 (-2.923 vs seq)  SSIM 0.8696  train PSNR 29.252  worst frame 22.98  n=49
+  group16   test PSNR 24.617 (-3.544 vs seq)  SSIM 0.8847  train PSNR 28.756  worst frame 23.18  n=49
+juggle
+  wf8       test PSNR 30.009 (+0.036 vs seq)  SSIM 0.9280  train PSNR 36.301  worst frame 29.81  n=49
+  wf4       test PSNR 29.994 (+0.021 vs seq)  SSIM 0.9274  train PSNR 36.358  worst frame 29.80  n=49
+  wfr8      test PSNR 29.981 (+0.008 vs seq)  SSIM 0.9269  train PSNR 36.355  worst frame 29.71  n=49
+  seq       test PSNR 29.973 (+0.000 vs seq)  SSIM 0.9265  train PSNR 36.416  worst frame 29.77  n=49
+  wf16      test PSNR 29.949 (-0.023 vs seq)  SSIM 0.9282  train PSNR 36.035  worst frame 29.66  n=49
+  group4    test PSNR 29.881 (-0.092 vs seq)  SSIM 0.9264  train PSNR 35.823  worst frame 29.69  n=49
+  group8    test PSNR 29.827 (-0.145 vs seq)  SSIM 0.9256  train PSNR 35.545  worst frame 29.57  n=49
+  group16   test PSNR 29.718 (-0.254 vs seq)  SSIM 0.9238  train PSNR 35.126  worst frame 29.37  n=49
+  groupx8   test PSNR 29.683 (-0.290 vs seq)  SSIM 0.9242  train PSNR 35.138  worst frame 29.08  n=49

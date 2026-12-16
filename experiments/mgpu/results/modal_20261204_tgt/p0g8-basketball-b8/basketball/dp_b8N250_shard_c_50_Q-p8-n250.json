@@ -1,0 +1,258 @@
+{
+ "seq": "basketball",
+ "sched": "b8N250",
+ "frames_done": 50,
+ "complete": true,
+ "per_frame": [
+  {
+   "frame": 0
+  },
+  {
+   "frame": 1,
+   "seconds": 5.339176825999971
+  },
+  {
+   "frame": 2,
+   "seconds": 5.497006861999978
+  },
+  {
+   "frame": 3,
+   "seconds": 5.2293466790000025
+  },
+  {
+   "frame": 4,
+   "seconds": 5.251519804999987
+  },
+  {
+   "frame": 5,
+   "seconds": 5.071079664000024
+  },
+  {
+   "frame": 6,
+   "seconds": 5.066415868999968
+  },
+  {
+   "frame": 7,
+   "seconds": 5.046874648000028
+  },
+  {
+   "frame": 8,
+   "seconds": 5.112348005000001
+  },
+  {
+   "frame": 9,
+   "seconds": 5.262654241000007
+  },
+  {
+   "frame": 10,
+   "seconds": 5.266529037999987
+  },
+  {
+   "frame": 11,
+   "seconds": 5.22176564099999
+  },
+  {
+   "frame": 12,
+   "seconds": 5.329498122999951
+  },
+  {
+   "frame": 13,
+   "seconds": 5.309211076999986
+  },
+  {
+   "frame": 14,
+   "seconds": 5.255609626999956
+  },
+  {
+   "frame": 15,
+   "seconds": 5.252353568999979
+  },
+  {
+   "frame": 16,
+   "seconds": 5.241372597999998
+  },
+  {
+   "frame": 17,
+   "seconds": 5.223521565999988
+  },
+  {
+   "frame": 18,
+   "seconds": 5.162514025999997
+  },
+  {
+   "frame": 19,
+   "seconds": 5.185848904000068
+  },
+  {
+   "frame": 20,
+   "seconds": 5.262978309000005
+  },
+  {
+   "frame": 21,
+   "seconds": 5.4088910089999445
+  },
+  {
+   "frame": 22,
+   "seconds": 5.4189315259999375
+  },
+  {
+   "frame": 23,
+   "seconds": 5.421175933999962
+  },
+  {
+   "frame": 24,
+   "seconds": 5.362687681000011
+  },
+  {
+   "frame": 25,
+   "seconds": 5.342896525000015
+  },
+  {
+   "frame": 26,
+   "seconds": 5.480808069999966
+  },
+  {
+   "frame": 27,
+   "seconds": 5.339688075000026
+  },
+  {
+   "frame": 28,
+   "seconds": 5.296235336999985
+  },
+  {
+   "frame": 29,
+   "seconds": 5.393133390999992
+  },
+  {
+   "frame": 30,
+   "seconds": 5.421132502999967
+  },
+  {
+   "frame": 31,
+   "seconds": 5.207997797999951
+  },
+  {
+   "frame": 32,
+   "seconds": 5.182321465999962
+  },
+  {
+   "frame": 33,
+   "seconds": 5.238413121000008
+  },
+  {
+   "frame": 34,
+   "seconds": 5.248261620999983
+  },
+  {
+   "frame": 35,
+   "seconds": 5.368662162000078
+  },
+  {
+   "frame": 36,
+   "seconds": 5.188500766999937
+  },
+  {
+   "frame": 37,
+   "seconds": 5.123878494999985
+  },
+  {
+   "frame": 38,
+   "seconds": 5.287877636000076
+  },
+  {
+   "frame": 39,
+   "seconds": 5.149209405000079
+  },
+  {
+   "frame": 40,
+   "seconds": 5.166739541000084
+  },
+  {
+   "frame": 41,
+   "seconds": 5.118449112999997
+  },
+  {
+   "frame": 42,
+   "seconds": 5.043302632999939
+  },
+  {
+   "frame": 43,
+   "seconds": 5.279026553000108
+  },
+  {
+   "frame": 44,
+   "seconds": 5.320936872999937
+  },
+  {
+   "frame": 45,
+   "seconds": 5.23355750799999
+  },
+  {
+   "frame": 46,
+   "seconds": 5.195332494000013
+  },
+  {
+   "frame": 47,
+   "seconds": 5.343127214999981
+  },
+  {
+   "frame": 48,
+   "seconds": 5.3981183810000175
+  },
+  {
+   "frame": 49,
+   "seconds": 5.206318742999997
+  }
+ ],
+ "config": {
+  "ranks": 8,
+  "devices": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "backend": "nccl",
+  "reg": "shard",
+  "compile": true,
+  "adam": "none",
+  "seed": 1,
+  "profile": false,
+  "views_per_rank": 1,
+  "prefetch": true,
+  "eval": "none",
+  "gpu_names": [
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB"
+  ],
+  "torch": "2.7.1+cu128",
+  "gaussians": 377102,
+  "compile_eager_terms": [
+   "background_rotation_normalization"
+  ]
+ },
+ "timing": {
+  "ms_per_step": 21.036171652249983,
+  "load_s": 0.12584474889795924,
+  "load_wait_s": 0.09975977365306395,
+  "upload_s": 0.026084975244895284,
+  "decode_s": 0.33000755632653234,
+  "exchange_s": 0.0023379767959173774,
+  "interval_biased": false,
+  "frame_interval_s": 5.375717725791666,
+  "frame_interval_median_s": 5.369221411000012,
+  "compile_s": 62.118612255000016,
+  "grad_buffer_bytes": 15084080,
+  "replica_max_diff": 0.0
+ }
+}

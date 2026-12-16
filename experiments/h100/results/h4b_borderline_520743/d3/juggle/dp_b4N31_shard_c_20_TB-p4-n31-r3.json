@@ -1,0 +1,130 @@
+{
+ "seq": "juggle",
+ "sched": "b4N31",
+ "frames_done": 20,
+ "complete": true,
+ "per_frame": [
+  {
+   "frame": 0
+  },
+  {
+   "frame": 1,
+   "seconds": 0.46220924599765567
+  },
+  {
+   "frame": 2,
+   "seconds": 0.3914578080002684
+  },
+  {
+   "frame": 3,
+   "seconds": 0.3902531589992577
+  },
+  {
+   "frame": 4,
+   "seconds": 0.38654849900194677
+  },
+  {
+   "frame": 5,
+   "seconds": 0.3865272279945202
+  },
+  {
+   "frame": 6,
+   "seconds": 0.38812119900103426
+  },
+  {
+   "frame": 7,
+   "seconds": 0.388142998002877
+  },
+  {
+   "frame": 8,
+   "seconds": 0.3833438939982443
+  },
+  {
+   "frame": 9,
+   "seconds": 0.38720328899944434
+  },
+  {
+   "frame": 10,
+   "seconds": 0.383944794004492
+  },
+  {
+   "frame": 11,
+   "seconds": 0.38575132800178835
+  },
+  {
+   "frame": 12,
+   "seconds": 0.3828440959987347
+  },
+  {
+   "frame": 13,
+   "seconds": 0.3844140459987102
+  },
+  {
+   "frame": 14,
+   "seconds": 0.3873769780038856
+  },
+  {
+   "frame": 15,
+   "seconds": 0.38135924199741567
+  },
+  {
+   "frame": 16,
+   "seconds": 0.3926333259951207
+  },
+  {
+   "frame": 17,
+   "seconds": 0.38148479699884774
+  },
+  {
+   "frame": 18,
+   "seconds": 0.3877105559949996
+  },
+  {
+   "frame": 19,
+   "seconds": 0.39293627799634123
+  }
+ ],
+ "config": {
+  "ranks": 4,
+  "devices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "backend": "nccl",
+  "reg": "shard",
+  "compile": true,
+  "adam": "none",
+  "seed": 1,
+  "profile": false,
+  "views_per_rank": 1,
+  "prefetch": true,
+  "eval": "skip",
+  "gpu_names": [
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3"
+  ],
+  "torch": "2.7.1+cu128",
+  "gaussians": 342287,
+  "compile_eager_terms": [
+   "background_rotation_normalization"
+  ]
+ },
+ "timing": {
+  "ms_per_step": 12.476798413956862,
+  "load_s": 0.14063338873644457,
+  "load_wait_s": 0.10939733289476287,
+  "upload_s": 0.03159861210588133,
+  "decode_s": 0.01922700189453807,
+  "exchange_s": 0.002211907526208578,
+  "interval_biased": false,
+  "frame_interval_s": 0.39956534183309284,
+  "frame_interval_median_s": 0.39983592800126644,
+  "compile_s": 1.9083430530008627,
+  "grad_buffer_bytes": 13691480,
+  "replica_max_diff": 0.0
+ }
+}

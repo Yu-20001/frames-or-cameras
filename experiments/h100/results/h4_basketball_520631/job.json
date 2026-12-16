@@ -1,0 +1,1 @@
+{"job": "h4_basketball", "jobid": "520631", "gpus": 4, "devices": "0,1,2,3", "backend": "nccl", "budget_s": 1170}

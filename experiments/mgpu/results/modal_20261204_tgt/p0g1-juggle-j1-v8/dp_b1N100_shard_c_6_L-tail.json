@@ -1,0 +1,68 @@
+{
+ "seq": "juggle",
+ "sched": "b1N100",
+ "frames_done": 6,
+ "complete": true,
+ "per_frame": [
+  {
+   "frame": 0
+  },
+  {
+   "frame": 1,
+   "seconds": 2.0962804769999934
+  },
+  {
+   "frame": 2,
+   "seconds": 1.9285785040000007
+  },
+  {
+   "frame": 3,
+   "seconds": 1.8494727030000035
+  },
+  {
+   "frame": 4,
+   "seconds": 1.848413939000011
+  },
+  {
+   "frame": 5,
+   "seconds": 1.8395459470000048
+  }
+ ],
+ "config": {
+  "ranks": 1,
+  "devices": [
+   0
+  ],
+  "backend": "nccl",
+  "reg": "shard",
+  "compile": true,
+  "adam": "none",
+  "seed": 1,
+  "profile": false,
+  "views_per_rank": 1,
+  "prefetch": true,
+  "eval": "skip",
+  "gpu_names": [
+   "NVIDIA A100 80GB PCIe"
+  ],
+  "torch": "2.7.1+cu128",
+  "gaussians": 342287,
+  "compile_eager_terms": [
+   "background_rotation_normalization"
+  ]
+ },
+ "timing": {
+  "ms_per_step": 18.66502773250005,
+  "load_s": 0.08038204879999852,
+  "load_wait_s": 0.02158471879999979,
+  "upload_s": 0.05879732999999874,
+  "decode_s": 0.11796173100001398,
+  "exchange_s": 0.0,
+  "interval_biased": false,
+  "frame_interval_s": 1.8966134790000027,
+  "frame_interval_median_s": 1.8761027539999873,
+  "compile_s": 2.825504389999992,
+  "grad_buffer_bytes": 13691480,
+  "replica_max_diff": 0.0
+ }
+}

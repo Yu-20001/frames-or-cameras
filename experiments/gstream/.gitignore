@@ -1,0 +1,7 @@
+third_party/
+.venv/
+data/
+build/
+out/
+__pycache__/
+*.log

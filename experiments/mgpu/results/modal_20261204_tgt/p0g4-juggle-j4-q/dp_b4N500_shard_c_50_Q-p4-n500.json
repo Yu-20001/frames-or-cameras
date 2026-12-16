@@ -1,0 +1,250 @@
+{
+ "seq": "juggle",
+ "sched": "b4N500",
+ "frames_done": 50,
+ "complete": true,
+ "per_frame": [
+  {
+   "frame": 0
+  },
+  {
+   "frame": 1,
+   "seconds": 8.86036847599999
+  },
+  {
+   "frame": 2,
+   "seconds": 8.644723182000007
+  },
+  {
+   "frame": 3,
+   "seconds": 8.637155471
+  },
+  {
+   "frame": 4,
+   "seconds": 8.657931753000014
+  },
+  {
+   "frame": 5,
+   "seconds": 8.615619840999983
+  },
+  {
+   "frame": 6,
+   "seconds": 8.700137068999993
+  },
+  {
+   "frame": 7,
+   "seconds": 8.634011592000007
+  },
+  {
+   "frame": 8,
+   "seconds": 8.636462241999993
+  },
+  {
+   "frame": 9,
+   "seconds": 8.646507826000004
+  },
+  {
+   "frame": 10,
+   "seconds": 8.670746733999977
+  },
+  {
+   "frame": 11,
+   "seconds": 8.672361051999985
+  },
+  {
+   "frame": 12,
+   "seconds": 8.650525656000013
+  },
+  {
+   "frame": 13,
+   "seconds": 8.592059488000018
+  },
+  {
+   "frame": 14,
+   "seconds": 8.56633698600001
+  },
+  {
+   "frame": 15,
+   "seconds": 8.583832324000014
+  },
+  {
+   "frame": 16,
+   "seconds": 8.617782551999994
+  },
+  {
+   "frame": 17,
+   "seconds": 8.603013629000031
+  },
+  {
+   "frame": 18,
+   "seconds": 8.662984428000016
+  },
+  {
+   "frame": 19,
+   "seconds": 8.621499438
+  },
+  {
+   "frame": 20,
+   "seconds": 8.62638837999998
+  },
+  {
+   "frame": 21,
+   "seconds": 8.701141194000002
+  },
+  {
+   "frame": 22,
+   "seconds": 8.572439938999992
+  },
+  {
+   "frame": 23,
+   "seconds": 8.59843682799999
+  },
+  {
+   "frame": 24,
+   "seconds": 8.59538310900001
+  },
+  {
+   "frame": 25,
+   "seconds": 8.597687046000033
+  },
+  {
+   "frame": 26,
+   "seconds": 8.61514903699998
+  },
+  {
+   "frame": 27,
+   "seconds": 8.547138659999973
+  },
+  {
+   "frame": 28,
+   "seconds": 8.554535519000012
+  },
+  {
+   "frame": 29,
+   "seconds": 8.612440270999969
+  },
+  {
+   "frame": 30,
+   "seconds": 8.690173367
+  },
+  {
+   "frame": 31,
+   "seconds": 8.630969932000028
+  },
+  {
+   "frame": 32,
+   "seconds": 8.65536102499999
+  },
+  {
+   "frame": 33,
+   "seconds": 8.718326613000045
+  },
+  {
+   "frame": 34,
+   "seconds": 8.789095271999997
+  },
+  {
+   "frame": 35,
+   "seconds": 8.714947638000012
+  },
+  {
+   "frame": 36,
+   "seconds": 8.61939684500004
+  },
+  {
+   "frame": 37,
+   "seconds": 8.677080045000025
+  },
+  {
+   "frame": 38,
+   "seconds": 8.694137111000032
+  },
+  {
+   "frame": 39,
+   "seconds": 8.66790039500006
+  },
+  {
+   "frame": 40,
+   "seconds": 8.725201459000004
+  },
+  {
+   "frame": 41,
+   "seconds": 8.571121833999996
+  },
+  {
+   "frame": 42,
+   "seconds": 8.572118603000035
+  },
+  {
+   "frame": 43,
+   "seconds": 8.641610769999943
+  },
+  {
+   "frame": 44,
+   "seconds": 8.623750985000015
+  },
+  {
+   "frame": 45,
+   "seconds": 8.554948932000002
+  },
+  {
+   "frame": 46,
+   "seconds": 8.727240766000023
+  },
+  {
+   "frame": 47,
+   "seconds": 8.690775407999922
+  },
+  {
+   "frame": 48,
+   "seconds": 8.650523541999974
+  },
+  {
+   "frame": 49,
+   "seconds": 8.524745070999984
+  }
+ ],
+ "config": {
+  "ranks": 4,
+  "devices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "backend": "nccl",
+  "reg": "shard",
+  "compile": true,
+  "adam": "none",
+  "seed": 1,
+  "profile": false,
+  "views_per_rank": 1,
+  "prefetch": true,
+  "eval": "none",
+  "gpu_names": [
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB",
+   "NVIDIA A100-SXM4-80GB"
+  ],
+  "torch": "2.7.1+cu128",
+  "gaussians": 342287,
+  "compile_eager_terms": [
+   "background_rotation_normalization"
+  ]
+ },
+ "timing": {
+  "ms_per_step": 17.273910702458338,
+  "load_s": 0.06864750424489852,
+  "load_wait_s": 0.044311486775512776,
+  "upload_s": 0.024336017469385744,
+  "decode_s": 1.6018053434489798,
+  "exchange_s": 0.001746525387753949,
+  "interval_biased": false,
+  "frame_interval_s": 8.69977109775,
+  "frame_interval_median_s": 8.703725462999984,
+  "compile_s": 3.9160758589999887,
+  "grad_buffer_bytes": 13691480,
+  "replica_max_diff": 0.0
+ }
+}

@@ -1,0 +1,1044 @@
+{
+ "basketball": {
+  "reference": {
+   "train_psnr": 35.23929370323637,
+   "test_psnr_cc": 29.060428298249537,
+   "source": "emulated",
+   "schedule": "seq",
+   "seed": 1,
+   "paths": [
+    "experiments/g0/results/basketball/seq_50_cc.json"
+   ]
+  },
+  "delta": 0.03,
+  "thresholds": {
+   "train_psnr": 35.20929370323637,
+   "test_psnr_cc": 29.030428298249536
+  },
+  "points": [
+   {
+    "series": "sequential",
+    "gpus": 1,
+    "cameras": 1,
+    "steps": 62,
+    "seconds": 1.3627356752979787,
+    "train_psnr": 33.44686536868233,
+    "test_psnr_cc": 28.787232360061335,
+    "quality_paths": [
+     "experiments/g0/results/basketball/seqn62_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b1N62_shard_c_50_D-p1-n62.json"
+    ]
+   },
+   {
+    "series": "sequential",
+    "gpus": 1,
+    "cameras": 1,
+    "steps": 125,
+    "seconds": 2.682193270730564,
+    "train_psnr": 34.242374636418695,
+    "test_psnr_cc": 28.991934610872853,
+    "quality_paths": [
+     "experiments/g0/results/basketball/seqn125_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N125_w1_c_50_C-seq-n125.json"
+    ]
+   },
+   {
+    "series": "sequential",
+    "gpus": 1,
+    "cameras": 1,
+    "steps": 151,
+    "seconds": 3.329976052754457,
+    "train_psnr": 34.36704295094231,
+    "test_psnr_cc": 28.999095449642258,
+    "quality_paths": [
+     "experiments/g0/results/basketball/seqn151_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/p0g1-basketball-b1-151/basketball/seq_N151_w1_c_20_S-seq-n151.json"
+    ]
+   },
+   {
+    "series": "sequential",
+    "gpus": 1,
+    "cameras": 1,
+    "steps": 163,
+    "seconds": 3.5634220109868595,
+    "train_psnr": 34.446773765489,
+    "test_psnr_cc": 29.059385834908,
+    "quality_paths": [
+     "experiments/g0/results/basketball/seqn163_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/p0g1-basketball-b1-163-r2/basketball/seq_N163_w1_c_20_S-seq-n163.json",
+     "experiments/mgpu/results/modal_20261204_tgt/p0g1-basketball-b1-163-r3/basketball/seq_N163_w1_c_20_S-seq-n163.json",
+     "experiments/mgpu/results/modal_20261204_tgt/p0g1-basketball-b1-163/basketball/seq_N163_w1_c_20_S-seq-n163.json"
+    ]
+   },
+   {
+    "series": "sequential",
+    "gpus": 1,
+    "cameras": 1,
+    "steps": 250,
+    "seconds": 5.359658819836423,
+    "train_psnr": 34.70493186322109,
+    "test_psnr_cc": 29.07973134760954,
+    "quality_paths": [
+     "experiments/g0/results/basketball/seqn250_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N250_w1_c_20_C-seq-n250.json"
+    ]
+   },
+   {
+    "series": "sequential",
+    "gpus": 1,
+    "cameras": 1,
+    "steps": 500,
+    "seconds": 10.45335745327735,
+    "train_psnr": 35.001622944642264,
+    "test_psnr_cc": 29.08184070003276,
+    "quality_paths": [
+     "experiments/g0/results/basketball/seqn500_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/seq_N500_w1_c_20_C-seq-n500.json"
+    ]
+   },
+   {
+    "series": "sequential",
+    "gpus": 1,
+    "cameras": 1,
+    "steps": 1000,
+    "seconds": 20.785165413486915,
+    "train_psnr": 35.13591689803973,
+    "test_psnr_cc": 29.049231451384877,
+    "quality_paths": [
+     "experiments/g0/results/basketball/seqn1000_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261129_tgt/p0g1-basketball/basketball/seq_N1000_w1_c_8_S-seq-n1000.json"
+    ]
+   },
+   {
+    "series": "sequential",
+    "gpus": 1,
+    "cameras": 1,
+    "steps": 2000,
+    "seconds": 41.65558306432156,
+    "train_psnr": 35.23929370323637,
+    "test_psnr_cc": 29.060428298249537,
+    "quality_paths": [
+     "experiments/g0/results/basketball/seq_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261129_tgt/p0g1-basketball/basketball/seq_N2000_w1_c_6_S-seq-n2000.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 2,
+    "steps": 62,
+    "seconds": 2.3095940100329617,
+    "train_psnr": 34.16441263615499,
+    "test_psnr_cc": 29.01309516478558,
+    "quality_paths": [
+     "experiments/g0/results/basketball/b2N62_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261129_tgt/p0g1-basketball/basketball/dp_b2N62_r1v2_shard_c_20_E-p1-v2.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 2,
+    "steps": 1000,
+    "seconds": 34.61231047914333,
+    "train_psnr": 35.3225765458941,
+    "test_psnr_cc": 29.07242692246729,
+    "quality_paths": [
+     "experiments/g0/results/basketball/b2N1000_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261129_tgt/p0g1-basketball/basketball/dp_b2N1000_r1v2_shard_c_5_E-p1-v2-n1000.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 4,
+    "steps": 45,
+    "seconds": 3.0731671601305144,
+    "train_psnr": 34.250562930233265,
+    "test_psnr_cc": 29.003478585457316,
+    "quality_paths": [
+     "experiments/g0/results/basketball/b4N45_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261129_tgt/p0g1-basketball/basketball/dp_b4N45_r1v4_shard_c_20_E-p1-v4-n45.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 4,
+    "steps": 62,
+    "seconds": 4.050859251890511,
+    "train_psnr": 34.57569151868986,
+    "test_psnr_cc": 29.10255545012805,
+    "quality_paths": [
+     "experiments/g0/results/basketball/b4N62_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 4,
+    "steps": 295,
+    "seconds": 18.57464361713944,
+    "train_psnr": 35.261840547834126,
+    "test_psnr_cc": 29.117192346222545,
+    "quality_paths": [
+     "experiments/g0/results/basketball/b4N295_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/p0g1-basketball-b1-v4/basketball/dp_b4N295_r1v4_shard_c_5_E-p1-v4-n295.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 4,
+    "steps": 500,
+    "seconds": 31.154669374089195,
+    "train_psnr": 35.352916240331716,
+    "test_psnr_cc": 29.101617044332077,
+    "quality_paths": [
+     "experiments/g0/results/basketball/b4N500_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261129_tgt/p0g1-basketball/basketball/dp_b4N500_r1v4_shard_c_5_E-p1-v4-n500.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 8,
+    "steps": 45,
+    "seconds": 5.783424176038936,
+    "train_psnr": 34.55446926788768,
+    "test_psnr_cc": 29.104041080085597,
+    "quality_paths": [
+     "experiments/g0/results/basketball/b8N45_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261129_tgt/p0g1-basketball/basketball/dp_b8N45_r1v8_shard_c_20_E-p1-v8-n45.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 8,
+    "steps": 62,
+    "seconds": 7.586426576747145,
+    "train_psnr": 34.80190067622847,
+    "test_psnr_cc": 29.13417217682819,
+    "quality_paths": [
+     "experiments/g0/results/basketball/b8N62_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0/p0g1-basketball/basketball/dp_b8N62_r1v8_shard_c_20_E-p1-v8.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 8,
+    "steps": 164,
+    "seconds": 19.404240984121046,
+    "train_psnr": 35.215257672045325,
+    "test_psnr_cc": 29.129409108843124,
+    "quality_paths": [
+     "experiments/g0/results/basketball/b8N164_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/p0g1-basketball-b1-v8/basketball/dp_b8N164_r1v8_shard_c_5_E-p1-v8-n164.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 8,
+    "steps": 250,
+    "seconds": 29.559644790438625,
+    "train_psnr": 35.326584437536816,
+    "test_psnr_cc": 29.12567526953561,
+    "quality_paths": [
+     "experiments/g0/results/basketball/b8N250_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261129_tgt/p0g1-basketball/basketball/dp_b8N250_r1v8_shard_c_5_E-p1-v8-n250.json"
+    ]
+   },
+   {
+    "series": "frame",
+    "gpus": 4,
+    "cameras": 1,
+    "steps": 248,
+    "release": 62,
+    "seconds": 1.5700842119819782,
+    "train_psnr": 34.33831771250845,
+    "test_psnr_cc": 29.018877340822804,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/eval/basketball_Q-w4-N248-L62_eval.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261203_tgt/p0g4-basketball-w248/basketball/ho_N248L62_w4_c_28_TB-w4-N248-L62-r1.json",
+     "experiments/mgpu/results/modal_20261203_tgt/p0g4-basketball-w248/basketball/ho_N248L62_w4_c_28_TB-w4-N248-L62-r2.json"
+    ]
+   },
+   {
+    "series": "frame",
+    "gpus": 4,
+    "cameras": 1,
+    "steps": 248,
+    "release": 62,
+    "seconds": 1.4045246482080893,
+    "train_psnr": 34.33831771250845,
+    "test_psnr_cc": 29.018877340822804,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/eval/basketball_Q-w4-N248-L62_eval.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/p0g4-basketball-b4-d2d/basketball/ho_N248L62_w4_c_28_D-w4-N248-L62-r1.json",
+     "experiments/mgpu/results/modal_20261204_tgt/p0g4-basketball-b4-d2d/basketball/ho_N248L62_w4_c_28_D-w4-N248-L62-r2.json"
+    ]
+   },
+   {
+    "series": "frame",
+    "gpus": 4,
+    "cameras": 1,
+    "steps": 372,
+    "release": 93,
+    "seconds": 2.1674611980411314,
+    "train_psnr": 34.631364066945004,
+    "test_psnr_cc": 29.08269231173457,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/eval/basketball_Q-w4-N372-L93_eval.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/p0g4-basketball-b4-372/basketball/ho_N372L93_w4_c_28_TB-w4-N372-L93-r1.json",
+     "experiments/mgpu/results/modal_20261204_tgt/p0g4-basketball-b4-372/basketball/ho_N372L93_w4_c_28_TB-w4-N372-L93-r2.json"
+    ]
+   },
+   {
+    "series": "frame",
+    "gpus": 4,
+    "cameras": 1,
+    "steps": 500,
+    "release": 125,
+    "seconds": 2.624334367176343,
+    "train_psnr": 34.791078003806234,
+    "test_psnr_cc": 29.10576834970591,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261125/bench4-c/quality_C-w4-L125.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/ho_N500L125_w4_c_20_CT-w4-L125-r1.json",
+     "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/ho_N500L125_w4_c_20_CT-w4-L125-r2.json",
+     "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/ho_N500L125_w4_c_20_CT-w4-L125-r3.json"
+    ]
+   },
+   {
+    "series": "mixed",
+    "gpus": 4,
+    "cameras": 2,
+    "steps": 124,
+    "release": 62,
+    "seconds": 1.3040629488067113,
+    "train_psnr": 34.504621267859356,
+    "test_psnr_cc": 29.077818685648392,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261128_p0/eval/H-f2b2_eval.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/hy_N124L62_f2b2_shard_c_20_HT-f2b2-r1.json",
+     "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/hy_N124L62_f2b2_shard_c_20_HT-f2b2-r2.json",
+     "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/hy_N124L62_f2b2_shard_c_20_HT-f2b2-r3.json"
+    ]
+   },
+   {
+    "series": "camera",
+    "gpus": 4,
+    "cameras": 4,
+    "steps": 62,
+    "release": null,
+    "seconds": 1.1840347207909891,
+    "train_psnr": 34.57586283982926,
+    "test_psnr_cc": 29.09769682008393,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261125/bench4-b/basketball/dp_b4N62_shard_c_50_B-p4.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b4N62_shard_c_20_T-p4-r2.json",
+     "experiments/mgpu/results/modal_20261128_p0/p0g4-basketball-own/basketball/dp_b4N62_shard_c_20_T-p4-r3.json"
+    ]
+   },
+   {
+    "series": "camera",
+    "gpus": 4,
+    "cameras": 4,
+    "steps": 500,
+    "release": null,
+    "seconds": 9.563876921464072,
+    "train_psnr": 35.36100809554304,
+    "test_psnr_cc": 29.10483642500274,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/eval/basketball_Q-p4-n500_eval.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261203_tgt/p0g4-basketball-ta/basketball/dp_b4N500_shard_c_12_TA-p4-n500-r1.json",
+     "experiments/mgpu/results/modal_20261203_tgt/p0g4-basketball-ta/basketball/dp_b4N500_shard_c_12_TA-p4-n500-r2.json"
+    ]
+   },
+   {
+    "series": "frame",
+    "gpus": 8,
+    "cameras": 1,
+    "steps": 500,
+    "release": 62,
+    "seconds": 2.277084997218209,
+    "train_psnr": 34.59902360271705,
+    "test_psnr_cc": 29.073467332489635,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261125/bench8-c/quality_C-w8-L62.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261203_tgt/p0g8-basketball-ct/basketball/ho_N500L62_w8_c_48_CT-w8-L62-long.json",
+     "experiments/mgpu/results/modal_20261204_tgt/p0g8-basketball-b8-ct2/basketball/ho_N500L62_w8_c_48_CT-w8-L62-long.json",
+     "experiments/mgpu/results/modal_20261204_tgt/p0g8-basketball-b8/basketball/ho_N500L62_w8_c_48_CT-w8-L62-long.json"
+    ]
+   },
+   {
+    "series": "frame",
+    "gpus": 8,
+    "cameras": 1,
+    "steps": 500,
+    "release": 62,
+    "seconds": 1.3967018468205066,
+    "train_psnr": 34.59902360271705,
+    "test_psnr_cc": 29.073467332489635,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261125/bench8-c/quality_C-w8-L62.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/p0g8-basketball-b8-d2d/basketball/ho_N500L62_w8_c_48_D-w8-L62-long.json"
+    ]
+   },
+   {
+    "series": "mixed",
+    "gpus": 8,
+    "cameras": 2,
+    "steps": 248,
+    "release": 62,
+    "seconds": 1.4166039522207645,
+    "train_psnr": 34.74828958259058,
+    "test_psnr_cc": 29.13411435302423,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261128_p0/eval/H-f4b2_eval.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/hy_N248L62_f4b2_shard_c_20_HT-f4b2-r1.json",
+     "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/hy_N248L62_f4b2_shard_c_20_HT-f4b2-r2.json",
+     "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/hy_N248L62_f4b2_shard_c_20_HT-f4b2-r3.json"
+    ]
+   },
+   {
+    "series": "mixed",
+    "gpus": 8,
+    "cameras": 4,
+    "steps": 124,
+    "release": 62,
+    "seconds": 1.3703357639205593,
+    "train_psnr": 34.805771741917525,
+    "test_psnr_cc": 29.147427198838216,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261128_p0/eval/H-f2b4_eval.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/hy_N124L62_f2b4_shard_c_20_HT-f2b4-r1.json",
+     "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/hy_N124L62_f2b4_shard_c_20_HT-f2b4-r2.json",
+     "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/hy_N124L62_f2b4_shard_c_20_HT-f2b4-r3.json"
+    ]
+   },
+   {
+    "series": "camera",
+    "gpus": 8,
+    "cameras": 8,
+    "steps": 31,
+    "release": null,
+    "seconds": 0.9200970908602499,
+    "train_psnr": 34.1463505996508,
+    "test_psnr_cc": 28.972701666306477,
+    "quality_source": "emulated",
+    "quality_paths": [
+     "experiments/g0/results/basketball/b8N31_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261203_tgt/p0g8-basketball-tb/basketball/dp_b8N31_shard_c_20_TB-p8-n31-r1.json",
+     "experiments/mgpu/results/modal_20261203_tgt/p0g8-basketball-tb/basketball/dp_b8N31_shard_c_20_TB-p8-n31-r2.json"
+    ]
+   },
+   {
+    "series": "camera",
+    "gpus": 8,
+    "cameras": 8,
+    "steps": 45,
+    "release": null,
+    "seconds": 1.7676445817401174,
+    "train_psnr": 34.55446926788768,
+    "test_psnr_cc": 29.104041080085597,
+    "quality_source": "emulated",
+    "quality_paths": [
+     "experiments/g0/results/basketball/b8N45_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261203_tgt/p0g8-basketball-tb/basketball/dp_b8N45_shard_c_20_TB-p8-n45-r1.json",
+     "experiments/mgpu/results/modal_20261203_tgt/p0g8-basketball-tb/basketball/dp_b8N45_shard_c_20_TB-p8-n45-r2.json"
+    ]
+   },
+   {
+    "series": "camera",
+    "gpus": 8,
+    "cameras": 8,
+    "steps": 62,
+    "release": null,
+    "seconds": 1.2526212879405705,
+    "train_psnr": 34.800559954308056,
+    "test_psnr_cc": 29.148272056968846,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261125/bench8-b/basketball/dp_b8N62_shard_c_50_B-p8.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b8N62_shard_c_20_T-p8-r2.json",
+     "experiments/mgpu/results/modal_20261128_p0/p0g8-basketball/basketball/dp_b8N62_shard_c_20_T-p8-r3.json"
+    ]
+   },
+   {
+    "series": "camera",
+    "gpus": 8,
+    "cameras": 8,
+    "steps": 250,
+    "release": null,
+    "seconds": 4.9609580413738215,
+    "train_psnr": 35.32652732520417,
+    "test_psnr_cc": 29.12785566096403,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/eval/basketball_Q-p8-n250_eval.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_tgt/p0g8-basketball/basketball/dp_b8N250_shard_c_16_TA-p8-n250-r1.json",
+     "experiments/mgpu/results/modal_20261128_tgt/p0g8-basketball/basketball/dp_b8N250_shard_c_16_TA-p8-n250-r2.json",
+     "experiments/mgpu/results/modal_20261128_tgt/p0g8-basketball/basketball/dp_b8N250_shard_c_16_TA-p8-n250-r3.json"
+    ]
+   }
+  ]
+ },
+ "juggle": {
+  "reference": {
+   "train_psnr": 36.417162211123326,
+   "test_psnr_cc": 30.861332280295237,
+   "source": "emulated",
+   "schedule": "seq",
+   "seed": 1,
+   "paths": [
+    "experiments/g0/results/juggle/seq_50_cc.json"
+   ]
+  },
+  "delta": 0.03,
+  "thresholds": {
+   "train_psnr": 36.387162211123325,
+   "test_psnr_cc": 30.831332280295236
+  },
+  "points": [
+   {
+    "series": "sequential",
+    "gpus": 1,
+    "cameras": 1,
+    "steps": 62,
+    "seconds": 1.1801118160796626,
+    "train_psnr": 35.092327350031134,
+    "test_psnr_cc": 30.776661999371587,
+    "quality_paths": [
+     "experiments/g0/results/juggle/seqn62_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b1N62_shard_c_50_D-p1-n62.json"
+    ]
+   },
+   {
+    "series": "sequential",
+    "gpus": 1,
+    "cameras": 1,
+    "steps": 125,
+    "seconds": 2.402435527137337,
+    "train_psnr": 35.713655964857864,
+    "test_psnr_cc": 30.85493309643804,
+    "quality_paths": [
+     "experiments/g0/results/juggle/seqn125_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/seq_N125_w1_c_50_C-seq-n125.json"
+    ]
+   },
+   {
+    "series": "sequential",
+    "gpus": 1,
+    "cameras": 1,
+    "steps": 250,
+    "seconds": 4.697019638365761,
+    "train_psnr": 36.097020622824324,
+    "test_psnr_cc": 30.880793513083944,
+    "quality_paths": [
+     "experiments/g0/results/juggle/seqn250_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/seq_N250_w1_c_20_C-seq-n250.json"
+    ]
+   },
+   {
+    "series": "sequential",
+    "gpus": 1,
+    "cameras": 1,
+    "steps": 500,
+    "seconds": 8.581762542831719,
+    "train_psnr": 36.271537149303896,
+    "test_psnr_cc": 30.886050993082474,
+    "quality_paths": [
+     "experiments/g0/results/juggle/seqn500_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/seq_N500_w1_c_20_C-seq-n500.json"
+    ]
+   },
+   {
+    "series": "sequential",
+    "gpus": 1,
+    "cameras": 1,
+    "steps": 1000,
+    "seconds": 17.94113141200478,
+    "train_psnr": 36.337701637458366,
+    "test_psnr_cc": 30.853125319188955,
+    "quality_paths": [
+     "experiments/g0/results/juggle/seqn1000_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261203_tgt/p0g1-juggle-j1/seq_N1000_w1_c_8_S-seq-n1000.json"
+    ]
+   },
+   {
+    "series": "sequential",
+    "gpus": 1,
+    "cameras": 1,
+    "steps": 2000,
+    "seconds": 36.29254271137272,
+    "train_psnr": 36.417162211123326,
+    "test_psnr_cc": 30.861332280295237,
+    "quality_paths": [
+     "experiments/g0/results/juggle/seq_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261203_tgt/p0g1-juggle-j1/seq_N2000_w1_c_6_S-seq-n2000.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 2,
+    "steps": 62,
+    "seconds": 1.922654110450113,
+    "train_psnr": 35.60197194705655,
+    "test_psnr_cc": 30.889056663123927,
+    "quality_paths": [
+     "experiments/g0/results/juggle/b2N62_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261203_tgt/p0g1-juggle-j1/dp_b2N62_r1v2_shard_c_20_E-p1-v2.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 2,
+    "steps": 1000,
+    "seconds": 30.696249919651592,
+    "train_psnr": 36.48936299780329,
+    "test_psnr_cc": 30.883390319590667,
+    "quality_paths": [
+     "experiments/g0/results/juggle/b2N1000_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261203_tgt/p0g1-juggle-j1/dp_b2N1000_r1v2_shard_c_5_E-p1-v2-n1000.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 4,
+    "steps": 31,
+    "seconds": 1.7617488050398131,
+    "train_psnr": 35.389205275209044,
+    "test_psnr_cc": 30.845099128022486,
+    "quality_paths": [
+     "experiments/g0/results/juggle/b4N31_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261203_tgt/p0g1-juggle-j1/dp_b4N31_r1v4_shard_c_20_E-p1-v4-n31.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 4,
+    "steps": 62,
+    "seconds": 3.6302555957682356,
+    "train_psnr": 35.84664373765457,
+    "test_psnr_cc": 30.90056833928945,
+    "quality_paths": [
+     "experiments/g0/results/juggle/b4N62_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b4N62_r1v4_shard_c_20_E-p1-v4.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 4,
+    "steps": 325,
+    "seconds": 18.52245244028271,
+    "train_psnr": 36.471963015993886,
+    "test_psnr_cc": 30.92411438299685,
+    "quality_paths": [
+     "experiments/g0/results/juggle/b4N325_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/p0g1-juggle-j1-v4/dp_b4N325_r1v4_shard_c_5_E-p1-v4-n325.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 4,
+    "steps": 500,
+    "seconds": 28.1580388831975,
+    "train_psnr": 36.528528477329246,
+    "test_psnr_cc": 30.91290145017663,
+    "quality_paths": [
+     "experiments/g0/results/juggle/b4N500_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261203_tgt/p0g1-juggle-j1/dp_b4N500_r1v4_shard_c_5_E-p1-v4-n500.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 8,
+    "steps": 31,
+    "seconds": 3.3539882943709323,
+    "train_psnr": 35.625631927813174,
+    "test_psnr_cc": 30.91260846780271,
+    "quality_paths": [
+     "experiments/g0/results/juggle/b8N31_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261203_tgt/p0g1-juggle-j1/dp_b8N31_r1v8_shard_c_20_E-p1-v8-n31.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 8,
+    "steps": 62,
+    "seconds": 6.762578246678592,
+    "train_psnr": 35.9118610967404,
+    "test_psnr_cc": 30.960504473472128,
+    "quality_paths": [
+     "experiments/g0/results/juggle/b8N62_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0_juggle/p0g1-juggle/dp_b8N62_r1v8_shard_c_20_E-p1-v8.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 8,
+    "steps": 141,
+    "seconds": 15.208356862251556,
+    "train_psnr": 36.390795686798214,
+    "test_psnr_cc": 30.963215896061488,
+    "quality_paths": [
+     "experiments/g0/results/juggle/b8N141_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/p0g1-juggle-j1-v8/dp_b8N141_r1v8_shard_c_5_E-p1-v8-n141.json"
+    ]
+   },
+   {
+    "series": "views",
+    "gpus": 1,
+    "cameras": 8,
+    "steps": 250,
+    "seconds": 27.15001317547957,
+    "train_psnr": 36.50509051310683,
+    "test_psnr_cc": 30.946617282166773,
+    "quality_paths": [
+     "experiments/g0/results/juggle/b8N250_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261203_tgt/p0g1-juggle-j1/dp_b8N250_r1v8_shard_c_5_E-p1-v8-n250.json"
+    ]
+   },
+   {
+    "series": "frame",
+    "gpus": 4,
+    "cameras": 1,
+    "steps": 248,
+    "release": 62,
+    "seconds": 1.374199593380411,
+    "train_psnr": 35.61508943380412,
+    "test_psnr_cc": 30.859845219826212,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/eval/juggle_Q-w4-N248-L62_eval.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261203_tgt/p0g4-juggle-w248/ho_N248L62_w4_c_28_TB-w4-N248-L62-r1.json",
+     "experiments/mgpu/results/modal_20261203_tgt/p0g4-juggle-w248/ho_N248L62_w4_c_28_TB-w4-N248-L62-r2.json"
+    ]
+   },
+   {
+    "series": "frame",
+    "gpus": 4,
+    "cameras": 1,
+    "steps": 248,
+    "release": 62,
+    "seconds": 1.1676866180739431,
+    "train_psnr": 35.61508943380412,
+    "test_psnr_cc": 30.859845219826212,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/eval/juggle_Q-w4-N248-L62_eval.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/p0g4-juggle-j4-d2d/ho_N248L62_w4_c_28_D-w4-N248-L62-r1.json"
+    ]
+   },
+   {
+    "series": "frame",
+    "gpus": 4,
+    "cameras": 1,
+    "steps": 500,
+    "release": 125,
+    "seconds": 2.71793011859229,
+    "train_psnr": 35.97616106870944,
+    "test_psnr_cc": 30.874314512525284,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261125/bench4-jg/quality_C-w4-L125.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/ho_N500L125_w4_c_20_CT-w4-L125-r1.json",
+     "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/ho_N500L125_w4_c_20_CT-w4-L125-r2.json",
+     "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/ho_N500L125_w4_c_20_CT-w4-L125-r3.json"
+    ]
+   },
+   {
+    "series": "mixed",
+    "gpus": 4,
+    "cameras": 2,
+    "steps": 124,
+    "release": 62,
+    "seconds": 1.5081040976330204,
+    "train_psnr": 35.803407483090076,
+    "test_psnr_cc": 30.922205010238958,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261128_p0_juggle/eval/H-f2b2_eval.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/hy_N124L62_f2b2_shard_c_20_HT-f2b2-r1.json",
+     "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/hy_N124L62_f2b2_shard_c_20_HT-f2b2-r2.json",
+     "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/hy_N124L62_f2b2_shard_c_20_HT-f2b2-r3.json"
+    ]
+   },
+   {
+    "series": "camera",
+    "gpus": 4,
+    "cameras": 4,
+    "steps": 31,
+    "release": null,
+    "seconds": 0.5825325152830395,
+    "train_psnr": 35.397985807261676,
+    "test_psnr_cc": 30.830777489409154,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/eval/juggle_Q-p4-n31_eval.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/p0g4-juggle-j4-tb/dp_b4N31_shard_c_20_TB-p4-n31-r1.json",
+     "experiments/mgpu/results/modal_20261204_tgt/p0g4-juggle-j4-tb/dp_b4N31_shard_c_20_TB-p4-n31-r2.json"
+    ]
+   },
+   {
+    "series": "camera",
+    "gpus": 4,
+    "cameras": 4,
+    "steps": 62,
+    "release": null,
+    "seconds": 1.2305675686135826,
+    "train_psnr": 35.82158197819601,
+    "test_psnr_cc": 30.91766592921043,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261125/bench4-jg/juggle/dp_b4N62_shard_c_50_B-p4.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b4N62_shard_c_20_T-p4-r2.json",
+     "experiments/mgpu/results/modal_20261128_p0_juggle/p0g4-juggle/dp_b4N62_shard_c_20_T-p4-r3.json"
+    ]
+   },
+   {
+    "series": "camera",
+    "gpus": 4,
+    "cameras": 4,
+    "steps": 500,
+    "release": null,
+    "seconds": 8.923372671991482,
+    "train_psnr": 36.52780155692241,
+    "test_psnr_cc": 30.912668597941497,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/eval/juggle_Q-p4-n500_eval.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261203_tgt/p0g4-juggle-ta/dp_b4N500_shard_c_12_TA-p4-n500-r1.json",
+     "experiments/mgpu/results/modal_20261203_tgt/p0g4-juggle-ta/dp_b4N500_shard_c_12_TA-p4-n500-r2.json"
+    ]
+   },
+   {
+    "series": "frame",
+    "gpus": 8,
+    "cameras": 1,
+    "steps": 500,
+    "release": 62,
+    "seconds": 2.385078374074603,
+    "train_psnr": 35.70958357080761,
+    "test_psnr_cc": 30.893364390548395,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261125/bench8-jg/quality_C-w8-L62.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261203_tgt/p0g8-juggle-ct/ho_N500L62_w8_c_48_CT-w8-L62-long.json",
+     "experiments/mgpu/results/modal_20261204_tgt/p0g8-juggle-j8/ho_N500L62_w8_c_48_CT-w8-L62-long.json"
+    ]
+   },
+   {
+    "series": "frame",
+    "gpus": 8,
+    "cameras": 1,
+    "steps": 500,
+    "release": 62,
+    "seconds": 1.8959200671515513,
+    "train_psnr": 35.70958357080761,
+    "test_psnr_cc": 30.893364390548395,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261125/bench8-jg/quality_C-w8-L62.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/p0g8-juggle-j8-d2d/ho_N500L62_w8_c_48_D-w8-L62-long.json"
+    ]
+   },
+   {
+    "series": "camera",
+    "gpus": 8,
+    "cameras": 8,
+    "steps": 16,
+    "release": null,
+    "seconds": 0.3725487865648238,
+    "train_psnr": 34.8409998252909,
+    "test_psnr_cc": 30.720049429912958,
+    "quality_source": "emulated",
+    "quality_paths": [
+     "experiments/g0/results/juggle/b8N16_50_cc.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261203_tgt/p0g8-juggle-tb/dp_b8N16_shard_c_20_TB-p8-n16-r1.json",
+     "experiments/mgpu/results/modal_20261203_tgt/p0g8-juggle-tb/dp_b8N16_shard_c_20_TB-p8-n16-r2.json"
+    ]
+   },
+   {
+    "series": "camera",
+    "gpus": 8,
+    "cameras": 8,
+    "steps": 31,
+    "release": null,
+    "seconds": 0.8220523764227208,
+    "train_psnr": 35.63868273665125,
+    "test_psnr_cc": 30.915563544448542,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/eval/juggle_Q-p8-n31_eval.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261203_tgt/p0g8-juggle-tb/dp_b8N31_shard_c_20_TB-p8-n31-r1.json",
+     "experiments/mgpu/results/modal_20261203_tgt/p0g8-juggle-tb/dp_b8N31_shard_c_20_TB-p8-n31-r2.json"
+    ]
+   },
+   {
+    "series": "camera",
+    "gpus": 8,
+    "cameras": 8,
+    "steps": 250,
+    "release": null,
+    "seconds": 4.56946917939871,
+    "train_psnr": 36.509790185537646,
+    "test_psnr_cc": 30.948445543950918,
+    "quality_source": "hardware",
+    "quality_paths": [
+     "experiments/mgpu/results/modal_20261204_tgt/eval/juggle_Q-p8-n250_eval.json"
+    ],
+    "timing_paths": [
+     "experiments/mgpu/results/modal_20261203_tgt/p0g8-juggle-ta/dp_b8N250_shard_c_16_TA-p8-n250-r1.json",
+     "experiments/mgpu/results/modal_20261203_tgt/p0g8-juggle-ta/dp_b8N250_shard_c_16_TA-p8-n250-r2.json",
+     "experiments/mgpu/results/modal_20261203_tgt/p0g8-juggle-ta/dp_b8N250_shard_c_16_TA-p8-n250-r3.json"
+    ]
+   }
+  ]
+ }
+}

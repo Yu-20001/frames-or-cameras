@@ -1,0 +1,258 @@
+{
+ "basketball": {
+  "B": {
+   "baseline": {
+    "frame_s": 3.4661528617233586,
+    "throughput": 0.2885042985388716,
+    "interpolated": true,
+    "kind": "sequential",
+    "cameras": 1,
+    "steps": 158
+   },
+   "rows": {
+    "camera4": {
+     "status": "met",
+     "frame_s": 1.1840347207909891,
+     "throughput": 0.8445698275908281,
+     "steps": 62,
+     "release": null,
+     "cameras": 4,
+     "groups": null
+    },
+    "camera8": {
+     "status": "met",
+     "frame_s": 1.2526212879405705,
+     "throughput": 0.7983258863850988,
+     "steps": 62,
+     "release": null,
+     "cameras": 8,
+     "groups": null
+    },
+    "frame4": {
+     "status": "met",
+     "frame_s": 2.1674611980411314,
+     "throughput": 0.46136927429370445,
+     "steps": 372,
+     "release": 93,
+     "cameras": 1,
+     "groups": null
+    },
+    "frame8": {
+     "status": "met",
+     "frame_s": 1.3967018468205066,
+     "throughput": 0.7159724190788676,
+     "steps": 500,
+     "release": 62,
+     "cameras": 1,
+     "groups": null
+    },
+    "mixed4": {
+     "status": "met",
+     "frame_s": 1.3040629488067113,
+     "throughput": 0.7668341477802545,
+     "steps": 124,
+     "release": 62,
+     "cameras": 2,
+     "groups": 2
+    },
+    "mixed8": {
+     "status": "met",
+     "frame_s": 1.3703357639205593,
+     "throughput": 0.7297481583192276,
+     "steps": 124,
+     "release": 62,
+     "cameras": 4,
+     "groups": 2
+    }
+   }
+  },
+  "A": {
+   "baseline": {
+    "frame_s": 18.57464361713944,
+    "throughput": 0.05383683372946477,
+    "interpolated": false,
+    "kind": "views",
+    "cameras": 4,
+    "steps": 295
+   },
+   "rows": {
+    "camera4": {
+     "status": "met",
+     "frame_s": 9.563876921464072,
+     "throughput": 0.10456010760194062,
+     "steps": 500,
+     "release": null,
+     "cameras": 4,
+     "groups": null
+    },
+    "camera8": {
+     "status": "met",
+     "frame_s": 4.9609580413738215,
+     "throughput": 0.20157396850771858,
+     "steps": 250,
+     "release": null,
+     "cameras": 8,
+     "groups": null
+    },
+    "frame4": {
+     "status": "unmet",
+     "frame_s": 2.624334367176343,
+     "throughput": 0.3810490052286865,
+     "steps": 500,
+     "release": 125,
+     "cameras": 1,
+     "groups": null
+    },
+    "frame8": {
+     "status": "unmet",
+     "frame_s": 1.3967018468205066,
+     "throughput": 0.7159724190788676,
+     "steps": 500,
+     "release": 62,
+     "cameras": 1,
+     "groups": null
+    },
+    "mixed4": {
+     "status": "unmet",
+     "frame_s": 1.3040629488067113,
+     "throughput": 0.7668341477802545,
+     "steps": 124,
+     "release": 62,
+     "cameras": 2,
+     "groups": 2
+    },
+    "mixed8": {
+     "status": "unmet",
+     "frame_s": 1.3703357639205593,
+     "throughput": 0.7297481583192276,
+     "steps": 124,
+     "release": 62,
+     "cameras": 4,
+     "groups": 2
+    }
+   }
+  }
+ },
+ "juggle": {
+  "B": {
+   "baseline": {
+    "frame_s": 1.7617488050398131,
+    "throughput": 0.5676178108589104,
+    "interpolated": false,
+    "kind": "views",
+    "cameras": 4,
+    "steps": 31
+   },
+   "rows": {
+    "camera4": {
+     "status": "met",
+     "frame_s": 1.2305675686135826,
+     "throughput": 0.812633150349191,
+     "steps": 62,
+     "release": null,
+     "cameras": 4,
+     "groups": null
+    },
+    "camera8": {
+     "status": "met",
+     "frame_s": 0.8220523764227208,
+     "throughput": 1.2164675009537032,
+     "steps": 31,
+     "release": null,
+     "cameras": 8,
+     "groups": null
+    },
+    "frame4": {
+     "status": "met",
+     "frame_s": 1.1676866180739431,
+     "throughput": 0.8563941596328849,
+     "steps": 248,
+     "release": 62,
+     "cameras": 1,
+     "groups": null
+    },
+    "frame8": {
+     "status": "met",
+     "frame_s": 1.8959200671515513,
+     "throughput": 0.5274483968632758,
+     "steps": 500,
+     "release": 62,
+     "cameras": 1,
+     "groups": null
+    },
+    "mixed4": {
+     "status": "met",
+     "frame_s": 1.5081040976330204,
+     "throughput": 0.6630842005996183,
+     "steps": 124,
+     "release": 62,
+     "cameras": 2,
+     "groups": 2
+    },
+    "mixed8": {
+     "status": "untimed"
+    }
+   }
+  },
+  "A": {
+   "baseline": {
+    "frame_s": 15.208356862251556,
+    "throughput": 0.06575332293011125,
+    "interpolated": false,
+    "kind": "views",
+    "cameras": 8,
+    "steps": 141
+   },
+   "rows": {
+    "camera4": {
+     "status": "met",
+     "frame_s": 8.923372671991482,
+     "throughput": 0.11206525119574817,
+     "steps": 500,
+     "release": null,
+     "cameras": 4,
+     "groups": null
+    },
+    "camera8": {
+     "status": "met",
+     "frame_s": 4.56946917939871,
+     "throughput": 0.21884380017452895,
+     "steps": 250,
+     "release": null,
+     "cameras": 8,
+     "groups": null
+    },
+    "frame4": {
+     "status": "unmet",
+     "frame_s": 2.71793011859229,
+     "throughput": 0.3679270460853256,
+     "steps": 500,
+     "release": 125,
+     "cameras": 1,
+     "groups": null
+    },
+    "frame8": {
+     "status": "unmet",
+     "frame_s": 1.8959200671515513,
+     "throughput": 0.5274483968632758,
+     "steps": 500,
+     "release": 62,
+     "cameras": 1,
+     "groups": null
+    },
+    "mixed4": {
+     "status": "unmet",
+     "frame_s": 1.5081040976330204,
+     "throughput": 0.6630842005996183,
+     "steps": 124,
+     "release": 62,
+     "cameras": 2,
+     "groups": 2
+    },
+    "mixed8": {
+     "status": "untimed"
+    }
+   }
+  }
+ }
+}

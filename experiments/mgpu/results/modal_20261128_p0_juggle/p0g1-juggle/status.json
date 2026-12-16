@@ -1,0 +1,51 @@
+[
+  {
+    "id": "L-head",
+    "rc": 0,
+    "seconds": 155.014,
+    "skipped": false
+  },
+  {
+    "id": "E-p1-v4",
+    "rc": 0,
+    "seconds": 267.197,
+    "skipped": false
+  },
+  {
+    "id": "E-p1-v8",
+    "rc": 0,
+    "seconds": 154.947,
+    "skipped": false
+  },
+  {
+    "id": "D-p1-n62",
+    "rc": 0,
+    "seconds": 475.274,
+    "skipped": false
+  },
+  {
+    "id": "C-seq-n125",
+    "rc": 0,
+    "seconds": 141.922,
+    "skipped": false
+  },
+  {
+    "id": "C-seq-n250",
+    "rc": 0,
+    "seconds": 112.775,
+    "skipped": false
+  },
+  {
+    "id": "C-seq-n500",
+    "rc": null,
+    "seconds": 0,
+    "skipped": true,
+    "reason": "budget"
+  },
+  {
+    "id": "L-tail",
+    "rc": 0,
+    "seconds": 31.091,
+    "skipped": false
+  }
+]

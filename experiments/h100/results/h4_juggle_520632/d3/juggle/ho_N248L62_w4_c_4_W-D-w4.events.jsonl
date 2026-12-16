@@ -1,0 +1,13 @@
+{"ev": "frame_start", "frame": 1, "worker": 0, "time": 1796660059.9081116, "load_ms": 70.46805400023004, "start_ms": 132.96696600082214}
+{"ev": "handoff_sent", "frame": 1, "worker": 0, "time": 1796660060.7536895, "send_ms": 1.7399919997842517, "bytes": 83521660, "copy_ms": 1.3669640102307312, "cpu_ms": 0.012606993550434709, "queue_ms": 0.023911998141556978, "ack_wait_ms": 0.14927400115993805, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 2, "worker": 1, "time": 1796660060.775658, "recv_ms": 19.817166998109315, "queue_wait_ms": 982.1900720016856, "upload_ms": 1.4086419978411868, "start_ms": 18.37001700187102, "transport": "d2d"}
+{"ev": "frame_start", "frame": 2, "worker": 1, "time": 1796660060.7757063, "load_ms": 61.690809998253826, "start_ms": 18.37001700187102}
+{"ev": "handoff_sent", "frame": 2, "worker": 1, "time": 1796660061.628354, "send_ms": 1.7441620002500713, "bytes": 83521660, "copy_ms": 1.3837240003340412, "cpu_ms": 0.014963996363803744, "queue_ms": 0.022748998162569478, "ack_wait_ms": 0.14196600022842176, "slot": 0, "transport": "d2d"}
+{"ev": "handoff_recv", "frame": 3, "worker": 2, "time": 1796660061.6411777, "recv_ms": 10.634972000843845, "queue_wait_ms": 1857.3922679970565, "upload_ms": 1.3607630025944673, "start_ms": 9.231539999746019, "transport": "d2d"}
+{"ev": "frame_start", "frame": 3, "worker": 2, "time": 1796660061.6412232, "load_ms": 61.98632599989651, "start_ms": 9.231539999746019}
+{"ev": "frame_end", "frame": 1, "worker": 0, "time": 1796660063.2835312, "train_ms": 3375.3645549986686}
+{"ev": "eval_end", "frame": 1, "worker": 0, "time": 1796660063.283627, "eval_ms": 0.05988700286252424}
+{"ev": "frame_end", "frame": 2, "worker": 1, "time": 1796660064.1592371, "train_ms": 3383.516050002072}
+{"ev": "eval_end", "frame": 2, "worker": 1, "time": 1796660064.1593325, "eval_ms": 0.05790399882243946}
+{"ev": "frame_end", "frame": 3, "worker": 2, "time": 1796660065.0446894, "train_ms": 3403.4508309996454}
+{"ev": "eval_end", "frame": 3, "worker": 2, "time": 1796660065.0447779, "eval_ms": 0.05238399899099022}
